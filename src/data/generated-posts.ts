@@ -108,6 +108,7 @@ import { body as bodyLocal128 } from "./blog-post-bodies/local-128";
 import { body as bodyLocal129 } from "./blog-post-bodies/local-129";
 import { body as bodyLocal130 } from "./blog-post-bodies/local-130";
 import { body as bodyLocal131 } from "./blog-post-bodies/local-131";
+import { body as bodyLocal132 } from "./blog-post-bodies/local-132";
 // GENERATED_IMPORTS
 
 export type GeneratedPost = {
@@ -1171,6 +1172,16 @@ export const GENERATED_POSTS: GeneratedPost[] = [
     mainImage: "/blog/generated/local-131.jpg",
     excerpt: "Practical guide to VAT digital services UK for sellers and e commerce businesses. Learn VAT rules, OSS VAT options, digital products VAT and compliance.",
     body: bodyLocal131,
+  },
+  {
+    _id: "local-132",
+    title: "How to correct VAT error UK and avoid penalties",
+    slug: { current: "correct-vat-error-uk-avoid-penalties" },
+    category: "VAT",
+    publishedAt: "2026-11-30T19:58:00.000Z",
+    mainImage: "/blog/generated/local-132.jpg",
+    excerpt: "Learn how to correct VAT error UK without penalties. Practical steps for voluntary disclosure, error reporting threshold and safe record keeping for small businesses.",
+    body: bodyLocal132,
   },
   // GENERATED_ENTRIES
 ];

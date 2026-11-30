@@ -1163,7 +1163,7 @@
       "error reporting threshold"
     ],
     "category": "VAT",
-    "used": false
+    "used": true
   },
   {
     "topic": "Place of supply rules for VAT on services UK explained",
