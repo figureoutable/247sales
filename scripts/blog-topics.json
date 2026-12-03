@@ -1174,7 +1174,7 @@
       "where is VAT due"
     ],
     "category": "VAT",
-    "used": false
+    "used": true
   },
   {
     "topic": "How to handle VAT when selling a business or assets UK",

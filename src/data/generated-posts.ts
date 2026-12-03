@@ -109,6 +109,7 @@ import { body as bodyLocal129 } from "./blog-post-bodies/local-129";
 import { body as bodyLocal130 } from "./blog-post-bodies/local-130";
 import { body as bodyLocal131 } from "./blog-post-bodies/local-131";
 import { body as bodyLocal132 } from "./blog-post-bodies/local-132";
+import { body as bodyLocal133 } from "./blog-post-bodies/local-133";
 // GENERATED_IMPORTS
 
 export type GeneratedPost = {
@@ -1182,6 +1183,16 @@ export const GENERATED_POSTS: GeneratedPost[] = [
     mainImage: "/blog/generated/local-132.jpg",
     excerpt: "Learn how to correct VAT error UK without penalties. Practical steps for voluntary disclosure, error reporting threshold and safe record keeping for small businesses.",
     body: bodyLocal132,
+  },
+  {
+    _id: "local-133",
+    title: "VAT place of supply services UK explained",
+    slug: { current: "vat-place-of-supply-services-uk" },
+    category: "VAT",
+    publishedAt: "2026-12-03T08:43:00.000Z",
+    mainImage: "/blog/generated/local-133.jpg",
+    excerpt: "Clear guidance on VAT place of supply services UK for B2B and B2C supplies. Learn when VAT is due, reverse charge rules and practical steps for cross-border services.",
+    body: bodyLocal133,
   },
   // GENERATED_ENTRIES
 ];
