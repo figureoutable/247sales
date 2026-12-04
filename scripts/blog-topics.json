@@ -1185,7 +1185,7 @@
       "asset sale VAT"
     ],
     "category": "VAT",
-    "used": false
+    "used": true
   },
   {
     "topic": "VAT groups for UK companies benefits and eligibility",

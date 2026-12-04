@@ -110,6 +110,7 @@ import { body as bodyLocal130 } from "./blog-post-bodies/local-130";
 import { body as bodyLocal131 } from "./blog-post-bodies/local-131";
 import { body as bodyLocal132 } from "./blog-post-bodies/local-132";
 import { body as bodyLocal133 } from "./blog-post-bodies/local-133";
+import { body as bodyLocal134 } from "./blog-post-bodies/local-134";
 // GENERATED_IMPORTS
 
 export type GeneratedPost = {
@@ -1193,6 +1194,16 @@ export const GENERATED_POSTS: GeneratedPost[] = [
     mainImage: "/blog/generated/local-133.jpg",
     excerpt: "Clear guidance on VAT place of supply services UK for B2B and B2C supplies. Learn when VAT is due, reverse charge rules and practical steps for cross-border services.",
     body: bodyLocal133,
+  },
+  {
+    _id: "local-134",
+    title: "VAT transfer of a going concern: UK guide",
+    slug: { current: "vat-transfer-of-a-going-concern" },
+    category: "VAT",
+    publishedAt: "2026-12-04T15:41:00.000Z",
+    mainImage: "/blog/generated/local-134.jpg",
+    excerpt: "Guide to handling a VAT transfer of a going concern when selling a UK business or assets. Learn TOGC rules, paperwork and tax pitfalls for 2026/27.",
+    body: bodyLocal134,
   },
   // GENERATED_ENTRIES
 ];
