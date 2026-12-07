@@ -111,6 +111,7 @@ import { body as bodyLocal131 } from "./blog-post-bodies/local-131";
 import { body as bodyLocal132 } from "./blog-post-bodies/local-132";
 import { body as bodyLocal133 } from "./blog-post-bodies/local-133";
 import { body as bodyLocal134 } from "./blog-post-bodies/local-134";
+import { body as bodyLocal135 } from "./blog-post-bodies/local-135";
 // GENERATED_IMPORTS
 
 export type GeneratedPost = {
@@ -1204,6 +1205,16 @@ export const GENERATED_POSTS: GeneratedPost[] = [
     mainImage: "/blog/generated/local-134.jpg",
     excerpt: "Guide to handling a VAT transfer of a going concern when selling a UK business or assets. Learn TOGC rules, paperwork and tax pitfalls for 2026/27.",
     body: bodyLocal134,
+  },
+  {
+    _id: "local-135",
+    title: "VAT group registration UK: benefits & eligibility",
+    slug: { current: "vat-group-registration-uk" },
+    category: "VAT",
+    publishedAt: "2026-12-07T20:32:00.000Z",
+    mainImage: "/blog/generated/local-135.jpg",
+    excerpt: "Understand VAT group registration UK: who can join, key VAT group benefits, intra group VAT treatment, risks and how to apply. Practical guide for directors.",
+    body: bodyLocal135,
   },
   // GENERATED_ENTRIES
 ];

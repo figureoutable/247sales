@@ -1196,7 +1196,7 @@
       "intra group VAT"
     ],
     "category": "VAT",
-    "used": false
+    "used": true
   },
   {
     "topic": "How Margin Scheme VAT works for second hand goods UK",
