@@ -112,6 +112,7 @@ import { body as bodyLocal132 } from "./blog-post-bodies/local-132";
 import { body as bodyLocal133 } from "./blog-post-bodies/local-133";
 import { body as bodyLocal134 } from "./blog-post-bodies/local-134";
 import { body as bodyLocal135 } from "./blog-post-bodies/local-135";
+import { body as bodyLocal136 } from "./blog-post-bodies/local-136";
 // GENERATED_IMPORTS
 
 export type GeneratedPost = {
@@ -1215,6 +1216,16 @@ export const GENERATED_POSTS: GeneratedPost[] = [
     mainImage: "/blog/generated/local-135.jpg",
     excerpt: "Understand VAT group registration UK: who can join, key VAT group benefits, intra group VAT treatment, risks and how to apply. Practical guide for directors.",
     body: bodyLocal135,
+  },
+  {
+    _id: "local-136",
+    title: "VAT margin scheme UK: second-hand goods explained",
+    slug: { current: "vat-margin-scheme-uk-second-hand-goods" },
+    category: "VAT",
+    publishedAt: "2026-12-09T22:06:00.000Z",
+    mainImage: "/blog/generated/local-136.jpg",
+    excerpt: "VAT margin scheme UK: learn how it applies to second hand goods, antiques, eligibility, record keeping and calculating VAT on margins for your business.",
+    body: bodyLocal136,
   },
   // GENERATED_ENTRIES
 ];
