@@ -58,14 +58,6 @@ export function Hero() {
           </div>
         </div>
 
-        <div className="mx-auto mt-8 max-w-4xl space-y-2 text-lg font-light text-slate-600 sm:text-xl">
-          <p>
-            Your time matters.{" "}
-            <strong className="font-bold text-slate-900">We respond within 7 business hours, guaranteed.</strong>
-          </p>
-          <p>If we don&apos;t, next month&apos;s fee is on us.</p>
-        </div>
-
         <div className="mt-10 flex flex-col items-center justify-center">
           <a
             href={CAL_LINK}
