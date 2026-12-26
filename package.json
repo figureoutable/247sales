@@ -9,6 +9,7 @@
     "lint": "eslint",
     "seo:preview": "node scripts/seo/run.mjs --offline",
     "seo:run": "node scripts/seo/run.mjs",
+    "tools:test": "node --experimental-strip-types --test tests/tools/*.test.mjs",
     "seo:test": "node --test tests/seo/*.test.mjs"
   },
   "dependencies": {

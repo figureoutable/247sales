@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { SERVICES } from "@/lib/constants";
+import { serviceTool } from "@/lib/tool-links.mjs";
 import { SERVICE_PAGES } from "@/data/service-pages";
 import { AreasWeServeCrossLinks } from "@/components/locations/AreasWeServeCrossLinks";
 
@@ -49,6 +50,7 @@ export default async function ServicePage({ params }: Props) {
 
   const content = SERVICE_PAGES[service.id as keyof typeof SERVICE_PAGES];
   if (!content) notFound();
+  const tool = serviceTool(service.id);
 
   return (
     <div className="px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
@@ -61,6 +63,15 @@ export default async function ServicePage({ params }: Props) {
           {service.title}
         </h1>
         <p className="mt-6 text-lg text-slate-600">{content.intro}</p>
+
+        {tool && (
+          <Link
+            href={tool.path}
+            className="mt-5 inline-flex items-center gap-2 font-semibold text-slate-900 underline decoration-lime-400 decoration-2 underline-offset-4 hover:decoration-slate-900"
+          >
+            {tool.label} <span aria-hidden="true">→</span>
+          </Link>
+        )}
 
         <div className="mt-14 space-y-12">
           <section>

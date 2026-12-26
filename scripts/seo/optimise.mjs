@@ -73,6 +73,36 @@ offer(
   "Plan your annual budget and update your forecast as sales and costs change. We help you compare options before you commit to new spending.",
 );
 offer(
+  "/tools",
+  "Free finance calculators for UK businesses",
+  "Compare accountant fees, forecast cash flow and explore how much bookkeeping time you could save with five free tools from Figures.",
+);
+offer(
+  "/tools/accountant-fees",
+  "Compare your accountant’s fees with a new quote",
+  "Enter your current fees and an alternative quote. Compare the annual costs and check which services each accountant includes.",
+);
+offer(
+  "/tools/financial-health",
+  "How healthy are your business finances?",
+  "Get a financial health score for your business and see which areas deserve a closer look. Use the results to plan your next finance review.",
+);
+offer(
+  "/tools/tax-savings",
+  "Estimate tax savings on business expenses",
+  "See how an eligible business expense could affect your tax bill using a rate you choose. Get a checklist for a conversation with your accountant.",
+);
+offer(
+  "/tools/cash-flow",
+  "Free three-month cash flow forecast",
+  "Use your starting balance, expected receipts and payments to estimate monthly cash balances and spot potential shortfalls in the next three months.",
+);
+offer(
+  "/tools/bookkeeping-time",
+  "How many hours could you save on bookkeeping?",
+  "Estimate how much time you spend keeping the books and how many hours you could free up by handing over some of the work.",
+);
+offer(
   "/blog/cash-flow-forecast-small-business-uk",
   "How to forecast cash flow for a small business",
   "Learn how to build a cash flow forecast, spot a shortfall and plan for upcoming tax payments and growth in your UK business.",

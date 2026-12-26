@@ -1,5 +1,8 @@
 // Shared by Cal links and the private report. Never forward arbitrary URL parameters.
+import { publicToolPaths } from "./tool-links.mjs";
+
 const pages = new Set([
+  ...publicToolPaths,
   "/",
   "/about",
   "/contact",

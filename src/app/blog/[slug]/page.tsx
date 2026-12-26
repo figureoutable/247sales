@@ -10,6 +10,7 @@ import { PortableText } from "@portabletext/react";
 import type { PortableTextBlock } from "@portabletext/types";
 import { getLocalPostBySlug } from "@/data/blog-posts";
 import { ArticleJsonLd } from "@/components/ArticleJsonLd";
+import { articleTool } from "@/lib/tool-links.mjs";
 import { approvedMetadata, seoDescription, seoTitle } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
@@ -80,24 +81,36 @@ const relatedLinks: [RegExp, string, string][] = [
 function RelatedSupport({ title, category }: { title: string; category?: string | null }) {
   const topics = [title, category || ""];
   const links = new Map<string, string>();
+  // A title-specific calculator should not displace existing service links.
+  const tool = articleTool(title);
   for (const topic of topics) {
     for (const [match, href, label] of relatedLinks) {
       if (match.test(topic) && links.size < 2) links.set(href, label);
     }
   }
-  if (!links.size) return null;
+  if (!links.size && !tool) return null;
   return (
     <nav aria-label="Related tools and services" className="mt-10 border-t border-slate-200 pt-6 dark:border-zinc-700">
       <h2 className="text-lg font-bold text-slate-900 dark:text-white">Related tools and services</h2>
-      <ul className="mt-3 flex flex-wrap gap-x-6 gap-y-3">
-        {Array.from(links, ([href, label]) => (
-          <li key={href}>
-            <Link href={href} className="font-medium underline underline-offset-4 hover:decoration-2">
-              {label} <span aria-hidden="true">↗</span>
-            </Link>
-          </li>
-        ))}
-      </ul>
+      {tool && (
+        <Link
+          href={tool.path}
+          className="mt-4 inline-flex items-center gap-3 rounded-xl bg-[#c9f936] px-4 py-3 font-semibold text-black transition-colors hover:bg-lime-300"
+        >
+          {tool.label} <span aria-hidden="true">→</span>
+        </Link>
+      )}
+      {links.size > 0 && (
+        <ul className="mt-3 flex flex-wrap gap-x-6 gap-y-3">
+          {Array.from(links, ([href, label]) => (
+            <li key={href}>
+              <Link href={href} className="font-medium underline underline-offset-4 hover:decoration-2">
+                {label} <span aria-hidden="true">↗</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      )}
     </nav>
   );
 }

@@ -43,7 +43,11 @@ export default function ServicesPage() {
           Our services
         </h1>
         <p className="mt-6 text-lg text-slate-600">
-          End-to-end finance and accounting for UK founders and small businesses. Here’s what we offer.
+          End-to-end finance and accounting for UK founders and small businesses. Explore our services below or{" "}
+          <Link href="/tools" className="font-semibold text-slate-900 underline underline-offset-4 dark:text-white">
+            try our free business calculators
+          </Link>
+          .
         </p>
 
         <div className="mt-10 flex flex-wrap gap-3">

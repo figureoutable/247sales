@@ -1,4 +1,5 @@
 import { readTag } from "../../src/lib/booking-source.mjs";
+import { searchDay, windows } from "./search.mjs";
 
 // https://cal.com/docs/api-reference/v2/bookings/get-all-bookings
 // Read booked calls by creation date. No attendee, host or free-text fields are returned.
@@ -10,18 +11,30 @@ export async function collectBookings({
 } = {}) {
   const end = now.getTime();
   const start = end - 28 * 86_400_000;
+  // Search Console lags a few days. Cover both periods in one Cal request,
+  // then match the search comparison by calendar day in Pacific time.
+  const range = env.GOOGLE_CLIENT_ID && env.GOOGLE_CLIENT_SECRET && env.GOOGLE_REFRESH_TOKEN
+    ? windows(now)[0]
+    : null;
+  const from = range ? Date.parse(range.startDate) : start;
+  const organic = new Map();
   const known = new Set(paths);
   const ids = new Set();
   const groups = new Map();
   const cursors = new Set();
+  let total = 0;
   let unassigned = 0;
   function result(status, note) {
     const rows = [...groups.values()].sort((a, b) => b.bookings - a.bookings);
-    return { status, note, rows, total: ids.size, unassigned };
+    const searchPeriod = range && {
+      ...range,
+      calls: Array.from(organic, ([path, count]) => ({ path, count })),
+    };
+    return { status, note, rows, total, unassigned, searchPeriod };
   }
   if (!env.CAL_API_KEY) return result("disabled", "Set CAL_API_KEY for confirmed discovery calls.");
   const url = new URL("https://api.cal.com/v2/bookings");
-  url.searchParams.set("afterCreatedAt", new Date(start).toISOString());
+  url.searchParams.set("afterCreatedAt", new Date(from).toISOString());
   url.searchParams.set("beforeCreatedAt", new Date(end).toISOString());
   url.searchParams.set("limit", "100");
   let problem = "Cal.com could not be reached.";
@@ -47,7 +60,7 @@ export async function collectBookings({
           b.eventType?.slug !== "discoverycall" ||
           b.status !== "accepted" ||
           b.rescheduledToUid ||
-          !(created > start && created < end) ||
+          !(created > from && created < end) ||
           !b.uid ||
           ids.has(b.uid)
         )
@@ -57,6 +70,13 @@ export async function collectBookings({
         const tag = [fields?.figures_source, fields?.utm_content, b.metadata?.utm_content, b.utm_content]
           .map((v) => readTag(v, known))
           .find(Boolean);
+        if (range && tag?.channel === "organic") {
+          const day = searchDay(created);
+          if (day >= range.startDate && day <= range.endDate)
+            organic.set(tag.path, (organic.get(tag.path) || 0) + 1);
+        }
+        if (created <= start) continue;
+        total++;
         if (!tag) {
           unassigned++;
           continue;
@@ -84,4 +104,23 @@ export async function collectBookings({
     // Provider/network error messages may contain private data. Never log them.
   }
   return result(cursors.size ? "partial" : "error", problem);
+}
+
+// Aggregate signals only. Clicks and bookings are independent, never a matched cohort.
+export function pagesToReview(search, bookings) {
+  const period = bookings.searchPeriod;
+  if (
+    search.status !== "ok" ||
+    bookings.status !== "ok" ||
+    !Array.isArray(search.pageClicks) ||
+    !period ||
+    period.startDate !== search.ranges[0].startDate ||
+    period.endDate !== search.ranges[0].endDate
+  ) return null;
+  const calls = new Map(period.calls.map(({ path, count }) => [path, count]));
+  return search.pageClicks
+    .filter(({ clicks }) => clicks >= 20)
+    .map(({ path, clicks }) => ({ path, clicks, calls: calls.get(path) ?? 0 }))
+    .filter(({ calls }) => calls <= 1)
+    .sort((a, b) => b.clicks - a.clicks);
 }

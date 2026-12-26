@@ -16,6 +16,7 @@ import { SW_LONDON_TOWN_PAGES } from "@/data/locations-sw-towns";
 const FOOTER_LINKS = [
   { href: "/services", label: "Services" },
   { href: "/about", label: "About" },
+  { href: "/tools", label: "Free tools" },
   { href: "/blog", label: "Blog" },
   { href: FINANCE_DASHBOARD_URL, label: "Finance Dashboard" },
   { href: "/contact", label: "Contact" },

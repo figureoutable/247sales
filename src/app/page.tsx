@@ -1,3 +1,4 @@
+import { HomeTools } from "@/components/tools/HomeTools";
 import { Hero } from "@/components/Hero";
 import { ServicesOverview } from "@/components/ServicesOverview";
 import { WhyFigures } from "@/components/WhyFigures";
@@ -16,6 +17,7 @@ export default function Home() {
     <>
       <OrganizationJsonLd />
       <Hero />
+      <HomeTools />
       <ServicesOverview />
       <WhyFigures />
       <Testimonials />

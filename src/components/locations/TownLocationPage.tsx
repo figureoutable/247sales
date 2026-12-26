@@ -111,6 +111,13 @@ export function TownLocationPage({ town }: { town: TownEntry }) {
               Why Figures for {town.displayName} businesses
             </h2>
             <p className="mt-4 text-lg leading-relaxed text-slate-600">{town.whyFigures}</p>
+            <p className="mt-4 text-slate-600">
+              Thinking of switching accountants?{" "}
+              <Link href="/tools/accountant-fees" className="font-semibold text-slate-900 underline underline-offset-4">
+                Compare your current fees with a new quote
+              </Link>{" "}
+              to see the difference over a year.
+            </p>
           </section>
 
           <section className="mt-14" aria-labelledby="location-faq-heading">

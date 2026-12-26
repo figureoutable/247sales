@@ -1,4 +1,5 @@
 import { readFileSync } from "node:fs";
+import { pagesToReview } from "./bookings.mjs";
 
 const css = readFileSync(new URL("./report.css", import.meta.url), "utf8");
 const esc = (v) =>
@@ -171,7 +172,17 @@ export function render(data) {
   const tabs = ["Overview", "Search", "Site health", "Content", "Local & links", "Bookings", "Connections"];
   const ids = ["overview", "search", "health", "content", "local", "leads", "connections"];
   const changes = optimisation.suggestions;
+  const reviews = pagesToReview(search, bookings);
   const tasks = [
+    ...(reviews?.length
+      ? [
+          row(
+            "Check the booking path on " + reviews.length + (reviews.length === 1 ? " page" : " pages"),
+            "These pages attracted at least 20 Google clicks and at most one tracked organic booking each.",
+            go("leads", "Review"),
+          ),
+        ]
+      : []),
     ...(severe
       ? [
           row(
@@ -198,11 +209,11 @@ export function render(data) {
       "Review title and description changes.",
       go("content", "Open"),
     ),
-    ...(search.rows.length
+    ...(["ok", "partial"].includes(search.status)
       ? [
           row(
-            "Explore search opportunities",
-            "See which pages could attract more clicks.",
+            search.rows.length ? "Explore search opportunities" : "Review search coverage",
+            search.rows.length ? "See which pages could attract more clicks." : "No query pairs met the reporting threshold.",
             go("search", "Explore"),
           ),
         ]
@@ -406,6 +417,18 @@ export function render(data) {
         ["Landing page", "Channel", "Bookings"],
         bookings.rows.map((r) => [link(r.path), esc(r.channel), r.bookings]),
       ) +
+      (reviews
+        ? table(
+            "Search traffic and bookings",
+            range.startDate + " to " + range.endDate +
+              " (Pacific time). " +
+              (reviews.length ? "Showing pages with" : "No pages with") +
+              " at least 20 Google clicks and at most one booking attributed to organic search. " +
+              "Consent choices and missing tags can hide bookings. Check tracking and try the booking link before changing the page.",
+            ["Landing page", "Google clicks", "Tracked organic bookings"],
+            reviews.map((r) => [link(r.path), r.clicks, r.calls]),
+          )
+        : "") +
       table(
         "Organic client outcomes",
         outcomes.note,

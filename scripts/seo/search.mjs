@@ -2,14 +2,19 @@
 import { setTimeout as wait } from "node:timers/promises";
 
 const origin = "https://tryfigures.com";
-export function windows(now) {
-  const parts = new Intl.DateTimeFormat("en-CA", {
-    timeZone: "America/Los_Angeles",
-    day: "2-digit",
-    month: "2-digit",
-    year: "numeric",
-  }).formatToParts(now);
+const pacific = new Intl.DateTimeFormat("en-CA", {
+  timeZone: "America/Los_Angeles",
+  day: "2-digit",
+  month: "2-digit",
+  year: "numeric",
+});
+export function searchDay(now) {
+  const parts = pacific.formatToParts(now);
   const { year, month, day } = Object.fromEntries(parts.map((p) => [p.type, p.value]));
+  return [year, month, day].join("-");
+}
+export function windows(now) {
+  const [year, month, day] = searchDay(now).split("-");
   const ago = (n) => new Date(Date.UTC(+year, +month - 1, +day - n)).toISOString().slice(0, 10);
   return [
     { startDate: ago(30), endDate: ago(3) },
@@ -179,6 +184,29 @@ export async function collectGoogle({
     search.status = "ok";
     search.note =
       "28 days vs the previous 28. Top query and page pairs with 10+ impressions. A dash means no matching prior row.";
+    // Page totals must come from page-only data. The query list is filtered and truncated.
+    if (env.CAL_API_KEY) {
+      try {
+        const totals = await post(url, {
+          ...ranges[0],
+          type: "web",
+          dataState: "final",
+          dimensions: ["page"],
+          rowLimit: 10000,
+        });
+        const known = new Set(paths);
+        const clicks = new Map();
+        for (const row of totals.rows ?? []) {
+          const path = publicPath(row.keys?.[0]);
+          if (!known.has(path) || !Number.isSafeInteger(row.clicks) || row.clicks < 0) continue;
+          clicks.set(path, (clicks.get(path) ?? 0) + row.clicks);
+        }
+        search.pageClicks = Array.from(clicks, ([path, count]) => ({ path, clicks: count }));
+      } catch {
+        search.status = "partial";
+        search.note += " Page click totals were unavailable.";
+      }
+    }
     const candidates = Array.from(new Set([...search.rows.map((r) => r.path), ...paths])).filter(
       (p) => publicPath(p) === p,
     );

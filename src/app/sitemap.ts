@@ -4,6 +4,7 @@ import { SERVICES } from "@/lib/constants";
 import { SURREY_TOWN_PAGES } from "@/data/locations-surrey-towns";
 import { SW_LONDON_TOWN_PAGES } from "@/data/locations-sw-towns";
 import { townPath } from "@/data/locations";
+import { publicToolPaths } from "@/lib/tool-links.mjs";
 
 const BASE_URL = "https://tryfigures.com";
 
@@ -37,6 +38,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/fractionalcfo`, changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE_URL}/accountstax`, changeFrequency: "monthly", priority: 0.9 },
     { url: `${BASE_URL}/mtdincometax`, changeFrequency: "monthly", priority: 0.8 },
+    ...publicToolPaths.map((path) => ({
+      url: `${BASE_URL}${path}`,
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
     { url: `${BASE_URL}/checklists`, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/finance-dashboard`, changeFrequency: "monthly", priority: 0.7 },
     { url: `${BASE_URL}/home-expense-calculator`, changeFrequency: "monthly", priority: 0.7 },

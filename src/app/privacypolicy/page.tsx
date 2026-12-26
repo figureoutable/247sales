@@ -15,7 +15,7 @@ export default function PrivacyPolicyPage() {
           Privacy Policy
         </h1>
         <p className="mt-4 text-slate-600 dark:text-zinc-400">
-          Last updated: February 2025
+          Last updated 26 December 2026
         </p>
 
         <div className="mt-12 space-y-10 text-slate-600 dark:text-zinc-400">
@@ -56,6 +56,23 @@ export default function PrivacyPolicyPage() {
               <li>Send relevant updates (where you have agreed or we have a legitimate interest).</li>
               <li>Improve our website and services and comply with legal and regulatory obligations.</li>
             </ul>
+            <h3 id="free-tools" className="mt-6 scroll-mt-24 text-lg font-semibold text-slate-900">Free tools and email reports</h3>
+            <p className="mt-3">
+              Calculations run in your browser. If you request a report by email, Figures &amp; Finance Limited
+              receives your email address and answers to prepare it. Resend processes the report, including your figures,
+              for delivery. Josh receives an alert with your email address, the tool you used and whether you requested
+              follow-ups. Your figures are excluded from that alert and from the follow-up queue.
+            </p>
+            <p className="mt-3">
+              We use Upstash to limit repeat requests and manage email delivery. The queue keeps your address and
+              tool choice for up to three days for delivery and up to 14 days after you confirm follow-ups.
+              Our email provider and business mailbox have separate retention periods. We use a code derived from
+              your IP address to limit requests for up to an hour.
+            </p>
+            <p className="mt-3">
+              We only send the two optional follow-up emails if you tick the box and confirm by email within 48 hours.
+              Each includes an unsubscribe link. You can also contact <a className="underline" href="mailto:joshua@tryfigures.com">joshua@tryfigures.com</a>.
+            </p>
           </section>
 
           <section>

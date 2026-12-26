@@ -83,3 +83,7 @@ Check the publication date, generated body, citation links, image prompt, manife
 The GitHub repository is public. Workflow summaries contain status labels and counts. Artifacts are encrypted with the report password before upload and expire after 28 days. Anyone with access to the ciphertext could attempt offline guesses, so use a long random password. No password reset can recover an old report. Each file is self-contained. Do not upload decrypted reports to the website.
 
 Disable the Figures SEO workflow to pause automation. Disable the paid flags to retain the daily audit only. Revert reviewed website changes in Git to undo them. Avoid accidentally restoring the older direct-publish workflow. The site functions without any of the reporting secrets.
+
+## Lead generation pages
+
+The five [business tools](LEAD-GENERATION.md) and their hub are included in the sitemap, internal linking, metadata review and booking-source list. The Bookings panel highlights pages with at least 20 Google clicks and zero or one attributed organic booking in a matching 28-day search window. This comparison needs complete Search Console and calendar results. Clicks and bookings are independent totals, with some bookings unattributed and organic calls potentially coming from other search engines. Use this as a prompt to review the page. Email requests and follow-up confirmations are separate from calendar bookings.

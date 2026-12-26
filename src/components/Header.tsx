@@ -15,6 +15,7 @@ import {
 const NAV_LINKS = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
+  { href: "/tools", label: "Free tools" },
   { href: "/blog", label: "Blog" },
   { href: "/contact", label: "Contact" },
 ];
@@ -49,7 +50,7 @@ export function Header({ hideMainNav = false }: HeaderProps) {
         </Link>
 
         {!hideMainNav && (
-        <nav className="hidden md:flex md:items-center md:gap-8" aria-label="Main">
+        <nav className="hidden lg:flex lg:items-center lg:gap-6" aria-label="Main">
           <div
             className="relative"
             onMouseEnter={() => setServicesOpen(true)}
@@ -119,7 +120,7 @@ export function Header({ hideMainNav = false }: HeaderProps) {
 
           {NAV_LINKS.map(({ href, label }) => {
             const external = isExternalHref(href);
-            const active = !external && pathname === href;
+            const active = !external && (pathname === href || (href === "/tools" && pathname?.startsWith("/tools/")));
             const className = `text-sm font-medium transition-colors ${
               active ? "text-black" : "text-slate-600 hover:text-black"
             }`;
@@ -166,7 +167,7 @@ export function Header({ hideMainNav = false }: HeaderProps) {
           {!hideMainNav && (
           <button
             type="button"
-            className="inline-flex h-10 w-10 items-center justify-center rounded-lg text-slate-600 hover:bg-slate-100 md:hidden"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-lg text-slate-600 hover:bg-slate-100 lg:hidden"
             aria-expanded={open}
             aria-controls="mobile-menu"
             onClick={() => setOpen(!open)}
@@ -189,7 +190,7 @@ export function Header({ hideMainNav = false }: HeaderProps) {
       {!hideMainNav && (
       <div
         id="mobile-menu"
-        className={`border-t border-slate-200 bg-white md:hidden ${open ? "block" : "hidden"}`}
+        className={`border-t border-slate-200 bg-white lg:hidden ${open ? "block" : "hidden"}`}
         aria-hidden={!open}
       >
         <div className="flex flex-col gap-1 px-4 py-4">
@@ -224,7 +225,7 @@ export function Header({ hideMainNav = false }: HeaderProps) {
 
           {NAV_LINKS.map(({ href, label }) => {
             const external = isExternalHref(href);
-            const active = !external && pathname === href;
+            const active = !external && (pathname === href || (href === "/tools" && pathname?.startsWith("/tools/")));
             const className = `rounded-lg px-4 py-3 text-sm font-medium ${
               active ? "bg-slate-100 text-black" : "text-slate-600 hover:bg-slate-50"
             }`;

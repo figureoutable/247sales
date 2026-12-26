@@ -85,8 +85,16 @@ export function inventory(now) {
       description: s.description,
       category: "Service",
     });
+  for (const tool of records("src/lib/tools.ts", "tools"))
+    pages.push({
+      path: "/tools/" + tool.slug,
+      title: tool.title,
+      description: tool.description,
+      category: "Free tool",
+    });
   const known = [
     "/",
+    "/tools",
     ...new Set(
       [...readFileSync("src/app/sitemap.ts", "utf8").matchAll(/\$\{BASE_URL\}(\/[a-z/-]+)\x60/g)].map(
         (m) => m[1],
