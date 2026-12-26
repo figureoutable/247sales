@@ -1,78 +1,130 @@
 "use client";
 
-import { useState } from "react";
+import Image from "next/image";
+import { CalendarDays, X } from "lucide-react";
+import { useRef, useState } from "react";
+import { flushSync } from "react-dom";
 import { CAL_LINK } from "@/lib/constants";
 import { ChecklistsSection } from "@/components/ChecklistsSection";
+import styles from "./Hero.module.css";
 
-const YOUTUBE_EMBED_ID = "opShRwVFX10";
+function IntroFilm() {
+  const [open, setOpen] = useState(false);
+  const [failed, setFailed] = useState(false);
+  const poster = useRef<HTMLButtonElement>(null);
+  const player = useRef<HTMLVideoElement>(null);
 
-export function Hero() {
-  // Show a still image first; only load the YouTube player when someone presses play (much faster page load)
-  const [playVideo, setPlayVideo] = useState(false);
+  function play() {
+    // Mount on demand and call play during the same user gesture, including on iOS.
+    flushSync(() => setOpen(true));
+    const video = player.current;
+    if (!video) return;
+    video.focus({ preventScroll: true });
+    void video.play().catch(() => {
+      // Native controls remain available if the browser requires another gesture.
+      if (player.current === video && video.error) setFailed(true);
+    });
+  }
+
+  function close() {
+    player.current?.pause();
+    flushSync(() => {
+      setOpen(false);
+      setFailed(false);
+    });
+    poster.current?.focus({ preventScroll: true });
+  }
 
   return (
-    <section className="relative w-full bg-white px-4 pb-16 pt-10 sm:px-6 sm:pb-20 sm:pt-12 lg:px-8 lg:pb-24 lg:pt-14">
-      <div className="mx-auto max-w-4xl text-center">
-        <h1 className="text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl lg:text-6xl">
-          Oddly Satisfying Accounting
-        </h1>
-        <p className="mx-auto mt-6 max-w-4xl text-lg font-light text-slate-600 sm:text-xl">
-          Former <strong className="font-bold text-slate-900">EY accountants</strong> who&apos;ve advised{" "}
-          <strong className="font-bold text-slate-900">Lloyds, UBS and Metro Bank</strong> bring that same expertise to
-          small businesses in Surrey and South West London without the price tag.
-        </p>
-
-        <div
-          className="mx-auto mt-10 max-w-4xl"
-          aria-label="Intro video: Welcome to Figures"
+    <div
+      className={styles.film}
+      onKeyDown={(event) => {
+        if (open && event.key === "Escape" && !document.fullscreenElement) close();
+      }}
+    >
+      {open ? (
+        <>
+          <video
+            ref={player}
+            className={styles.player}
+            src="/intro/figures-intro.mp4"
+            width={1280}
+            height={826}
+            controls
+            playsInline
+            preload="none"
+            tabIndex={0}
+            aria-label="Josh introduces Figures"
+            onError={() => setFailed(true)}
+            onEnded={close}
+          >
+            <track kind="captions" src="/intro/figures-intro.vtt" srcLang="en" label="English" />
+          </video>
+          {failed && (
+            <p role="alert" className={styles.failed}>
+              We couldn’t load the video. Close the player and try again.
+            </p>
+          )}
+          <button type="button" onClick={close} className={styles.close} aria-label="Close video">
+            <X aria-hidden size={21} />
+          </button>
+        </>
+      ) : (
+        <button
+          type="button"
+          ref={poster}
+          onClick={play}
+          className={styles.poster}
+          aria-label="Watch Josh introduce Figures in 49 seconds"
         >
-          <div className="relative aspect-video w-full overflow-hidden rounded-2xl bg-black shadow-lg ring-1 ring-slate-200/50">
-            {playVideo ? (
-              <iframe
-                src={`https://www.youtube.com/embed/${YOUTUBE_EMBED_ID}?rel=0&autoplay=1`}
-                title="Welcome to Figures – intro from Joshua Lee"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                allowFullScreen
-                className="absolute inset-0 h-full w-full"
+          <Image src="/intro/why-figures.webp" alt="" width={1561} height={1007} priority unoptimized />
+          <span className={styles.presenter} aria-hidden="true">
+            <Image src="/intro/josh.png" alt="" width={500} height={500} loading="eager" unoptimized />
+          </span>
+        </button>
+      )}
+    </div>
+  );
+}
+
+export function Hero() {
+  return (
+    <>
+      <section className={styles.hero} aria-labelledby="hero-title">
+        <div className={styles.copy}>
+          <p className={styles.location}>Chartered accountants in Surrey &amp; South West London</p>
+          <h1 id="hero-title">
+            <span>Oddly Satisfying</span>{" "}
+            <span>
+              Accounting
+              <Image
+                src="/intro/plus.webp"
+                alt=""
+                className={styles.mark}
+                width={1254}
+                height={1254}
+                loading="eager"
+                unoptimized
               />
-            ) : (
-              <button
-                type="button"
-                onClick={() => setPlayVideo(true)}
-                aria-label="Play the intro video: Welcome to Figures"
-                className="group absolute inset-0 h-full w-full cursor-pointer"
-              >
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={`https://i.ytimg.com/vi/${YOUTUBE_EMBED_ID}/hqdefault.jpg`}
-                  alt="Welcome to Figures: why us in 49 seconds, with Joshua Lee"
-                  className="absolute inset-0 h-full w-full object-cover"
-                />
-                <span className="absolute left-1/2 top-1/2 flex h-16 w-24 -translate-x-1/2 -translate-y-1/2 items-center justify-center rounded-2xl bg-red-600 shadow-lg transition-transform group-hover:scale-105">
-                  <svg viewBox="0 0 24 24" className="ml-1 h-8 w-8 fill-white" aria-hidden>
-                    <path d="M7 4.5v15l13-7.5z" />
-                  </svg>
-                </span>
-              </button>
-            )}
+            </span>
+          </h1>
+          <p className={styles.promise}>
+            We handle your bookkeeping, payroll and tax. As a client, you’ll get a reply within{" "}
+            <strong>48 hours</strong> or you get £50 off your next bill.
+          </p>
+          <div className={styles.actions}>
+            <a className={styles.book} href={CAL_LINK} target="_blank" rel="noopener noreferrer">
+              <CalendarDays aria-hidden size={20} strokeWidth={1.65} />
+              Book a free call
+            </a>
+            <a href="#services" className={styles.help}>See how we help</a>
           </div>
         </div>
-
-        <div className="mt-10 flex flex-col items-center justify-center">
-          <a
-            href={CAL_LINK}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex w-full items-center justify-center rounded-full bg-black px-8 py-4 text-base font-semibold text-white shadow-sm transition-colors hover:bg-slate-800 sm:w-auto"
-          >
-            Schedule a call
-          </a>
-        </div>
+        <IntroFilm />
+      </section>
+      <div className="px-4 pb-16 sm:px-6 sm:pb-20 lg:px-8 lg:pb-24">
+        <ChecklistsSection className="mx-auto max-w-6xl" />
       </div>
-
-      <div className="mx-auto mt-10 max-w-6xl">
-        <ChecklistsSection />
-      </div>
-    </section>
+    </>
   );
 }

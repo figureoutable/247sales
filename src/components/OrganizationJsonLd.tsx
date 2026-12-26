@@ -17,7 +17,7 @@ export function OrganizationJsonLd() {
       "ICAS Chartered Accountants for small businesses, landlords and startups. Accounts, tax, VAT, payroll, bookkeeping and fractional CFO services.",
     telephone: CONTACT_PHONE_TEL,
     email: CONTACT_EMAIL,
-    foundingDate: "2023",
+    foundingDate: "2022",
     founder: { "@type": "Person", name: "Joshua Lee", jobTitle: "Co-founder, ICAS Chartered Accountant" },
     address: { "@type": "PostalAddress", addressLocality: "Woking", addressRegion: "Surrey", addressCountry: "GB" },
     areaServed: [
