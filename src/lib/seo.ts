@@ -1,3 +1,13 @@
+import approved from "@/data/seo-approved.json";
+import { metadataIndex } from "./approved-seo.mjs";
+
+const overrides = metadataIndex(approved);
+
+export function approvedMetadata(path: string) {
+  const entry = overrides.get(path);
+  return entry ? { title: { absolute: entry.title }, description: entry.description } : {};
+}
+
 const BRAND_SUFFIX = " | Figures";
 const MAX_TITLE = 60;
 const MAX_DESCRIPTION = 158;

@@ -1,3 +1,4 @@
+import { BookingFrame } from "@/components/CalEmbed";
 import type { Metadata } from "next";
 import { ContactForm } from "@/components/ContactForm";
 import { Footer } from "@/components/Footer";
@@ -34,12 +35,7 @@ export default function AccountsTaxPage() {
             Schedule a free consultation call today
           </p>
           <div className="w-full px-2 py-4 pt-5 sm:px-4 sm:py-5 sm:pt-6">
-            <iframe
-              src="https://cal.com/figures/discoverycall"
-              title="Book a discovery call with Figures"
-              className="h-[700px] w-full"
-              style={{ border: 0 }}
-            />
+            <BookingFrame className="h-[700px] w-full" />
           </div>
         </div>
       </section>

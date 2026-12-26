@@ -10,7 +10,7 @@ import { PortableText } from "@portabletext/react";
 import type { PortableTextBlock } from "@portabletext/types";
 import { getLocalPostBySlug } from "@/data/blog-posts";
 import { ArticleJsonLd } from "@/components/ArticleJsonLd";
-import { seoDescription, seoTitle } from "@/lib/seo";
+import { approvedMetadata, seoDescription, seoTitle } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -41,6 +41,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     return {
       title: seoTitle(sanityPost.title),
       description: seoDescription(sanityPost.excerpt),
+      ...approvedMetadata(canonical),
       alternates: { canonical },
       openGraph: { type: "article", publishedTime: sanityPost.publishedAt },
     };
@@ -49,6 +50,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     return {
       title: seoTitle(localPost.title),
       description: seoDescription(localPost.excerpt),
+      ...approvedMetadata(canonical),
       alternates: { canonical },
       openGraph: {
         type: "article",
@@ -57,6 +59,47 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       },
     };
   return { title: "Post not found" };
+}
+
+// Offer only relevant, vetted destinations. Article prose and citations stay untouched.
+const relatedLinks: [RegExp, string, string][] = [
+  [/\b(home office|work(?:ing)? from home|use of home)\b/i, "/home-expense-calculator", "Calculate home office costs"],
+  [/\b(expenses?|deductions?|deductible)\b/i, "/tax-deductible-expenses", "Check business expenses"],
+  [/\b(making tax digital|mtd)\b/i, "/mtdincometax", "Making Tax Digital for Income Tax"],
+  [/\bvat\b/i, "/services/vat", "VAT registration and returns"],
+  [/\b(payroll|paye|rti|pensions?)\b/i, "/services/payroll-paye", "Payroll and PAYE"],
+  [/\b(cash[ -]?flow|late payments?|unpaid invoices?)\b/i, "/services/cash-flow-management", "Manage cash flow"],
+  [/\b(budget(?:ing|s)?|forecast(?:ing|s)?)\b/i, "/services/budgeting-forecasting", "Budgeting and forecasting"],
+  [/\b(bookkeeping|xero|reconciliation)\b/i, "/services/bookkeeping-xero", "Bookkeeping and Xero"],
+  [/\b(management accounts|management reporting|kpis?)\b/i, "/services/management-reporting", "Management reports"],
+  [/\b(cfo|fundraising|raising capital)\b/i, "/services/fractional-cfo", "Fractional CFO support"],
+  [/\b(investors?|board reports?)\b/i, "/services/board-investor-reporting", "Board and investor reports"],
+  [/\b(corporation tax|annual accounts|statutory accounts|year[ -]end)\b/i, "/services/statutory-accounts-tax", "Accounts and corporation tax"],
+];
+
+function RelatedSupport({ title, category }: { title: string; category?: string | null }) {
+  const topics = [title, category || ""];
+  const links = new Map<string, string>();
+  for (const topic of topics) {
+    for (const [match, href, label] of relatedLinks) {
+      if (match.test(topic) && links.size < 2) links.set(href, label);
+    }
+  }
+  if (!links.size) return null;
+  return (
+    <nav aria-label="Related tools and services" className="mt-10 border-t border-slate-200 pt-6 dark:border-zinc-700">
+      <h2 className="text-lg font-bold text-slate-900 dark:text-white">Related tools and services</h2>
+      <ul className="mt-3 flex flex-wrap gap-x-6 gap-y-3">
+        {Array.from(links, ([href, label]) => (
+          <li key={href}>
+            <Link href={href} className="font-medium underline underline-offset-4 hover:decoration-2">
+              {label} <span aria-hidden="true">↗</span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </nav>
+  );
 }
 
 export default async function BlogPostPage({ params }: Props) {
@@ -113,6 +156,7 @@ export default async function BlogPostPage({ params }: Props) {
           {!sanityPost.body && sanityPost.excerpt && (
             <p className="mt-10 text-lg text-slate-600 dark:text-zinc-400">{sanityPost.excerpt}</p>
           )}
+          <RelatedSupport title={sanityPost.title} category={sanityPost.category} />
         </div>
       </article>
     );
@@ -174,6 +218,7 @@ export default async function BlogPostPage({ params }: Props) {
               <p className="text-lg">{localPost.excerpt}</p>
             ) : null}
           </div>
+          <RelatedSupport title={localPost.title} category={localPost.category} />
         </div>
       </article>
     );

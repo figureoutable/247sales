@@ -9,6 +9,8 @@ import { FAQ } from "@/components/FAQ";
 import { CalEmbed } from "@/components/CalEmbed";
 import { OrganizationJsonLd } from "@/components/OrganizationJsonLd";
 
+export const metadata = { alternates: { canonical: "/" } };
+
 export default function Home() {
   return (
     <>

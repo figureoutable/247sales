@@ -1,3 +1,4 @@
+import { approvedMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -36,6 +37,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: SEO_TITLES[service.id] ?? service.title,
     description: service.description,
+    ...approvedMetadata(`/services/${service.id}`),
     alternates: { canonical: `/services/${service.id}` },
   };
 }

@@ -1,3 +1,4 @@
+import { BookingFrame } from "@/components/CalEmbed";
 import type { Metadata } from "next";
 import Image from "next/image";
 
@@ -126,12 +127,7 @@ export default function FractionalCFOPage() {
             whether we are the right fit.
           </p>
           <div className="mt-10 w-full">
-            <iframe
-              src="https://cal.com/figures/discoverycall"
-              title="Book a discovery call with Figures"
-              className="h-[700px] w-full"
-              style={{ border: 0 }}
-            />
+            <BookingFrame className="h-[700px] w-full" />
           </div>
         </div>
       </section>

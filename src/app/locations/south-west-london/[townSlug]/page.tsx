@@ -1,3 +1,4 @@
+import { approvedMetadata } from "@/lib/seo";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { getTownBySlug, townPath } from "@/data/locations";
@@ -18,6 +19,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   return {
     title: { absolute: town.metaTitle },
     description: town.metaDescription,
+    ...approvedMetadata(townPath("south-west-london", town.slug)),
     alternates: { canonical: townPath("south-west-london", town.slug) },
   };
 }

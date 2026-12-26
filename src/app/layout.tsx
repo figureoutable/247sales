@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Plus_Jakarta_Sans } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
+import { SeoAttribution } from "@/components/SeoAttribution";
 import { LayoutWrapper } from "@/components/LayoutWrapper";
 
 const plusJakarta = Plus_Jakarta_Sans({
@@ -54,6 +55,7 @@ export default function RootLayout({
             style={{ display: "none", visibility: "hidden" }}
           />
         </noscript>
+        <SeoAttribution />
         <LayoutWrapper>{children}</LayoutWrapper>
         {/* Google Tag Manager: loads after the page is interactive so it does not slow the first paint */}
         <Script id="gtm" strategy="afterInteractive">{`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':

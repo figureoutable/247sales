@@ -6,7 +6,10 @@
     "dev": "next dev --webpack",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "seo:preview": "node scripts/seo/run.mjs --offline",
+    "seo:run": "node scripts/seo/run.mjs",
+    "seo:test": "node --test tests/seo/*.test.mjs"
   },
   "dependencies": {
     "@portabletext/react": "^6.0.2",
@@ -34,6 +37,8 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.1.6",
+    "jsdom": "26.1.0",
+    "parse5": "7.3.0",
     "png-to-ico": "^3.0.1",
     "sharp": "^0.34.5",
     "tailwindcss": "^4",

@@ -444,7 +444,7 @@ export function FinanceDemoDashboard({ bundle, logo, ui }: FinanceDemoDashboardP
         <div className="flex min-w-0 flex-1 items-center gap-3">
           <span className="flex-shrink-0">{logo}</span>
           <div className="min-w-0">
-            <h1 className="truncate text-lg font-bold text-gray-900 sm:text-xl">
+            <h2 className="truncate text-lg font-bold text-gray-900 sm:text-xl">
               {ui.duplicateBrandInHeader === true ? (
                 <>
                   {ui.companyName}{" "}
@@ -458,7 +458,7 @@ export function FinanceDemoDashboard({ bundle, logo, ui }: FinanceDemoDashboardP
               >
                 {effectiveTab === "overview" ? "Overview" : `· ${navItems.find((n) => n.id === effectiveTab)?.label ?? ""}`}
               </span>
-            </h1>
+            </h2>
           </div>
         </div>
         <div className="flex flex-wrap items-center gap-4">

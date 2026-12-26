@@ -338,7 +338,11 @@ export const LOCAL_BLOG_POSTS: LocalPost[] = [
 
 const ALL_POSTS: LocalPost[] = [
   ...LOCAL_BLOG_POSTS,
-  ...(GENERATED_POSTS as LocalPost[]),
+  // Older drafts included an editorial instruction before the opening paragraph.
+  ...GENERATED_POSTS.map(post => ({
+    ...post,
+    body: post.body?.replace(/^Opening paragraphs(?: introducing the topic)?\s*\n+/i, "") ?? null,
+  })),
 ];
 
 export function getLocalPosts(): LocalPost[] {
