@@ -19,7 +19,7 @@ Rent for an office and ordinary business insurance are usually running costs. A 
 
 **Staff costs**
 
-Salaries, wages, employer National Insurance, pension contributions, and staff benefits that are taxable to the employee are generally deductible. So are recruitment costs and training that is relevant to the job.
+Salaries, wages, employer National Insurance, [company pension contributions](/blog/company-pension-contributions-uk-tax-relief) and staff benefits that are taxable to the employee are generally deductible. So are recruitment costs and training that is relevant to the job.
 
 **Premises and overheads**
 

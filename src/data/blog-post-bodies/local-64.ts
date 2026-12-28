@@ -1,67 +1,29 @@
-export const body = `Navigating the complexities of digital record keeping for Making Tax Digital (MTD) UK can be daunting for small business owners. With HMRC's MTD initiative, businesses must maintain accurate digital records and use compatible software to submit their tax returns. Understanding the essentials of MTD compliance and embracing digital solutions are crucial steps for any UK business looking to streamline their tax processes.
+export const body = `A customer pays £500 by card. Your payment provider takes a £10 fee and deposits £490. If you rely on the bank feed alone, you could miss £10 of sales and £10 of costs. For a sole trader who isn't VAT registered, record £500 of sales and a separate £10 fee, then match the £490 deposit to the payout statement.
 
-## Understanding Making Tax Digital (MTD) UK
+That distinction matters for Making Tax Digital (MTD). HMRC uses income before expenses to decide when many sole traders and landlords must start keeping digital records.
 
-Making Tax Digital is a government initiative designed to transform the UK tax system, making it more effective, efficient, and easier for taxpayers. The goal is to eliminate the paper-based tax system and move towards a fully digital one. As part of this initiative, businesses must use MTD compliant software to keep digital records and submit their tax returns online.
+## Which rules apply to you?
 
-### Key Requirements of MTD
+**VAT.** If you're registered for VAT, you generally need to keep digital VAT records and submit returns through compatible software, even if you registered voluntarily. Exemptions and special schemes can change the requirements. Check [HMRC's VAT Notice 700/22](https://www.gov.uk/government/publications/vat-notice-70022-making-tax-digital-for-vat/vat-notice-70022-making-tax-digital-for-vat).
 
-- **Digital Record Keeping**: Businesses must maintain digital records of their financial transactions.
-- **MTD Compliant Software**: Use of compatible software that can communicate directly with HMRC’s systems is mandatory.
-- **Digital Links**: Ensure that all data transfer between different software packages is seamless and maintains digital integrity.
+**Income Tax.** Sole traders and individual landlords should add up their [qualifying self-employment and property income](https://www.gov.uk/guidance/work-out-your-qualifying-income-for-making-tax-digital-for-income-tax) before deducting expenses. PAYE wages and dividends don't count towards these thresholds. Unless an exemption or deferral applies, the [start dates set by HMRC](https://www.gov.uk/guidance/find-out-if-and-when-you-need-to-use-making-tax-digital-for-income-tax) are as follows.
 
-## The Importance of Digital Record Keeping
+- Over £50,000 in 2024/25 means you should have started on 6 April 2026.
+- Over £30,000 in 2025/26 brings you in from 6 April 2027 if you haven't already started.
+- Over £20,000 in 2026/27 brings you in from 6 April 2028 if you haven't already started.
 
-Digital record keeping for MTD UK is not just about compliance; it's about improving your business operations. Proper record keeping ensures accuracy in your financial data, reduces the risk of errors, and provides a clearer financial picture, aiding better decision-making.
+For example, a sole trader with £26,000 of turnover and £8,000 of gross rent from a property they own outright in 2025/26 has £34,000 of qualifying income. Even if their profit was only £18,000, they would normally start by April 2027.
 
-### Benefits of Digital Record Keeping
+## What belongs in the records?
 
-- **Accuracy and Efficiency**: Automating records reduces human error and speeds up the data management process.
-- **Real-time Access**: Access your financial data from anywhere, providing flexibility and convenience.
-- **Cost Savings**: Reduce costs associated with manual processing and storage of paper records.
+For **Income Tax**, generally enter the date, amount and relevant category for each item of income or expenditure. Keep each trade separate from your property business. Retain the supporting invoices, receipts and bank statements. Your software uses these records for quarterly updates, and you still submit an annual tax return. See [HMRC's guide to creating digital records](https://www.gov.uk/guidance/use-making-tax-digital-for-income-tax/create-digital-records) for exceptions and examples.
 
-## Choosing MTD Compliant Software
+For **VAT**, a typical sales entry needs the tax point, value excluding VAT and VAT rate. For a purchase, record the tax point, value and input VAT you're claiming. Keep the evidence for that claim. A bank entry alone won't tell you which VAT rate the supplier charged.
 
-Selecting the right MTD compliant software is crucial for staying compliant and streamlining your accounting processes. Here are some factors to consider:
+## Can you keep using a spreadsheet?
 
-- **Integration**: Ensure the software integrates well with your existing systems, such as [Bookkeeping & Xero](/services#bookkeeping-xero).
-- **Features**: Look for features that meet your specific needs, such as automated VAT calculations and real-time reporting.
-- **Support and Training**: Choose a provider that offers comprehensive support and training to help you make the most of the software.
+Yes, if it works with compatible software. When a digital link is required, a linked formula or a CSV export and import can transfer the figures. Retyping totals or copying and pasting them between programs won't meet that requirement.
 
-## Implementing Digital Links
+Before your first submission, trace one sale from the original invoice through to the figure in your filing software. Check for fees, refunds and duplicate bank entries. If an accountant files for you, agree who will reconcile the bank and how you'll share the data.
 
-Digital links are the backbone of MTD compliance, ensuring seamless data flow between different software systems. This means that once data is entered into one system, it can be transferred electronically to other systems without manual intervention.
-
-### How to Set Up Digital Links
-
-- **Assess Your Current Systems**: Identify existing software and evaluate their compatibility with MTD requirements.
-- **Use API Integrations**: Many modern software solutions offer APIs that help connect different systems effortlessly.
-- **Regular Updates**: Ensure all systems are regularly updated to maintain compliance and security.
-
-## UK tax and legal accuracy
-
-This article is for informational purposes only and does not constitute professional tax or financial advice. Please speak to a qualified accountant before taking action. Relevant for the 2023/24 tax year.
-
-## Frequently asked questions
-
-**What is Making Tax Digital (MTD) UK?**
-
-Making Tax Digital is a government initiative aimed at transforming the UK tax system into a fully digital process, requiring businesses to keep digital records and submit tax returns using MTD compliant software.
-
-**Why is digital record keeping important for MTD UK?**
-
-Digital record keeping ensures compliance with MTD UK, improves accuracy, enhances efficiency, and gives businesses real-time access to their financial data.
-
-**What is MTD compliant software?**
-
-MTD compliant software is a digital solution that allows businesses to maintain digital records and submit their tax returns directly to HMRC, ensuring compliance with MTD regulations.
-
-**How do digital links help in MTD compliance?**
-
-Digital links ensure seamless data flow between different software systems, maintaining the integrity of data and reducing the risk of errors, which is essential for MTD compliance.
-
-## Summary and next steps
-
-Digital record keeping for MTD UK is an integral part of modernising your business's financial processes. By selecting the right MTD compliant software and implementing digital links, you can ensure compliance and improve operational efficiency. For further assistance, consider consulting Figures for [Statutory Accounts & Tax](/services#statutory-accounts-tax) or [Payroll & PAYE](/services#payroll-paye). To explore how we can support your business, [book a discovery call](/).
-
-For more detailed information about Making Tax Digital, visit the [GOV.UK website](https://www.gov.uk/government/publications/making-tax-digital).`;
+If you're unsure where the figures diverge, [book a discovery call](/#book). We can walk through a typical payout and check your [bookkeeping setup](/services/bookkeeping-xero) together.`;

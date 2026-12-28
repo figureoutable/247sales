@@ -50,7 +50,7 @@ function TrendSparkline({ values }: { values: number[] }) {
   if (!hydrated) return null;
   return (
     <div className="mt-3 h-12 min-h-[48px] w-full min-w-0">
-      <ResponsiveContainer width="100%" height="100%">
+      <ResponsiveContainer width="100%" height="100%" initialDimension={{ width: 0, height: 48 }}>
         <LineChart data={values.map((v, i) => ({ i, v }))} margin={{ top: 2, right: 2, left: 2, bottom: 2 }}>
           <RTooltip
             content={({ active, payload }) =>

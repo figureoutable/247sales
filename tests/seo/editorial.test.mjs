@@ -133,6 +133,7 @@ test("only use readable GOV.UK guidance, not just search results, redirects or f
 
 test("remove editorial labels without affecting genuine opening prose", () => {
   for (const heading of [
+    "Opening paragraph",
     "Opening paragraphs",
     "Opening paragraphs introducing the topic",
     "## Opening paragraphs",

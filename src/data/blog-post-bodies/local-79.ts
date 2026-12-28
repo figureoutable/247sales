@@ -6,6 +6,8 @@ From the **2026/27 tax year**, employees can no longer claim Income Tax relief f
 
 You can still check your eligibility for [earlier tax years](https://www.gov.uk/tax-relief-for-employees/working-at-home) within the four-year claim window. For those years you generally needed to work at home because the job required it. Choosing a hybrid arrangement by itself was insufficient.
 
+Other job expenses have separate rules. For example, if you pay to maintain a uniform or tools, check the [flat rate expenses for your occupation](/blog/flat-rate-expenses-uk-guide).
+
 ## Can an employer still pay towards household costs?
 
 Yes. A separate exemption lets an employer reimburse reasonable additional household costs where you regularly work at home under a homeworking arrangement. [HMRC's guideline](https://www.gov.uk/hmrc-internal-manuals/employment-income-manual/eim01476) allows £6 a week, or £26 a month for monthly paid staff, without detailed evidence of the additional costs. Larger amounts need justification.

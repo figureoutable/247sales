@@ -139,7 +139,9 @@ Good record-keeping reduces the risk of penalties and speeds up any enquiry. Kee
 
 ## Cross-border considerations and double taxation
 
-Cross-border related party transactions add further complexity. You should consider:
+For arrangements that may shift profits out of the UK, check [which rules apply to diverted profits](/blog/diverted-profits-tax-uk-when-to-worry). The start of the accounting period matters.
+
+For each international transaction, check the following.
 
 - Whether transfer pricing rules in the other jurisdiction differ materially from UK rules
 - The existence of a double tax treaty that may provide relief or mutual agreement procedures

@@ -513,12 +513,13 @@ export const GENERATED_POSTS: GeneratedPost[] = [
   },
   {
     _id: "local-64",
-    title: "Digital Record Keeping for MTD UK: A Comprehensive Guide",
+    title: "Making Tax Digital record keeping for VAT and Income Tax",
     slug: { current: "digital-record-keeping-mtd-uk-guide" },
     category: "Compliance",
     publishedAt: "2026-06-24T09:00:00.000Z",
+    updatedAt: "2026-12-28T23:40:00.000Z",
     mainImage: "/blog/year-end-accounts.jpg",
-    excerpt: "Explore digital record keeping for MTD UK, ensuring compliance with HMRC requirements using MTD compliant software and digital links.",
+    excerpt: "Check when Making Tax Digital applies, what to record for VAT and Income Tax, and how to use spreadsheets and bank feeds without missing sales.",
     body: bodyLocal64,
   },
   {
@@ -940,12 +941,13 @@ export const GENERATED_POSTS: GeneratedPost[] = [
   },
   {
     _id: "local-106",
-    title: "Diverted profits tax UK: When companies need to worry",
+    title: "Diverted Profits Tax and the new UK rules for 2026",
     slug: { current: "diverted-profits-tax-uk-when-to-worry" },
     category: "Tax",
     publishedAt: "2026-10-02T09:00:00.000Z",
+    updatedAt: "2026-12-28T23:40:00.000Z",
     mainImage: "/blog/generated/local-106.jpg",
-    excerpt: "Understand diverted profits tax UK, what triggers a DPT charge, how tax avoidance diverted profits works and when UK companies should review permanent establishment risk.",
+    excerpt: "Check which accounting periods still fall under Diverted Profits Tax, when the new transfer pricing rules apply and how to respond to an HMRC notice.",
     body: bodyLocal106,
   },
   {

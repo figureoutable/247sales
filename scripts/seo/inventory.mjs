@@ -91,7 +91,7 @@ export function inventory(now) {
     pages.push({ path, title: p.title, description: p.excerpt || "", category: p.category, date });
     const file = "src/data/blog-post-bodies/" + p._id + ".ts";
     const body = legacy.get(p._id) ?? (/^local-\d+$/.test(p._id) && existsSync(file) ? records(file, "body") : "");
-    if (/^Opening paragraphs(?: introducing the topic)?\s*\n/i.test(body)) cleaned++;
+    if (/^Opening paragraphs?(?: introducing the topic)?\s*\n/i.test(body)) cleaned++;
     if (["Tax", "Compliance", "Payroll", "VAT"].includes(p.category) && date < year + "-04-06")
       flag(
         path,

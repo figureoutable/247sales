@@ -22,7 +22,7 @@ Employment income, dividends and the turnover of your limited company do not cou
 
 ## What do you have to send?
 
-Keep digital records of your business and property income and expenses. Use compatible software to send HMRC a summary for each business. Each update covers the year to date, so changes you make to earlier records can flow into the next update.
+Keep [digital records of your business and property income and expenses](/blog/digital-record-keeping-mtd-uk-guide). Use compatible software to send HMRC a summary for each business. Each update covers the year to date, so changes you make to earlier records can flow into the next update.
 
 These are the standard tax-year periods and submission deadlines for 2026/27.
 
