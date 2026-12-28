@@ -579,7 +579,7 @@ With the software set up and employee details entered, you can run your first pa
 3. **Review the payslip.** Check the gross pay, deductions, and net pay are correct.
 4. **Submit the FPS to HMRC.** The Full Payment Submission reports each employee's pay and deductions to HMRC. It must be submitted on or before the payday.
 5. **Pay the employee.** Transfer the net pay to the employee's bank account.
-6. **Record employer costs.** Employer National Insurance and any pension contributions are your additional costs on top of gross pay.
+6. **Record employer costs.** [Employer National Insurance](/blog/national-insurance-rates-uk-explained) and any pension contributions are additional costs on top of gross pay.
 
 ### Director payroll
 
@@ -623,7 +623,7 @@ Once payroll is running, you must:
 - **Submit EPS if needed.** An Employer Payment Summary is used to report things like Employment Allowance claims, CIS deductions, or months with no employees paid.
 - **Issue payslips.** Employees must receive a payslip on or before payday, showing gross pay, deductions, and net pay.
 - **Year end.** Flag your final payroll submission for the tax year. Provide a P60 by 31 May to each employee on the payroll on 5 April.
-- **Benefits.** Check P11D and P11D(b) obligations by 6 July after the tax year, taking account of benefits processed through payroll.
+- **Benefits.** Check [P11D and P11D(b) obligations](/blog/p11d-benefits-in-kind-uk-employers-guide) by 6 July after the tax year, taking account of benefits processed through payroll.
 
 Keep the HMRC acceptance receipt for each [payroll report](https://www.gov.uk/running-payroll/reporting-to-hmrc). A failed upload needs action even if staff have already been paid.
 

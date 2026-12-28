@@ -647,7 +647,7 @@ export function BarbershopOperatingCostMixPanel({
               Month-by-month (£)
             </p>
             <div className="h-[300px] w-full min-h-[240px] min-w-0 sm:h-[320px]">
-              <ResponsiveContainer width="100%" height="100%">
+              <ResponsiveContainer width="100%" height="100%" initialDimension={{ width: 0, height: 300 }}>
                 <LineChart data={trendData} margin={{ top: 4, right: 8, left: 4, bottom: 4 }}>
                   <CartesianGrid strokeDasharray="3 3" stroke="#e5e7eb" />
                   <XAxis

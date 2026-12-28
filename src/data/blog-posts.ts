@@ -355,7 +355,7 @@ const ALL_POSTS: LocalPost[] = [...LOCAL_BLOG_POSTS, ...GENERATED_POSTS].map(pos
   ...post,
   body: post.body
     // Older drafts included an editorial instruction before the opening paragraph.
-    ?.replace(/^Opening paragraphs(?: introducing the topic)?\s*\n+/i, "")
+    ?.replace(/^Opening paragraphs?(?: introducing the topic)?\s*\n+/i, "")
     // Point only discovery call links at the booking section. Preserve general home links.
     .replace(/(\[(?:book(?:ing)? a )?discovery call\])\(\/\)/gi, "$1(/#book)") ?? null,
 }));

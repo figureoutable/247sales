@@ -351,7 +351,7 @@ export function RevenueForecasterPanel({
           </div>
         </div>
         <div className="mt-6 h-[320px] w-full">
-          <ResponsiveContainer width="100%" height="100%">
+          <ResponsiveContainer width="100%" height="100%" initialDimension={{ width: 0, height: 320 }}>
             <LineChart data={chartData} margin={{ top: 8, right: 16, left: 4, bottom: 8 }}>
               <CartesianGrid strokeDasharray="3 3" stroke="#e5e7eb" />
               <XAxis
