@@ -1,14 +1,14 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { ChevronDown } from "lucide-react";
+import Link from "next/link";
+import { ArrowUpRight, Bookmark, Building2, CalendarDays, Check, ChevronDown, Printer, Search, UserRound, X } from "lucide-react";
+import { CAL_LINK } from "@/lib/constants";
+import s from "@/components/TaxResources.module.css";
 
 type Expense = { name: string; description: string };
 type Category = { title: string; expenses: Expense[] };
 type EntityType = "soleTrader" | "limitedCompany";
-
-const inputClassName =
-  "block w-full rounded-lg border border-slate-300 px-3 py-2 text-sm text-slate-900 shadow-sm focus:border-primary focus:ring-1 focus:ring-primary";
 
 const EXPENSE_DATA: Record<EntityType, Category[]> = {
   soleTrader: [
@@ -18,7 +18,7 @@ const EXPENSE_DATA: Record<EntityType, Category[]> = {
         {
           name: "Use-of-home simplified expenses",
           description:
-            "Flat-rate allowance of £6, £10 or £26 per week based on hours worked at home under HMRC simplified expenses.",
+            "HMRC’s flat rate depends on the number of hours you work from home each month.",
         },
         {
           name: "Use-of-home actual costs",
@@ -1117,147 +1117,153 @@ const EXPENSE_DATA: Record<EntityType, Category[]> = {
   ],
 };
 
+const ENTITIES = [
+  { key: "soleTrader", name: "Sole trader", icon: UserRound },
+  { key: "limitedCompany", name: "Limited company", icon: Building2 },
+] as const;
+
 export default function TaxDeductibleExpensesPage() {
-  const [entityType, setEntityType] = useState<EntityType | null>(null);
-  const [openCategories, setOpenCategories] = useState<Set<string>>(new Set());
-  const [searchQuery, setSearchQuery] = useState("");
+  const [entityType, setEntityType] = useState<EntityType>("soleTrader");
+  const [expanded, setExpanded] = useState<Set<string>>(new Set());
+  const [search, setSearch] = useState("");
+  const [savedOnly, setSavedOnly] = useState(false);
+  const [saved, setSaved] = useState<Record<EntityType, Set<string>>>({
+    soleTrader: new Set(),
+    limitedCompany: new Set(),
+  });
 
-  const isSearching = searchQuery.trim().length > 0;
+  const list = saved[entityType];
+  const query = search.trim().toLowerCase();
+  const categories = useMemo(() => EXPENSE_DATA[entityType].map(category => ({
+    ...category,
+    expenses: category.expenses.filter(expense => {
+      if (savedOnly && !list.has(expense.name)) return false;
+      return !query || [category.title, expense.name, expense.description]
+        .some(text => text.toLowerCase().includes(query));
+    }),
+  })).filter(category => category.expenses.length), [entityType, list, query, savedOnly]);
+  const count = categories.reduce((total, category) => total + category.expenses.length, 0);
 
-  const filteredCategories = useMemo(() => {
-    if (!entityType) return [];
-    const categories = EXPENSE_DATA[entityType];
-    const query = searchQuery.trim().toLowerCase();
-    if (!query) return categories;
-
-    return categories
-      .map((category) => ({
-        ...category,
-        expenses: category.expenses.filter(
-          (expense) =>
-            expense.name.toLowerCase().includes(query) ||
-            expense.description.toLowerCase().includes(query),
-        ),
-      }))
-      .filter((category) => category.expenses.length > 0);
-  }, [entityType, searchQuery]);
-
-  function toggleCategory(title: string) {
-    setOpenCategories((prev) => {
-      const next = new Set(prev);
-      if (next.has(title)) {
-        next.delete(title);
-      } else {
-        next.add(title);
-      }
-      return next;
-    });
+  function toggle(set: Set<string>, key: string) {
+    const next = new Set(set);
+    if (next.has(key)) next.delete(key);
+    else next.add(key);
+    return next;
   }
 
-  function selectEntityType(type: EntityType) {
+  function changeView(type: EntityType, onlySaved: boolean) {
     setEntityType(type);
-    setOpenCategories(new Set());
-    setSearchQuery("");
+    setSearch("");
+    setExpanded(new Set());
+    setSavedOnly(onlySaved);
   }
 
   return (
-    <div className="px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
-      <div className="mx-auto max-w-3xl">
-        <h1 className="text-4xl font-bold text-slate-900">Tax Deductible Expenses</h1>
+    <div className={s.page}>
+      <div className={s.wrap}>
+        <header className={s.intro}>
+          <h1>Tax-deductible <span>expenses.</span></h1>
+          <p>Find expenses for your business and save the ones you want to discuss with your accountant.</p>
+        </header>
 
-        <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:gap-4">
-          <button
-            type="button"
-            onClick={() => selectEntityType("soleTrader")}
-            className={`flex-1 rounded-lg px-5 py-3 text-sm font-semibold transition-colors ${
-              entityType === "soleTrader"
-                ? "bg-primary text-white"
-                : "border border-slate-300 bg-white text-slate-700 hover:bg-slate-50"
-            }`}
-          >
-            Sole Trader / Self-Employed
-          </button>
-          <button
-            type="button"
-            onClick={() => selectEntityType("limitedCompany")}
-            className={`flex-1 rounded-lg px-5 py-3 text-sm font-semibold transition-colors ${
-              entityType === "limitedCompany"
-                ? "bg-primary text-white"
-                : "border border-slate-300 bg-white text-slate-700 hover:bg-slate-50"
-            }`}
-          >
-            Limited Company Director
-          </button>
-        </div>
-
-        {!entityType && (
-          <p className="mt-8 text-base text-slate-600">
-            Select your situation above to see expenses relevant to you.
-          </p>
-        )}
-
-        {entityType && (
-          <>
-            <div className="mt-8">
-              <input
-                type="search"
-                value={searchQuery}
-                onChange={(event) => setSearchQuery(event.target.value)}
-                placeholder="Search expenses, e.g. mobile phone, mileage, insurance..."
-                className={inputClassName}
-                aria-label="Search expenses"
-              />
+        <div className={s.directory}>
+          <section className={s.filters} aria-label="Find expenses">
+            <h2>How do you trade?</h2>
+            <div className={s.keys} role="group" aria-label="Business type">
+              {ENTITIES.map(({ key, name, icon: Icon }) => (
+                <button type="button" key={key} aria-pressed={entityType === key}
+                  onClick={() => { if (key !== entityType) changeView(key, false); }}>
+                  <Icon size={24} aria-hidden />{name}
+                </button>
+              ))}
             </div>
-
-            <div className="mt-8 rounded-lg border border-amber-200 bg-amber-50 px-4 py-3 text-sm text-amber-900">
-              This list is for general guidance only and applies to UK taxpayers. Eligibility
-              depends on your specific circumstances. Always confirm with a qualified accountant
-              before making a claim.
+            <label className={s.fieldLabel} htmlFor="expense-search">Search expenses</label>
+            <div className={s.input}>
+              <Search size={19} aria-hidden />
+              <input id="expense-search" type="search" placeholder="Try mileage, phone or rent"
+                value={search} onChange={event => { setSearch(event.target.value); setExpanded(new Set()); }} />
+              {search && (
+                <button aria-label="Clear search" type="button" onClick={() => {
+                  setSearch(""); setExpanded(new Set()); document.getElementById("expense-search")?.focus();
+                }}><X size={18} aria-hidden /></button>
+              )}
             </div>
-
-            {filteredCategories.length === 0 ? (
-              <p className="mt-8 text-base text-slate-600">
-                No matching expenses found. Try a different search term.
-              </p>
-            ) : (
-              <div className="mt-8 divide-y divide-slate-200 border-t border-slate-200">
-                {filteredCategories.map((category) => {
-                  const isOpen = isSearching || openCategories.has(category.title);
-                  return (
-                    <div key={category.title}>
-                      <button
-                        type="button"
-                        onClick={() => toggleCategory(category.title)}
-                        className="flex w-full items-center justify-between py-4 text-left"
-                        aria-expanded={isOpen}
-                      >
-                        <span className="text-base font-semibold text-slate-900">
-                          {category.title}
-                        </span>
-                        <ChevronDown
-                          className={`h-5 w-5 shrink-0 text-slate-500 transition-transform ${
-                            isOpen ? "rotate-180" : ""
-                          }`}
-                        />
-                      </button>
-                      {isOpen && (
-                        <ul className="space-y-4 pb-4">
-                          {category.expenses.map((expense) => (
-                            <li key={expense.name}>
-                              <p className="font-semibold text-slate-900">{expense.name}</p>
-                              <p className="mt-1 text-sm text-slate-600">{expense.description}</p>
-                            </li>
-                          ))}
-                        </ul>
-                      )}
-                    </div>
-                  );
-                })}
+            <div className={s.saved}>
+              <button type="button" aria-pressed={savedOnly} onClick={() => changeView(entityType, !savedOnly)}>
+                <Bookmark size={19} fill={savedOnly ? "currentColor" : "none"} aria-hidden />
+                {savedOnly ? "Show all expenses" : "Saved expenses"} <b>{list.size}</b>
+              </button>
+              {list.size > 0 && <button type="button" onClick={() => window.print()}>
+                <Printer size={18} aria-hidden /> Print list
+              </button>}
+            </div>
+            <p className={s.hint}>Your list stays on this page until you leave. Print it to keep a copy.</p>
+          </section>
+          <section className={s.results} aria-label="Expense categories">
+            <div className={s.resultTitle}>
+              <h2>{savedOnly ? "Your shortlist" : query ? "Search results" : "Browse by category"}</h2>
+              <p role="status">{count} {count === 1 ? "expense" : "expenses"}</p>
+            </div>
+            <p className={s.note}>
+              General guidance for UK taxpayers. Eligibility depends on your circumstances.
+              Check with a qualified accountant before claiming.
+            </p>
+            {categories.length === 0 && (
+              <div className={s.empty}>
+                <p>{savedOnly && !list.size ? "Use the bookmark beside an expense to save it here." : "No matches. Try a different search."}</p>
+                <button type="button" onClick={() => changeView(entityType, false)}>Browse all expenses</button>
               </div>
             )}
-          </>
-        )}
+            {categories.map(({title, expenses}, i) => {
+              const open = (savedOnly || !!query) !== expanded.has(title);
+              const id = "expenses-" + i;
+              return (
+                <div className={s.row} key={title}>
+                  <h3><button aria-expanded={open} aria-controls={id} type="button"
+                    onClick={() => setExpanded(prev => toggle(prev, title))}>
+                    {title} <span>{expenses.length}</span><ChevronDown size={21} aria-hidden />
+                  </button></h3>
+                  <ul id={id} hidden={!open}>
+                    {open && expenses.map(expense => {
+                      const kept = list.has(expense.name);
+                      return <li key={expense.name}>
+                        <div><h4>{expense.name}</h4><p>{expense.description}</p>
+                          {expense.name === "Use-of-home simplified expenses" &&
+                            <a className={s.textLink} href="https://www.gov.uk/simpler-income-tax-simplified-expenses/working-from-home">
+                              Check the monthly rates on GOV.UK <ArrowUpRight size={16} aria-hidden />
+                            </a>}
+                          {expense.name === "Use-of-home actual costs" &&
+                            <Link className={s.textLink} href="/home-expense-calculator">Calculate your share <ArrowUpRight size={16} aria-hidden /></Link>}
+                        </div>
+                        <button className={s.bookmark} type="button" aria-pressed={kept}
+                          aria-label={"Save " + expense.name} onClick={() => setSaved(prev => ({
+                            ...prev, [entityType]: toggle(prev[entityType], expense.name),
+                          }))}>
+                          {kept ? <Check size={20} aria-hidden /> : <Bookmark size={19} aria-hidden />}
+                        </button>
+                      </li>;
+                    })}
+                  </ul>
+                </div>
+              );
+            })}
+          </section>
+        </div>
+        <section className={s.cta}>
+          <div><h2>Unsure what to claim?</h2>
+            <p>Bring your list to a free call with Josh. We’ll go through your business costs together.</p>
+          </div>
+          <a className={s.button} href={CAL_LINK}><CalendarDays size={21} aria-hidden />Book a free call</a>
+        </section>
       </div>
+      <section className={s.printList}>
+        <h2>Figures · Expenses to discuss</h2>
+        <p>{entityType === "soleTrader" ? "Sole trader" : "Limited company"} · Check eligibility with your accountant before claiming.</p>
+        {EXPENSE_DATA[entityType].flatMap(group => group.expenses)
+          .filter(expense => list.has(expense.name))
+          .map(expense => <div key={expense.name}><strong>{expense.name}</strong><p>{expense.description}</p></div>)}
+        <p>tryfigures.com/tax-deductible-expenses</p>
+      </section>
     </div>
   );
 }

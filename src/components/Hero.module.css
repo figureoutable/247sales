@@ -92,6 +92,8 @@
 .help:hover { text-decoration-thickness: 2px; }
 
 .film {
+  --lime: #c6fa36;
+  --ink: #111512;
   position: relative;
   width: 100%;
   aspect-ratio: 1280 / 826;

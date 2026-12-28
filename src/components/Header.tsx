@@ -5,6 +5,7 @@ import Image from "next/image";
 import { usePathname } from "next/navigation";
 import { useState } from "react";
 import {
+  CAL_LINK,
   CONTACT_PHONE_DISPLAY,
   CONTACT_PHONE_TEL,
   FINANCE_DASHBOARD_URL,
@@ -34,15 +35,15 @@ export function Header({ hideMainNav = false }: HeaderProps) {
 
   return (
     <header className="sticky top-0 z-50 border-b border-slate-200/80 bg-white/95 backdrop-blur supports-[backdrop-filter]:bg-white/80">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-[74px] w-[89%] max-w-[1320px] items-center justify-between lg:w-[87.5%]">
         <Link href="/" className="flex items-center" aria-label="Figures home">
-          <span className="flex h-12 items-center overflow-hidden rounded-sm bg-white px-1 sm:h-14">
+          <span className="flex h-12 items-center overflow-hidden rounded-sm bg-white sm:h-14">
             <Image
               src="/figures-logo.jpg"
               alt="Figures"
               width={200}
               height={56}
-              className="h-12 w-auto object-left object-contain sm:h-14"
+              className="h-12 w-auto max-w-[92px] object-left object-contain sm:h-14 sm:max-w-[122px]"
               priority
               unoptimized
             />
@@ -50,7 +51,7 @@ export function Header({ hideMainNav = false }: HeaderProps) {
         </Link>
 
         {!hideMainNav && (
-        <nav className="hidden lg:flex lg:items-center lg:gap-6" aria-label="Main">
+        <nav className="hidden lg:flex lg:items-center lg:gap-4 xl:gap-6" aria-label="Main">
           <div
             className="relative"
             onMouseEnter={() => setServicesOpen(true)}
@@ -137,32 +138,13 @@ export function Header({ hideMainNav = false }: HeaderProps) {
         </nav>
         )}
 
-        <div className="flex items-center gap-3 sm:gap-4">
-          {hideMainNav ? (
-            <a
-              href={`tel:${CONTACT_PHONE_TEL}`}
-              className="inline-flex items-center rounded-full bg-black px-4 py-2 text-sm font-bold text-white shadow-sm transition-colors hover:bg-slate-800"
-            >
-              {CONTACT_PHONE_DISPLAY}
-            </a>
-          ) : (
-            <>
-              <a
-                href={`tel:${CONTACT_PHONE_TEL}`}
-                className="hidden whitespace-nowrap text-sm font-bold text-slate-600 transition-colors hover:text-black sm:inline-block"
-              >
-                {CONTACT_PHONE_DISPLAY}
-              </a>
-              <a
-                href="https://cal.com/figures/discoverycall"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="hidden rounded-full bg-black px-4 py-2 text-sm font-medium text-white transition-colors hover:bg-slate-800 sm:inline-block"
-              >
-                Schedule a call
-              </a>
-            </>
-          )}
+        <div className="flex items-center gap-1 sm:gap-4">
+          <a href={`tel:${CONTACT_PHONE_TEL}`} className={(hideMainNav ? "hidden sm:inline-block" : "hidden md:inline-block") + " whitespace-nowrap text-sm font-bold text-[#262e26] hover:underline"}>
+            {CONTACT_PHONE_DISPLAY}
+          </a>
+          <a href={hideMainNav ? "#book" : CAL_LINK} className="inline-flex items-center whitespace-nowrap rounded-full bg-[#111612] px-3 py-2.5 text-[13px] font-bold text-white hover:bg-[#333b32] sm:px-5 sm:py-3 sm:text-sm">
+            Book a free call
+          </a>
 
           {!hideMainNav && (
           <button
@@ -255,13 +237,13 @@ export function Header({ hideMainNav = false }: HeaderProps) {
               {CONTACT_PHONE_DISPLAY}
             </a>
             <a
-              href="https://cal.com/figures/discoverycall"
+              href={CAL_LINK}
               target="_blank"
               rel="noopener noreferrer"
               className="rounded-full bg-black px-4 py-3 text-center text-sm font-medium text-white hover:bg-slate-800"
               onClick={() => setOpen(false)}
             >
-              Schedule a call
+              Book a free call
             </a>
           </div>
         </div>

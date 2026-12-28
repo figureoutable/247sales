@@ -1,0 +1,12 @@
+.box { padding:clamp(22px,3.5vw,54px); border-radius:clamp(21px,2.1vw,32px); background:#111612; color:white; }
+.box h2 { font-size:clamp(29px,2.6vw,38px); line-height:1.08; letter-spacing:-.045em; font-weight:700; }
+.box label { color:white; font-size:16px; font-weight:600; }
+.box input,.box textarea { background:#242b25; border:1px solid #626b5e; border-radius:11px; color:white; font-size:16px; }
+.box :is(input,textarea):focus { outline:2px solid #c6fa36; outline-offset:1px; }
+.box button { background:#c6fa36; color:#111612; padding:14px; cursor:pointer; }
+.box button:hover { background:#b7ef20; }
+.box button:disabled { cursor:progress; }
+.box p,.box p span { color:#cdd3c9; font-size:15px; }
+.box p a { color:white; text-decoration:underline; text-underline-offset:3px; overflow-wrap:anywhere; }
+.box [role="status"] { color:#c6fa36; }
+.box [role="alert"] { color:#ffc3ac; }

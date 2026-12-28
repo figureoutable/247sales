@@ -54,6 +54,19 @@ export function ToolWorkspace({ slug, hub }: { slug: ToolSlug; hub?: boolean }) 
           <Link href="/privacypolicy#free-tools">How we use your data <ArrowUpRight aria-hidden size={16} /></Link>
         </section>
       </div>
+      <section className={s.moreTools}>
+        <h2>More free tools and guides</h2>
+        <div className={s.directory}>
+          {[
+            ["/home-expense-calculator", "Working from home calculator"],
+            ["/tax-deductible-expenses", "Business expense finder"],
+            ["/mtdincometax", "Making Tax Digital checker"],
+            ["/checklists", "Accounting checklists"],
+            ["/finance-dashboard", "Interactive finance dashboards"],
+            ["/fractionalcfo", "Fractional CFO cash flow demo"],
+          ].map(([path, label]) => <Link href={path} key={path}>{label}<ArrowUpRight size={31} aria-hidden /></Link>)}
+        </div>
+      </section>
     </div>
   </div>;
 }

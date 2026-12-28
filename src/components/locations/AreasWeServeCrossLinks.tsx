@@ -1,58 +1,31 @@
 import Link from "next/link";
-import { SURREY_TOWN_PAGES } from "@/data/locations-surrey-towns";
-import { SW_LONDON_TOWN_PAGES } from "@/data/locations-sw-towns";
-import { SURREY_HUB_PATH, SW_LONDON_HUB_PATH, townPath } from "@/data/locations";
+import { ArrowUpRight } from "lucide-react";
+import { ALL_TOWN_PAGES, LOCATIONS_PATH, SURREY_HUB_PATH, SW_LONDON_HUB_PATH, townPath } from "@/data/locations";
+import s from "./Enquiry.module.css";
 
-export function AreasWeServeCrossLinks() {
+export const regions = {
+  surrey: { name: "Surrey", path: SURREY_HUB_PATH, anchor: "locations-surrey-section" },
+  "south-west-london": { name: "South West London", path: SW_LONDON_HUB_PATH, anchor: "locations-sw-section" },
+} as const;
+
+export function AreasWeServeCrossLinks({ exclude, hub = false }: { exclude?: string; hub?: boolean }) {
   return (
-    <section className="mt-16 border-t border-slate-200 pt-12" aria-labelledby="areas-we-serve-heading">
-      <h2 id="areas-we-serve-heading" className="text-2xl font-bold text-slate-900">
-        Areas we serve
-      </h2>
-      <p className="mt-3 text-slate-600">
-        Figures is based in Woking and works with SMEs across Surrey and South West London. Explore a local page for
-        more detail, or{" "}
-        <Link href="/locations" className="font-medium text-slate-900 underline-offset-2 hover:underline">
-          view all areas we serve
-        </Link>
-        .
-      </p>
-      <div className="mt-8 grid gap-10 sm:grid-cols-2">
-        <div>
-          <p className="text-sm font-semibold text-slate-900">
-            <Link href={SURREY_HUB_PATH} className="hover:underline">
-              Surrey
-            </Link>
-          </p>
-          <ul className="mt-3 space-y-2">
-            {SURREY_TOWN_PAGES.map((t) => (
-              <li key={t.slug}>
-                <Link href={townPath("surrey", t.slug)} className="text-sm text-slate-600 underline-offset-2 hover:text-black hover:underline">
-                  {t.listLabel}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
-        <div>
-          <p className="text-sm font-semibold text-slate-900">
-            <Link href={SW_LONDON_HUB_PATH} className="hover:underline">
-              South West London
-            </Link>
-          </p>
-          <ul className="mt-3 space-y-2">
-            {SW_LONDON_TOWN_PAGES.map((t) => (
-              <li key={t.slug}>
-                <Link
-                  href={townPath("south-west-london", t.slug)}
-                  className="text-sm text-slate-600 underline-offset-2 hover:text-black hover:underline"
-                >
-                  {t.listLabel}
-                </Link>
-              </li>
-            ))}
-          </ul>
-        </div>
+    <section className={s.section} aria-labelledby="areas-we-serve-heading">
+      <h2 id="areas-we-serve-heading">{hub ? "Choose a region" : exclude ? "Other areas we serve" : "Areas we serve"}</h2>
+      {!hub && (
+        <p>Our team is based in Woking. <Link href={LOCATIONS_PATH} className={s.textLink}>View all locations</Link></p>
+      )}
+      <div className={s.columns}>
+        {Object.values(regions).map(({ name, path, anchor }) => (
+          <div key={path} id={anchor}>
+            <h3><Link href={path}>{name}<ArrowUpRight aria-hidden /></Link></h3>
+            <ul className={s.links}>
+              {ALL_TOWN_PAGES.filter((t) => regions[t.region].path === path && t.slug !== exclude).map((t) => (
+                <li key={t.slug}><Link href={townPath(t.region, t.slug)}>{t.listLabel}</Link></li>
+              ))}
+            </ul>
+          </div>
+        ))}
       </div>
     </section>
   );

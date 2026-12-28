@@ -1,6 +1,8 @@
 "use client";
 
-import { useState } from "react";
+import { Activity, useState } from "react";
+import { BriefcaseBusiness, ChevronLeft, ChevronRight, Monitor, Scissors } from "lucide-react";
+import s from "./FinanceDemoCarousel.module.css";
 import { barbershopDemoBundle, recruitmentDemoBundle, saasDemoBundle } from "@/data/demo-bundles";
 import { BarbershopLogo, RecruitmentLogo, RecruitmentMark } from "./DemoBrandLogos";
 import { FinanceDemoDashboard, type FinanceDemoUiLabels } from "./FinanceDemoDashboard";
@@ -9,7 +11,9 @@ import { GloxLogo, GloxMark } from "./GloxLogo";
 const SLIDES = [
   {
     id: "saas",
-    label: "B2B SaaS",
+    label: "Software",
+    measure: "Recurring revenue",
+    icon: Monitor,
     bundle: saasDemoBundle,
     logo: <GloxLogo size="md" />,
     ui: {
@@ -28,7 +32,9 @@ const SLIDES = [
   },
   {
     id: "barbershop",
-    label: "Barber Shop",
+    label: "Barbershop",
+    measure: "Sales per chair",
+    icon: Scissors,
     bundle: barbershopDemoBundle,
     logo: <BarbershopLogo size="md" />,
     ui: {
@@ -46,6 +52,8 @@ const SLIDES = [
   {
     id: "recruitment",
     label: "Recruitment",
+    measure: "Placement fees",
+    icon: BriefcaseBusiness,
     bundle: recruitmentDemoBundle,
     logo: <RecruitmentLogo size="md" />,
     ui: {
@@ -64,70 +72,48 @@ const SLIDES = [
 ] as const;
 
 export function FinanceDemoCarousel() {
-  const [i, setI] = useState(0);
+  const [index, setIndex] = useState(0);
+  const active = SLIDES[index];
+
+  function step(delta: number) {
+    setIndex(current => (current + delta + SLIDES.length) % SLIDES.length);
+  }
 
   return (
-    <div className="mx-auto w-full max-w-6xl">
-      <div className="mb-6 flex flex-col items-center justify-between gap-4 sm:flex-row">
-        <div className="flex items-center gap-2">
-          <button
-            type="button"
-            onClick={() => setI((v) => (v - 1 + SLIDES.length) % SLIDES.length)}
-            className="rounded-full border border-gray-300 bg-white px-4 py-2 text-sm font-semibold text-gray-800 shadow-sm transition-colors hover:bg-gray-50"
-            aria-label="Previous demo company"
-          >
-            ← Previous
-          </button>
-          <button
-            type="button"
-            onClick={() => setI((v) => (v + 1) % SLIDES.length)}
-            className="rounded-full border border-gray-300 bg-white px-4 py-2 text-sm font-semibold text-gray-800 shadow-sm transition-colors hover:bg-gray-50"
-            aria-label="Next demo company"
-          >
-            Next →
-          </button>
-        </div>
-        <div className="flex flex-wrap justify-center gap-2">
-          {SLIDES.map((s, idx) => (
-            <button
-              key={s.id}
-              type="button"
-              onClick={() => setI(idx)}
-              className={`rounded-full px-4 py-2 text-sm font-semibold transition-colors ${
-                idx === i
-                  ? s.id === "barbershop"
-                    ? "bg-red-600 text-white"
-                    : s.id === "saas"
-                      ? "bg-orange-600 text-white"
-                      : "bg-blue-600 text-white"
-                  : "bg-gray-100 text-gray-700 hover:bg-gray-200"
-              }`}
-            >
-              {s.label}
+    <section aria-label="Example dashboards">
+      <div className={s.controls}>
+        <div className={s.keys} role="group" aria-label="Choose a demo company">
+          {SLIDES.map(({ id, label, icon: Icon, measure }, i) => (
+            <button key={id} type="button" className={s.key} aria-pressed={i === index}
+              aria-controls="demo-dashboard" onClick={() => setIndex(i)}>
+              <Icon size={24} strokeWidth={1.8} aria-hidden />
+              <span>{label}<small>{measure}</small></span>
             </button>
           ))}
         </div>
+        <div className={s.arrows}>
+          <button type="button" aria-label="Previous demo company" onClick={() => step(-1)}>
+            <ChevronLeft size={21} aria-hidden />
+          </button>
+          <button type="button" aria-label="Next demo company" onClick={() => step(1)}>
+            <ChevronRight size={21} aria-hidden />
+          </button>
+        </div>
       </div>
 
-      <div className="w-full overflow-hidden rounded-2xl">
-        <div
-          className="flex transition-transform duration-500 ease-out"
-          style={{
-            width: `${SLIDES.length * 100}%`,
-            transform: `translateX(-${(i * 100) / SLIDES.length}%)`,
-          }}
-        >
-          {SLIDES.map((s) => (
-            <div
-              key={s.id}
-              className="flex-shrink-0 px-0 sm:px-1"
-              style={{ width: `${100 / SLIDES.length}%` }}
-            >
-              <FinanceDemoDashboard bundle={s.bundle} logo={s.logo} ui={s.ui} />
-            </div>
+      <div className={s.frame} id="demo-dashboard">
+        <div className={s.caption}>
+          <span role="status" aria-atomic="true">{active.ui.companyName}</span>
+          <span>Example figures</span>
+        </div>
+        <div className={s.dashboard}>
+          {SLIDES.map(({ id, bundle, logo, ui }, i) => (
+            <Activity key={id} mode={i === index ? "visible" : "hidden"}>
+              <FinanceDemoDashboard bundle={bundle} logo={logo} ui={ui} />
+            </Activity>
           ))}
         </div>
       </div>
-    </div>
+    </section>
   );
 }

@@ -1,5 +1,6 @@
 "use client";
 
+import s from "./landing/Contact.module.css";
 import { useState } from "react";
 import { CONTACT_EMAIL } from "@/lib/constants";
 
@@ -50,8 +51,8 @@ export function ContactForm({ align = "center" }: ContactFormProps) {
   const isLeft = align === "left";
 
   return (
-    <div className={`mt-12 ${isLeft ? "text-left" : "text-center"}`}>
-      <h2 className="text-lg font-semibold text-slate-900">Send a message</h2>
+    <div className={`${s.box} ${isLeft ? "text-left" : "text-center"}`}>
+      <h2>Send a message</h2>
       <form
         onSubmit={handleSubmit}
         className="mt-6 space-y-4"
@@ -66,7 +67,7 @@ export function ContactForm({ align = "center" }: ContactFormProps) {
             name="name"
             type="text"
             required
-            autoComplete="name"
+            autoComplete="name" maxLength={150}
             className="mt-1 block w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 shadow-sm focus:border-primary focus:ring-1 focus:ring-primary"
           />
         </div>
@@ -79,7 +80,7 @@ export function ContactForm({ align = "center" }: ContactFormProps) {
             name="email"
             type="email"
             required
-            autoComplete="email"
+            autoComplete="email" maxLength={254}
             className="mt-1 block w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 shadow-sm focus:border-primary focus:ring-1 focus:ring-primary"
           />
         </div>
@@ -90,7 +91,7 @@ export function ContactForm({ align = "center" }: ContactFormProps) {
           <textarea
             id="message"
             name="message"
-            rows={4}
+            rows={4} maxLength={12000}
             required
             className="mt-1 block w-full rounded-lg border border-slate-300 px-4 py-3 text-slate-900 shadow-sm focus:border-primary focus:ring-1 focus:ring-primary"
           />

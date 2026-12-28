@@ -1,38 +1,30 @@
 import type { Metadata } from "next";
+import { Phone } from "lucide-react";
 import { ContactForm } from "@/components/ContactForm";
-import { CalEmbed } from "@/components/CalEmbed";
+import { Booking, BookButton } from "@/components/landing/LeadSections";
+import { CONTACT_PHONE_DISPLAY, CONTACT_PHONE_TEL } from "@/lib/constants";
+import s from "@/components/landing/Landing.module.css";
 
 export const metadata: Metadata = {
   title: "Contact a Chartered Accountant in Surrey & London",
   alternates: { canonical: "/contact" },
-  description:
-    "Get in touch with Figures. Send a message or schedule a discovery call. UK accounting and advisory for founders and small businesses.",
+  description: "Get in touch with Figures. Send a message or schedule a discovery call. UK accounting and advisory for founders and small businesses.",
 };
 
 export default function ContactPage() {
-  return (
-    <div className="px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
-      <div className="mx-auto max-w-6xl text-center">
-        <h1 className="text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl">
-          Get in touch
-        </h1>
-        <p className="mt-4 text-lg text-slate-600">
-          Send us a message or book a call. We’ll get back to you quickly.
-        </p>
-        <div className="mx-auto max-w-xl">
-          <ContactForm />
+  return <div className={s.page}>
+    <div className={`${s.wrap} ${s.hero}`}>
+      <div className={s.copy}>
+        <p className={s.brow}>Get in touch with Figures</p>
+        <h1>What’s on <br/><mark>your mind?</mark></h1>
+        <p>Whether you’re changing accountants or planning your next hire, tell us a little about your business and what you need help with.</p>
+        <div className={s.actions}>
+          <BookButton />
+          <a className={s.textLink} href={`tel:${CONTACT_PHONE_TEL}`}><Phone size={17} aria-hidden />{CONTACT_PHONE_DISPLAY}</a>
         </div>
-
-        <section className="mt-16" aria-labelledby="book-call-heading">
-          <h2 id="book-call-heading" className="text-2xl font-bold text-slate-900 sm:text-3xl">
-            Or book a call directly
-          </h2>
-          <p className="mt-2 text-slate-600">
-            Pick a time that works for you — no need to leave this page.
-          </p>
-          <CalEmbed className="mt-6" />
-        </section>
       </div>
+      <ContactForm align="left" />
     </div>
-  );
+    <Booking prompt="Choose a time to speak to Josh about your business." />
+  </div>;
 }

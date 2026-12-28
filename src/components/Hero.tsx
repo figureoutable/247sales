@@ -8,7 +8,7 @@ import { CAL_LINK } from "@/lib/constants";
 import { ChecklistsSection } from "@/components/ChecklistsSection";
 import styles from "./Hero.module.css";
 
-function IntroFilm() {
+export function IntroFilm() {
   const [open, setOpen] = useState(false);
   const [failed, setFailed] = useState(false);
   const poster = useRef<HTMLButtonElement>(null);

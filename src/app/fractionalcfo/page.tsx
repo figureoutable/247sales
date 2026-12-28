@@ -1,136 +1,65 @@
-import { BookingFrame } from "@/components/CalEmbed";
 import type { Metadata } from "next";
+import Link from "next/link";
 import Image from "next/image";
+import { ArrowDown, ArrowUpRight } from "lucide-react";
+import { CfoModel } from "@/components/landing/CfoModel";
+import { LeadFilm } from "@/components/landing/LeadFilm";
+import { BookButton, Booking, CampaignFooter } from "@/components/landing/LeadSections";
+import { Header } from "@/components/Header";
+import s from "@/components/landing/Landing.module.css";
 
 export const metadata: Metadata = {
   title: "Fractional CFO for UK Startups & Scale-ups",
   alternates: { canonical: "/fractionalcfo" },
-  description:
-    "Senior finance leadership from £999 a month. No recruitment, no overhead, no long-term commitment. Book a free discovery call.",
+  description: "Senior finance leadership from £999 a month. Explore a cash flow scenario, view sample CFO reports and book a free call with Figures.",
 };
 
+const reports = [
+  ["How are sales tracking?", "Ecommerce management report", "ecommerce-management-report-sample", "sample-ecommerce-management-report"],
+  ["Can we get paid sooner?", "Invoice finance market review", "invoice-finance-report", "sample-invoice-finance-review"],
+  ["What can we afford to spend?", "Marketing agency budget and forecast", "marketing-agency-budget-financial-plan", "sample-marketing-agency-forecast"],
+];
+
 export default function FractionalCFOPage() {
-  return (
-    <div className="min-h-screen bg-white">
-      {/* SECTION 1 — HEADLINE */}
-      <section className="px-4 pt-16 pb-2 sm:px-6 sm:pt-20 sm:pb-4 lg:px-8">
-        <div className="mx-auto max-w-3xl text-center">
-          <h1 className="text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl lg:text-4xl">
-            <span className="block">Your business deserves a CFO</span>
-            <span className="mt-2 block">You just don&apos;t need a full-time one</span>
-          </h1>
-          <p className="mt-6 text-lg text-slate-600 sm:text-xl">
-            The average CFO costs £100k+ a year. With Figures, you get the same expertise at a fraction of the cost.
-            No recruitment, no overhead, no lock-in.
-          </p>
+  return <>
+    <Header hideMainNav />
+    <main className={s.page}>
+      <div className={`${s.wrap} ${s.hero}`}>
+        <div className={s.copy}>
+          <p className={s.brow}>Fractional CFO for UK founders</p>
+          <h1>Your CFO, <br/>without the <br/><mark>full-time hire.</mark></h1>
+          <p>Can you afford another hire? How long will your cash last? We build the forecasts and work through the decisions with you, from <strong>£999 a month.</strong></p>
+          <div className={s.actions}>
+            <BookButton />
+            <a className={s.textLink} href="#reports">See sample reports <ArrowDown size={17} aria-hidden /></a>
+          </div>
         </div>
-      </section>
-
-      {/* SECTION 3 — VIDEO */}
-      <section className="px-4 pt-2 pb-6 sm:px-6 sm:pt-4 sm:pb-8 lg:px-8">
-        <div className="mx-auto max-w-3xl">
-          <div className="aspect-video w-full overflow-hidden rounded-2xl bg-slate-100">
-            <iframe
-              src="https://www.youtube.com/embed/IMINKKOOWgE"
-              title="How Figures fractional CFO works"
-              className="h-full w-full"
-              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-              allowFullScreen
-            />
+        <CfoModel />
+      </div>
+      <section id="reports" className={s.paper}>
+        <div className={s.wrap}>
+          <h2>See a CFO’s work <mark>up close.</mark></h2>
+          <p className={s.subtitle}>Open any sample report to see how we’d answer a real business question.</p>
+          <div className={s.docs}>
+            {reports.map(([question,title,file,image]) =>
+              <a key={file} href={`/sample-reports/${file}.pdf`} target="_blank" rel="noopener noreferrer">
+                <span className={s.sheet}><Image src={`/sample-reports/${image}.png`} fill sizes="(min-width: 800px) 30vw, 88vw" alt="" /></span>
+                <h3>{question}</h3>
+                <p>{title}</p>
+                <strong>View PDF <ArrowUpRight size={18} aria-hidden /></strong>
+              </a>)}
           </div>
         </div>
       </section>
-
-      {/* SECTION 4 — WHAT YOU GET */}
-      <section className="px-4 pt-6 pb-16 sm:px-6 sm:pt-8 sm:pb-20 lg:px-8">
-        <div className="mx-auto max-w-5xl">
-          <h2 className="text-center text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
-            See what quality finance support looks like, explore our sample reports:
-          </h2>
-
-          {/* Sample reports */}
-          <div className="mt-10 mx-auto max-w-5xl text-center sm:mt-16">
-            <div className="mt-6 grid grid-cols-1 gap-6 sm:grid-cols-3 sm:gap-8">
-              <div className="mx-auto w-full max-w-sm">
-                <a
-                  href="/sample-reports/ecommerce-management-report-sample.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="block overflow-hidden rounded-xl border-2 border-slate-200 bg-white shadow-sm transition-shadow hover:border-slate-300 hover:shadow-md focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2"
-                  aria-label="View sample — Revenue Performance & Forecast (PDF)"
-                >
-                  <Image
-                    src="/sample-reports/sample-ecommerce-management-report.png"
-                    alt="Revenue Performance & Forecast — Ecommerce Management Report"
-                    width={480}
-                    height={320}
-                    className="h-auto w-full object-cover"
-                  />
-                </a>
-                <p className="mt-2 text-center text-sm font-medium text-slate-700">
-                  Ecommerce — Management Report
-                </p>
-              </div>
-              <div className="mx-auto w-full max-w-sm">
-                <a
-                  href="/sample-reports/invoice-finance-report.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="block overflow-hidden rounded-xl border-2 border-slate-200 bg-white shadow-sm transition-shadow hover:border-slate-300 hover:shadow-md focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2"
-                  aria-label="View sample — Invoice Finance Market Review (PDF)"
-                >
-                  <Image
-                    src="/sample-reports/sample-invoice-finance-review.png"
-                    alt="Invoice Finance — Market Review"
-                    width={480}
-                    height={320}
-                    className="h-auto w-full object-cover"
-                  />
-                </a>
-                <p className="mt-2 text-center text-sm font-medium text-slate-700">
-                  Invoice Finance — Market Review
-                </p>
-              </div>
-              <div className="mx-auto w-full max-w-sm">
-                <a
-                  href="/sample-reports/marketing-agency-budget-financial-plan.pdf"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="block overflow-hidden rounded-xl border-2 border-slate-200 bg-white shadow-sm transition-shadow hover:border-slate-300 hover:shadow-md focus:outline-none focus:ring-2 focus:ring-slate-400 focus:ring-offset-2"
-                  aria-label="View sample — Current Position & Opportunities (PDF)"
-                >
-                  <Image
-                    src="/sample-reports/sample-marketing-agency-forecast.png"
-                    alt="Current Position & Opportunities — Marketing Agency Budget & Financial Plan"
-                    width={480}
-                    height={320}
-                    className="h-auto w-full object-cover"
-                  />
-                </a>
-                <p className="mt-2 text-center text-sm font-medium text-slate-700">
-                  Marketing Agency — Budget &amp; Financial Plan
-                </p>
-              </div>
-            </div>
-          </div>
+      <section className={`${s.wrap} ${s.split}`}>
+        <LeadFilm cfo />
+        <div><h2>What would you ask your CFO?</h2>
+          <p className={s.subtitle}>Bring one decision to the call. We’ll work out which numbers you need, what could change the outcome and what to track each month.</p>
+          <div className={s.actions}><BookButton /><Link className={s.textLink} href="/finance-dashboard">Try a dashboard <ArrowUpRight size={18} aria-hidden /></Link></div>
         </div>
       </section>
-
-      {/* SECTION 6 — BOOKING CALENDAR */}
-      <section className="border-t border-slate-200 bg-slate-50/30 px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
-        <div className="mx-auto max-w-4xl">
-          <h2 className="text-center text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
-            Book your free 30-minute discovery call
-          </h2>
-          <p className="mt-4 text-center text-lg text-slate-600">
-            No obligation. No hard sell. An honest conversation about
-            whether we are the right fit.
-          </p>
-          <div className="mt-10 w-full">
-            <BookingFrame className="h-[700px] w-full" />
-          </div>
-        </div>
-      </section>
-    </div>
-  );
+      <Booking prompt="Pick a time to talk through your plans with Josh." />
+    </main>
+    <CampaignFooter />
+  </>;
 }

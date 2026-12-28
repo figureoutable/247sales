@@ -17,6 +17,9 @@ const FOOTER_LINKS = [
   { href: "/services", label: "Services" },
   { href: "/about", label: "About" },
   { href: "/tools", label: "Free tools" },
+  { href: "/checklists", label: "Checklists" },
+  { href: "/home-expense-calculator", label: "Home expense calculator" },
+  { href: "/fractionalcfo", label: "Fractional CFO" },
   { href: "/blog", label: "Blog" },
   { href: FINANCE_DASHBOARD_URL, label: "Finance Dashboard" },
   { href: "/contact", label: "Contact" },
@@ -114,7 +117,7 @@ export function Footer() {
                 rel="noopener noreferrer"
                 className="text-sm text-slate-600 transition-colors hover:text-black"
               >
-                Schedule a call
+                Book a free call
               </a>
             </nav>
 

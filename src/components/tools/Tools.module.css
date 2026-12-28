@@ -174,3 +174,11 @@
   }
   body:has(.report) { display:block; }
 }
+
+.moreTools { margin-top:18px; border-top:1px solid #d6dad0; padding:32px 0 12px; }
+.moreTools h2 { font-size:clamp(27px,2.7vw,38px); line-height:1.12; letter-spacing:-.045em; font-weight:700; }
+.directory { margin-top:20px; display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:0 4%; }
+.directory a { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:20px 0; font-weight:700; border-bottom:1px solid #d6dad0; }
+.directory svg { flex:none; background:#e4e8e1; padding:6px; border-radius:50%; }
+.directory a:hover svg, .directory a:focus-visible svg { background:var(--lime); }
+@media(max-width:690px){ .directory { grid-template-columns:1fr; } }

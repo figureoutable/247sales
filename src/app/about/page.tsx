@@ -1,5 +1,9 @@
+import Link from "next/link";
 import type { Metadata } from "next";
-import { CalEmbed } from "@/components/CalEmbed";
+import { ArrowDown } from "lucide-react";
+import { IntroFilm } from "@/components/Hero";
+import { BookButton, Booking } from "@/components/landing/LeadSections";
+import s from "@/components/landing/Landing.module.css";
 
 export const metadata: Metadata = {
   title: { absolute: "Joshua Lee, ICAS Chartered Accountant | Figures" },
@@ -9,49 +13,27 @@ export const metadata: Metadata = {
 };
 
 export default function AboutPage() {
-  return (
-    <div className="px-4 py-16 sm:px-6 sm:py-20 lg:px-8 lg:py-24">
-      <div className="mx-auto max-w-3xl">
-        <h1 className="text-4xl font-bold tracking-tight text-slate-900 sm:text-5xl dark:text-white">
-          Meet Josh
-        </h1>
-
-        <div className="mt-12 space-y-10 text-slate-600 dark:text-zinc-400">
-          <p>
-            Figures was founded in 2022 with a simple idea — that growing businesses deserve the same
-            quality of financial thinking that big corporations pay millions for, without the price tag
-            or the runaround.
-          </p>
-
-          <p>
-            Before founding Figures, Josh worked at EY in Turnaround and Restructuring, working on some of the
-            most high-profile engagements of recent years including Credit Suisse, Metro Bank and Lloyds Bank. Before that he trained
-            in Assurance auditing companies such as UBS and Mizuho Investment Bank and spent time at Barclays and Crown Agents Bank in
-            management accounting roles.
-          </p>
-
-          <p>
-            He has seen first-hand what good financial management looks like — and what happens when
-            it breaks down. That experience shapes everything about how Figures works.
-          </p>
-
-          <p>
-            Today Figures is a team of three, serving founders and growing businesses across the UK.
-            We provide fractional CFO services, management reporting, financial planning and core
-            accounting — with Big Four rigour and the kind of responsiveness you would never get from
-            a big firm.
-          </p>
-        </div>
-
-        <div className="mt-16 rounded-2xl bg-slate-50 p-8 text-center dark:bg-zinc-900/50">
-          <p className="text-lg font-medium text-slate-900 dark:text-white">
-            Fancy a chat? Book a discovery call and we’ll tell you more.
-          </p>
-          <div className="mt-6">
-            <CalEmbed className="mx-auto max-w-2xl" />
-          </div>
+  return <div className={s.page}>
+    <div className={`${s.wrap} ${s.hero}`}>
+      <div className={s.copy}>
+        <p className={s.brow}>Josh Lee · ICAS Chartered Accountant</p>
+        <h1>Meet <mark>Josh</mark></h1>
+        <p>Josh co-founded Figures in 2022 to give small business owners the kind of financial advice he’d seen big companies rely on at EY.</p>
+        <div className={s.actions}>
+          <BookButton /><a className={s.textLink} href="#story">More about Josh <ArrowDown size={17} aria-hidden /></a>
         </div>
       </div>
+      <IntroFilm />
     </div>
-  );
+    <section id="story" className={s.paper}>
+      <div className={`${s.wrap} ${s.info}`}>
+        <h2>Before Figures</h2>
+        <p>At EY, Josh worked in Turnaround and Restructuring on engagements including Credit Suisse, Metro Bank and Lloyds Bank. He trained in Assurance, auditing businesses including UBS and Mizuho Investment Bank, and worked in management accounting at Barclays and Crown Agents Bank.</p>
+        <h2>What that means for your business</h2>
+        <p>Today, the team of three works with founders across the UK. Alongside accounting and tax, we help owners make sense of their monthly results, plan for growth and decide when they can afford to hire.</p>
+        <div><Link className={s.textLink} href="/services">Explore our services</Link></div>
+      </div>
+    </section>
+    <Booking prompt="Bring a question about your accounts or a decision you’re weighing up." />
+  </div>;
 }
