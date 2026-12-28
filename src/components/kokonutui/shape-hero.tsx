@@ -10,7 +10,7 @@
  * @github: https://github.com/kokonut-labs/kokonutui
  */
 
-import { motion } from "motion/react";
+import { motion, type Variants } from "motion/react";
 import { Pacifico } from "next/font/google";
 import { cn } from "@/lib/utils";
 
@@ -102,7 +102,7 @@ export default function ShapeHero({
   subtitle?: string;
   actions?: React.ReactNode;
 }) {
-  const fadeUpVariants = {
+  const fadeUpVariants: Variants = {
     hidden: { opacity: 0, y: 30 },
     visible: (i: number) => ({
       opacity: 1,
@@ -216,7 +216,7 @@ export default function ShapeHero({
             animate="visible"
             custom={1}
             initial="hidden"
-            variants={fadeUpVariants as any}
+            variants={fadeUpVariants}
           >
             <h1 className="mb-6 font-bold text-4xl tracking-tight sm:text-6xl md:mb-8 md:text-8xl">
               <span className="bg-linear-to-b from-black to-black/80 bg-clip-text text-transparent dark:from-white dark:to-white/80">
@@ -237,7 +237,7 @@ export default function ShapeHero({
             animate="visible"
             custom={2}
             initial="hidden"
-            variants={fadeUpVariants as any}
+            variants={fadeUpVariants}
           >
             <p className="mx-auto mb-8 max-w-xl px-4 font-light text-base text-black/40 leading-relaxed tracking-wide sm:text-lg md:text-xl dark:text-white/40">
               {subtitle}

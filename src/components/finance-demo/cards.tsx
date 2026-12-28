@@ -1,7 +1,7 @@
 "use client";
 
 import { differenceInDays, startOfDay } from "date-fns";
-import { useEffect, useState, type CSSProperties } from "react";
+import { useSyncExternalStore, type CSSProperties } from "react";
 import {
   Line,
   LineChart,
@@ -28,9 +28,6 @@ export function DashboardStatCard({
   subStyle?: CSSProperties;
   trend?: number[];
 }) {
-  const [mounted, setMounted] = useState(false);
-  useEffect(() => setMounted(true), []);
-
   return (
     <div className="min-w-0 rounded-xl border border-gray-100 bg-white p-4 shadow-sm transition-transform duration-200 hover:scale-[1.01]">
       <p className="text-xs font-semibold uppercase tracking-wide text-gray-500">{title}</p>
@@ -40,13 +37,17 @@ export function DashboardStatCard({
           {sub}
         </p>
       )}
-      {mounted && trend && trend.length > 0 && <TrendSparkline values={trend} />}
+      {trend && trend.length > 0 && <TrendSparkline values={trend} />}
     </div>
   );
 }
 
+const subscribe = () => () => {};
+
 function TrendSparkline({ values }: { values: number[] }) {
   const pal = useChartAccent();
+  const hydrated = useSyncExternalStore(subscribe, () => true, () => false);
+  if (!hydrated) return null;
   return (
     <div className="mt-3 h-12 min-h-[48px] w-full min-w-0">
       <ResponsiveContainer width="100%" height="100%">

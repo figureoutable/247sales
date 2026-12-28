@@ -1,68 +1,27 @@
-export const body = `For UK limited companies, finding ways to reduce corporation tax legally can significantly enhance profitability and cash flow. Effective tax planning is crucial for small business owners and directors seeking to optimise their financial resources while remaining compliant with HMRC regulations.
+export const body = `A supplier offers you a £4,000 machine before your year end. If the full cost qualifies for immediate relief and your company pays Corporation Tax at 25% on that slice of profit, the saving could be £1,000. You still spend £3,000 after tax. Buy it if it earns its keep.
 
-## Understanding Corporation Tax in the UK
+Here are five checks worth making before you commit to spending.
 
-Corporation tax is a levy placed on the profits of UK-based companies. As of the current tax year, the standard rate is set at 25%, though it is essential to stay informed about any changes to this rate. Ensuring your business is paying the correct amount of corporation tax can be complex, but there are legal methods to reduce your liability.
+## 1. Look for costs you've already incurred
 
-### Key Strategies for Corporation Tax Savings
+Reconcile supplier statements, staff expense claims and recurring card payments. Look for genuine business costs paid personally by a director. Keep the receipts and document the business purpose. Check private use, client entertainment and capital purchases separately before treating anything as deductible.
 
-1. **Utilise Allowable Deductions**
-   
-   One of the most straightforward methods to reduce your corporation tax liability is by maximising allowable deductions. These are expenses that HMRC permits you to subtract from your total income, thus lowering your taxable profits. Examples include:
-   
-   - **Staff Costs**: Salaries, pensions, and benefits
-   - **Office Costs**: Rent, utilities, and business rates
-   - **Professional Fees**: Legal and accountancy fees
-   - **Travel and Subsistence**: Business travel and accommodation
-   
-   By keeping meticulous records and receipts, you can ensure these deductions are accurately claimed.
+## 2. Check your equipment register
 
-2. **Invest in Capital Allowances**
+The [Annual Investment Allowance](https://www.gov.uk/capital-allowances/annual-investment-allowance) can give a deduction for up to £1 million of qualifying plant and machinery in a normal 12-month period. Cars are excluded. Short periods and shared allowances can reduce the amount available.
 
-   Capital allowances allow businesses to deduct the cost of certain tangible capital assets, such as machinery or industrial buildings, from their taxable profits. This can lead to significant savings over time. For instance, the Annual Investment Allowance (AIA) provides a 100% deduction on qualifying expenditures up to a certain limit.
+List each purchase, its use, cost, contract date and payment terms. The date a supplier invoice arrives may not determine when a claim belongs.
 
-3. **Research and Development (R&D) Tax Credits**
+## 3. Match losses to profitable periods
 
-   If your company is involved in innovative projects, you might qualify for R&D tax credits. These credits can reduce your tax bill or even result in a payable tax credit. Projects that aim to advance scientific or technological knowledge could be eligible, covering costs like staff, materials, and utilities.
+If you made a trading loss, review how much you can set against other profits, carry back or carry forward. The order matters for cash flow. A claim against earlier taxable profits could release cash sooner. Check [HMRC's trading loss guidance](https://www.gov.uk/guidance/corporation-tax-calculating-and-claiming-a-loss) for the conditions and claim deadlines.
 
-4. **Effective Use of Losses**
+## 4. Check whether development work actually qualifies
 
-   Companies experiencing losses can utilise them to reduce corporation tax. These losses can be carried forward to offset against future profits or carried back to reclaim tax from previous years. Proper management of losses can provide a valuable cushion during challenging periods.
+A product can be new to your business without qualifying for R&D tax relief. Identify the scientific or technological advance, the uncertainty involved and how the team tried to resolve it. Check [HMRC's R&D criteria](https://www.gov.uk/guidance/corporation-tax-research-and-development-rd-relief) and any notification deadline before assuming a saving.
 
-5. **Consider the Timing of Income and Expenditure**
+## 5. Apply the right tax rate
 
-   Timing can play a crucial role in tax planning. By deferring income or accelerating expenses towards the end of the financial year, you may be able to manage your taxable profit more effectively, thus reducing your tax bill.
+Estimate taxable profits after adjustments and check the effect of associated companies and [marginal relief](https://www.gov.uk/guidance/corporation-tax-marginal-relief). Record revenue and costs in the correct accounting period. Delaying an invoice alone does not move income into another year.
 
-## Importance of Proper Tax Planning for Limited Companies
-
-Tax planning for limited companies is not just about reducing the current tax bill but also ensuring long-term financial health. Implementing a comprehensive tax strategy can lead to:
-
-- **Improved Cash Flow**: More capital available for reinvestment or distribution
-- **Reduced Financial Risk**: Avoiding potential penalties from HMRC
-- **Enhanced Competitive Advantage**: More resources for growth and innovation
-
-## UK tax and legal accuracy
-
-This article is for informational purposes only and does not constitute professional tax or financial advice. Please speak to a qualified accountant before taking action. The information is relevant for the 2023/2024 tax year.
-
-## Frequently asked questions
-
-**How often can I claim capital allowances?**
-
-Capital allowances can typically be claimed annually, and it's important to track and report eligible expenditures accurately each tax year.
-
-**What are the eligibility criteria for R&D tax credits?**
-
-To be eligible for R&D tax credits, projects must aim to make advancements in science or technology and face uncertainty that could not be readily resolved by a competent professional.
-
-**Can losses be carried back indefinitely?**
-
-No, losses can typically be carried back one year, though certain restrictions and extensions may apply depending on specific circumstances.
-
-**Is it mandatory to hire a tax advisor for corporation tax planning?**
-
-While not mandatory, hiring a tax advisor can significantly enhance your tax planning strategy, ensuring compliance and maximising savings opportunities.
-
-## Summary and next steps
-
-Understanding how to reduce corporation tax in the UK legally is a vital aspect of running a successful limited company. By leveraging allowable deductions, capital allowances, and effective tax planning, businesses can improve their financial position and reinvest in growth. For personalised advice tailored to your company's needs, consider engaging with Figures for expert guidance on [Statutory Accounts & Tax](/services#statutory-accounts-tax) or [book a discovery call](/) to explore your options.`;
+Bring your latest accounts and planned purchases to a [discovery call](/#book). Our [accounts and tax team](/services/statutory-accounts-tax) can compare the cash cost and likely relief.`;

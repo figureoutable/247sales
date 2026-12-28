@@ -45,7 +45,7 @@ To effectively implement FRS 102, small business owners should consider the foll
 
 - **Review Current Financial Policies**: Evaluate your current accounting policies and adjust them to align with FRS 102 requirements.
 - **Engage Professional Help**: Consider consulting with an accountant familiar with FRS 102 to ensure compliance and optimise financial reporting.
-- **Utilise Technology**: Leverage bookkeeping software like [Xero](services#bookkeeping-xero) to streamline record-keeping and reporting processes.
+- **Utilise Technology**: Leverage bookkeeping software like [Xero](/services#bookkeeping-xero) to streamline record-keeping and reporting processes.
 
 ## UK tax and legal accuracy
 
@@ -67,6 +67,6 @@ Businesses may face challenges during the initial transition and when dealing wi
 
 ## Summary and next steps
 
-Understanding FRS 102 is essential for UK small businesses to ensure compliance with financial reporting standards while benefiting from streamlined reporting processes. For tailored advice and assistance in implementing FRS 102, consider reaching out to our team at Figures. Our services like [Management Reporting](services#management-reporting) and [Statutory Accounts & Tax](services#statutory-accounts-tax) can provide the support you need. Feel free to [book a discovery call](services#book-a-discovery-call) with us today for more personalised guidance.
+Understanding FRS 102 is essential for UK small businesses to ensure compliance with financial reporting standards while benefiting from streamlined reporting processes. For tailored advice and assistance in implementing FRS 102, consider reaching out to our team at Figures. Our services like [Management Reporting](/services#management-reporting) and [Statutory Accounts & Tax](/services#statutory-accounts-tax) can provide the support you need. Feel free to [book a discovery call](/#book) with us today for more personalised guidance.
 
 For a comprehensive overview of FRS 102 and other UK accounting standards, visit the [Financial Reporting Council](https://www.frc.org.uk) website.`;

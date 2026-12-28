@@ -22,8 +22,8 @@ export default function AccountsTaxPage() {
             <span className="block">Accountancy Services for Surrey Businesses</span>
           </h1>
           <p className="mt-6 text-lg text-slate-600 sm:text-xl">
-            <span className="block">Full-Service Accounting for UK Businesses. Fixed fees, same-day responses.</span>
-            <span className="mt-1 block">No Jargon, No Surprises.</span>
+            <span className="block">Fixed-fee accounting for UK businesses.</span>
+            <span className="mt-1 block">As a client, you’ll get a reply within 48 hours or you get £50 off your next bill.</span>
           </p>
         </div>
       </section>
@@ -57,7 +57,7 @@ export default function AccountsTaxPage() {
             </div>
             <div className="flex min-h-[4.5rem] items-center gap-2 rounded-xl border border-slate-200 bg-slate-50/50 px-5 py-4 text-base text-slate-700 sm:gap-2.5 sm:px-6 sm:py-4">
               <span className="flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-green-100 text-green-700" aria-hidden>✓</span>
-              <span>Same-day responses</span>
+              <span>Replies within 48 hours</span>
             </div>
             <div className="flex min-h-[4.5rem] items-center gap-2 rounded-xl border border-green-200 bg-green-50 px-5 py-4 text-base text-slate-800 sm:gap-2.5 sm:px-6 sm:py-4">
               <span className="flex h-5 w-5 flex-shrink-0 items-center justify-center rounded-full bg-green-100 text-green-700" aria-hidden>✓</span>

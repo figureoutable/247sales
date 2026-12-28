@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState, type ReactNode } from "react";
+import { useMemo, useState, type ReactNode } from "react";
 import {
   BarChart3,
   ChevronsLeft,
@@ -124,7 +124,8 @@ type FinanceDemoDashboardProps = {
 
 export function FinanceDemoDashboard({ bundle, logo, ui }: FinanceDemoDashboardProps) {
   const [period, setPeriod] = useState<PeriodMode>("monthly");
-  const [tab, setTab] = useState<TabId>("overview");
+  const [selectedTab, setTab] = useState<TabId>("overview");
+  const tab = selectedTab === "investor" && !ui.showInvestorPortal ? "overview" : selectedTab;
   const [mobileOpen, setMobileOpen] = useState(false);
   const [sidebarCollapsed, setSidebarCollapsed] = useState(true);
   const [asOf, setAsOf] = useState(bundle.months.length - 1);
@@ -166,9 +167,6 @@ export function FinanceDemoDashboard({ bundle, logo, ui }: FinanceDemoDashboardP
     [bundle.financialYearEnd, bundle.nextVatReturnDueDate],
   );
 
-  const sparkMrr = bundle.mrr.slice(Math.max(0, last - 5), last + 1);
-  const sparkGp = bundle.grossProfit.slice(Math.max(0, last - 5), last + 1);
-
   const latestMrr = bundle.mrr[last];
   const latestMom = last > 0 ? bundle.momGrowthPct[last] : 0;
   const latestMargin = bundle.grossMarginPct[last];
@@ -179,7 +177,6 @@ export function FinanceDemoDashboard({ bundle, logo, ui }: FinanceDemoDashboardP
   const arrRun = bundle.mrr[last] * 12;
   const netMovement = last > 0 ? bundle.mrr[last] - bundle.mrr[last - 1] : 0;
   const customersNow = bundle.customers[last];
-  const arpu = customersNow > 0 ? latestMrr / customersNow : 0;
 
   const burn = useMemo(() => {
     const slice = bundle.netCashMovement.slice(Math.max(0, last - 2), last + 1);
@@ -202,10 +199,6 @@ export function FinanceDemoDashboard({ bundle, logo, ui }: FinanceDemoDashboardP
     items.push({ id: "forecaster", label: "Revenue Forecaster", Icon: TrendingUp });
     return items;
   }, [ui.metricsTabLabel, ui.showInvestorPortal]);
-
-  useEffect(() => {
-    if (tab === "investor" && !ui.showInvestorPortal) setTab("overview");
-  }, [tab, ui.showInvestorPortal]);
 
   const start12 = Math.max(0, last - 11);
   const stackData = useMemo(
@@ -324,7 +317,6 @@ export function FinanceDemoDashboard({ bundle, logo, ui }: FinanceDemoDashboardP
   const seatDayNow = isSeatBasedShop ? (bundle.revenuePerChairPerDay![last] ?? 0) : 0;
   const seatDayPrev = isSeatBasedShop && last > 0 ? (bundle.revenuePerChairPerDay![last - 1] ?? seatDayNow) : seatDayNow;
   const seatDayMomPct = seatDayPrev > 0 ? ((seatDayNow - seatDayPrev) / seatDayPrev) * 100 : 0;
-  const payrollEst = isRecruitmentAgency ? bundle.totalCogs[last] : totalCostsMonth * 0.733;
   const costSlices: DonutSlice[] = useMemo(() => {
     const branded = isBrandedChartPalette(chartPalette);
     const hex = ui.brandAccentHex ?? "#ea580c";
@@ -429,22 +421,13 @@ export function FinanceDemoDashboard({ bundle, logo, ui }: FinanceDemoDashboardP
     </label>
   );
 
-  const placeholder = (title: string) => (
-    <div className="flex min-h-[320px] flex-col items-center justify-center rounded-xl border border-gray-100 bg-white p-8 text-center shadow-sm">
-      <p className="text-lg font-semibold text-gray-900">{title}</p>
-      <p className="mt-2 max-w-md text-sm text-gray-600">
-        Demo view — in a live build this would connect to your data, documents, or forecast model.
-      </p>
-    </div>
-  );
-
   const inner = (
     <>
       <header className="flex flex-col gap-3 border-b border-gray-200 bg-white px-4 py-4 sm:flex-row sm:items-center sm:justify-between lg:px-6">
         <div className="flex min-w-0 flex-1 items-center gap-3">
           <span className="flex-shrink-0">{logo}</span>
           <div className="min-w-0">
-            <h1 className="truncate text-lg font-bold text-gray-900 sm:text-xl">
+            <h2 className="truncate text-lg font-bold text-gray-900 sm:text-xl">
               {ui.duplicateBrandInHeader === true ? (
                 <>
                   {ui.companyName}{" "}
@@ -458,7 +441,7 @@ export function FinanceDemoDashboard({ bundle, logo, ui }: FinanceDemoDashboardP
               >
                 {effectiveTab === "overview" ? "Overview" : `· ${navItems.find((n) => n.id === effectiveTab)?.label ?? ""}`}
               </span>
-            </h1>
+            </h2>
           </div>
         </div>
         <div className="flex flex-wrap items-center gap-4">
@@ -938,7 +921,7 @@ export function FinanceDemoDashboard({ bundle, logo, ui }: FinanceDemoDashboardP
         )}
 
         {effectiveTab === "forecaster" && (
-          <RevenueForecasterPanel bundle={bundle} asOfIndex={last} brandAccentHex={ui.brandAccentHex} />
+          <RevenueForecasterPanel key={last} bundle={bundle} asOfIndex={last} brandAccentHex={ui.brandAccentHex} />
         )}
 
         {effectiveTab === "investor" && ui.showInvestorPortal && (

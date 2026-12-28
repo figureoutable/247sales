@@ -27,7 +27,7 @@ export function ArticleJsonLd({ title, description, slug, publishedAt, updatedAt
       "@type": "Organization",
       name: "Figures",
       url: BASE_URL,
-      logo: { "@type": "ImageObject", url: `${BASE_URL}/figures-logo.png` },
+      logo: { "@type": "ImageObject", url: `${BASE_URL}/figures-logo.jpg` },
     },
   };
   return (

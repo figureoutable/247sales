@@ -49,13 +49,14 @@ export type LocalPost = {
 export const LOCAL_BLOG_POSTS: LocalPost[] = [
   {
     _id: "local-1",
-    title: "Tax deductible expenses for limited companies UK",
+    title: "Tax-deductible expenses for UK limited companies",
     slug: { current: "what-expenses-tax-deductible-limited-companies-uk" },
     category: "Compliance",
     publishedAt: "2025-01-02T09:00:00.000Z",
+    updatedAt: "2026-12-28T12:00:00.000Z",
     mainImage: "/blog/year-end-accounts.jpg",
     excerpt:
-      "What expenses are tax deductible for limited companies in the UK? Allowable costs, records, and common mistakes for directors.",
+      "Check which costs your limited company can claim, how to handle home working and client meals, and what records to keep.",
     body: bodyLocal1,
   },
   {
@@ -71,13 +72,14 @@ export const LOCAL_BLOG_POSTS: LocalPost[] = [
   },
   {
     _id: "local-3",
-    title: "How does VAT work for small businesses UK",
+    title: "How VAT works for UK small businesses",
     slug: { current: "how-does-vat-work-small-businesses-uk" },
     category: "VAT",
     publishedAt: "2025-01-09T09:00:00.000Z",
+    updatedAt: "2026-12-28T12:00:00.000Z",
     mainImage: "/blog/vat-digital-services.jpg",
     excerpt:
-      "How does VAT work for small businesses in the UK? Registration, rates, returns, and the main schemes explained.",
+      "Learn when to register, which sales count, what VAT you can reclaim and how to decide between standard, cash and flat rate accounting.",
     body: bodyLocal3,
   },
   {
@@ -93,13 +95,14 @@ export const LOCAL_BLOG_POSTS: LocalPost[] = [
   },
   {
     _id: "local-5",
-    title: "Director salary vs dividend tax efficiency UK",
+    title: "Director salary or dividends in 2026/27?",
     slug: { current: "director-salary-vs-dividend-tax-efficiency-uk" },
     category: "Payroll",
     publishedAt: "2025-01-16T09:00:00.000Z",
+    updatedAt: "2026-12-28T12:00:00.000Z",
     mainImage: "/blog/paye-payroll.jpg",
     excerpt:
-      "Director salary vs dividend tax efficiency in the UK: how to pay yourself from your limited company in a tax-efficient way.",
+      "Compare salary and dividends for a UK director using a worked example with 2026/27 dividend rates, employer National Insurance and payroll costs.",
     body: bodyLocal5,
   },
   {
@@ -115,13 +118,14 @@ export const LOCAL_BLOG_POSTS: LocalPost[] = [
   },
   {
     _id: "local-7",
-    title: "Corporation tax rate UK 2025",
+    title: "UK Corporation Tax rates for 2026/27",
     slug: { current: "corporation-tax-rate-uk-2025" },
     category: "Tax",
     publishedAt: "2025-01-23T09:00:00.000Z",
+    updatedAt: "2026-12-28T12:00:00.000Z",
     mainImage: "/blog/corporation-tax-year-end.jpg",
     excerpt:
-      "Corporation tax rate in the UK for 2025: main rate, small profits rate, and how they apply to your company.",
+      "Check the 19% and 25% Corporation Tax rates, see how marginal relief works and find out how associated companies affect your thresholds.",
     body: bodyLocal7,
   },
   {
@@ -159,13 +163,14 @@ export const LOCAL_BLOG_POSTS: LocalPost[] = [
   },
   {
     _id: "local-11",
-    title: "Sole trader vs limited company UK 2025",
+    title: "Sole trader or limited company in 2026/27?",
     slug: { current: "sole-trader-vs-limited-company-uk-2025" },
     category: "Tax",
     publishedAt: "2025-02-06T09:00:00.000Z",
+    updatedAt: "2026-12-28T12:00:00.000Z",
     mainImage: "/blog/self-assessment-deadline.jpg",
     excerpt:
-      "Sole trader vs limited company in the UK for 2025: tax, liability, admin, and when to choose which structure.",
+      "Compare UK sole trader and limited company tax, personal liability, record keeping and the cost of taking money out of your business.",
     body: bodyLocal11,
   },
   {
@@ -181,13 +186,14 @@ export const LOCAL_BLOG_POSTS: LocalPost[] = [
   },
   {
     _id: "local-13",
-    title: "VAT flat rate scheme explained",
+    title: "VAT Flat Rate Scheme for small businesses",
     slug: { current: "vat-flat-rate-scheme-explained" },
     category: "VAT",
     publishedAt: "2025-02-13T09:00:00.000Z",
+    updatedAt: "2026-12-28T12:00:00.000Z",
     mainImage: "/blog/vat-schemes.jpg",
     excerpt:
-      "VAT flat rate scheme explained for UK small businesses: how it works, who it suits, and how to decide.",
+      "Compare flat rate and standard VAT with a worked example. Check the £150,000 entry limit, the 16.5% limited cost rate and the rules for leaving.",
     body: bodyLocal13,
   },
   {
@@ -203,13 +209,14 @@ export const LOCAL_BLOG_POSTS: LocalPost[] = [
   },
   {
     _id: "local-15",
-    title: "VAT return UK how to complete",
+    title: "How to complete a UK VAT return",
     slug: { current: "vat-return-uk-how-to-complete" },
     category: "Compliance",
     publishedAt: "2025-02-20T09:00:00.000Z",
+    updatedAt: "2026-12-28T12:00:00.000Z",
     mainImage: "/blog/statutory-accounts.jpg",
     excerpt:
-      "How to complete a VAT return in the UK: what to include, how to calculate the figures, and how to submit on time.",
+      "Work through all nine VAT return boxes, check Northern Ireland goods movements, and find out when to submit and pay HMRC.",
     body: bodyLocal15,
   },
   {
@@ -236,13 +243,14 @@ export const LOCAL_BLOG_POSTS: LocalPost[] = [
   },
   {
     _id: "local-18",
-    title: "When is corporation tax due UK?",
+    title: "When is UK Corporation Tax due?",
     slug: { current: "when-is-corporation-tax-due-uk" },
     category: "Tax",
     publishedAt: "2025-03-01T09:00:00.000Z",
+    updatedAt: "2026-12-28T12:00:00.000Z",
     mainImage: "/blog/making-tax-digital.jpg",
     excerpt:
-      "When is corporation tax due in the UK? Payment and filing deadlines, plus how they fit with Making Tax Digital and other key dates.",
+      "Use a worked year-end example to plan your Corporation Tax payment, company tax return and Companies House accounts. Check the rules for first accounts.",
     body: bodyLocal18,
   },
   {
@@ -262,84 +270,95 @@ export const LOCAL_BLOG_POSTS: LocalPost[] = [
     slug: { current: "pay-yourself-limited-company-director-uk" },
     category: "Compliance",
     publishedAt: "2025-03-08T09:00:00.000Z",
+    updatedAt: "2026-12-28T12:00:00.000Z",
     mainImage: "/blog/directors-loans.jpg",
     excerpt:
-      "How to pay yourself as a limited company director in the UK: salary, dividends, and director's loans explained. Get it right with expert guidance.",
+      "Compare salary, dividends, expenses and director’s loans. Learn how to keep records, avoid surprise tax charges and repay an overdrawn loan.",
     body: bodyLocal20,
   },
   {
     _id: "local-21",
-    title: "VAT registration threshold UK 2025",
+    title: "UK VAT registration threshold for 2026/27",
     slug: { current: "vat-registration-threshold-uk-2025" },
     category: "VAT",
     publishedAt: "2025-02-25T09:00:00.000Z",
+    updatedAt: "2026-12-28T12:00:00.000Z",
     mainImage: "/blog/vat-digital-services.jpg",
     excerpt:
-      "VAT registration threshold UK 2025: what the limit is, what counts towards it, and what to do when you reach it.",
+      "Check the £90,000 VAT threshold with a month-end example, the 30-day forward test, registration deadlines and temporary exceptions.",
     body: bodyLocal21,
   },
   {
     _id: "local-22",
-    title: "Do I need to register for VAT UK",
+    title: "Do I need to register for VAT in the UK?",
     slug: { current: "do-i-need-to-register-for-vat-uk" },
     category: "VAT",
     publishedAt: "2025-02-28T10:00:00.000Z",
+    updatedAt: "2026-12-28T12:00:00.000Z",
     mainImage: "/blog/vat-schemes.jpg",
     excerpt:
-      "Do I need to register for VAT in the UK? How to decide, when it is compulsory, and when voluntary registration makes sense.",
+      "Check compulsory registration dates and compare the effect of voluntary VAT registration on your prices and customer margins.",
     body: bodyLocal22,
   },
   {
     _id: "local-23",
-    title: "R&D tax credits UK small business",
+    title: "R&D tax relief for UK small companies",
     slug: { current: "r-and-d-tax-credits-uk-small-business" },
     category: "Tax",
     publishedAt: "2025-03-02T09:00:00.000Z",
+    updatedAt: "2026-12-28T12:00:00.000Z",
     mainImage: "/blog/corporation-tax-year-end.jpg",
     excerpt:
-      "R&D tax credits for UK small businesses: who qualifies, what you can claim, and how to submit a successful claim.",
+      "Check merged RDEC and enhanced R&D intensive support, qualifying costs and the notification and additional information forms required by HMRC.",
     body: bodyLocal23,
   },
   {
     _id: "local-24",
-    title: "Capital allowances explained UK",
+    title: "Capital allowances for UK businesses in 2026/27",
     slug: { current: "capital-allowances-explained-uk" },
     category: "Tax",
     publishedAt: "2025-03-05T10:00:00.000Z",
+    updatedAt: "2026-12-28T12:00:00.000Z",
     mainImage: "/blog/making-tax-digital.jpg",
     excerpt:
-      "Capital allowances explained for UK businesses: AIA, full expensing, writing down allowances, and how to claim.",
+      "Compare the annual investment allowance, full expensing, the 40% first-year allowance and the new 14% main pool rate for business equipment.",
     body: bodyLocal24,
   },
   {
     _id: "local-25",
-    title: "How to set up payroll UK for the first time",
+    title: "How to set up payroll for your first UK employee",
     slug: { current: "how-to-set-up-payroll-uk" },
     category: "Payroll",
     publishedAt: "2025-03-07T09:00:00.000Z",
+    updatedAt: "2026-12-28T12:00:00.000Z",
     mainImage: "/blog/paye-payroll.jpg",
     excerpt:
-      "How to set up payroll in the UK for the first time: HMRC registration, software, RTI, and auto-enrolment step by step.",
+      "Register for PAYE, collect starter details, send your first payroll report to HMRC and check workplace pension duties for 2026/27.",
     body: bodyLocal25,
   },
   {
     _id: "local-26",
-    title: "HMRC penalties and how to avoid them UK",
+    title: "HMRC penalties and how to avoid them",
     slug: { current: "hmrc-penalties-how-to-avoid-them-uk" },
     category: "Compliance",
     publishedAt: "2025-03-10T10:00:00.000Z",
+    updatedAt: "2026-12-28T12:00:00.000Z",
     mainImage: "/blog/statutory-accounts.jpg",
     excerpt:
-      "HMRC penalties for UK businesses: corporation tax, VAT, self-assessment, and PAYE. What triggers them and how to avoid them.",
+      "Check Corporation Tax filing penalties from April 2026, VAT penalty points and late payments, Self Assessment deadlines and PAYE reporting rules.",
     body: bodyLocal26,
   },
 ];
 
 
-const ALL_POSTS: LocalPost[] = [
-  ...LOCAL_BLOG_POSTS,
-  ...(GENERATED_POSTS as LocalPost[]),
-];
+const ALL_POSTS: LocalPost[] = [...LOCAL_BLOG_POSTS, ...GENERATED_POSTS].map(post => ({
+  ...post,
+  body: post.body
+    // Older drafts included an editorial instruction before the opening paragraph.
+    ?.replace(/^Opening paragraphs(?: introducing the topic)?\s*\n+/i, "")
+    // Point only discovery call links at the booking section. Preserve general home links.
+    .replace(/(\[(?:book(?:ing)? a )?discovery call\])\(\/\)/gi, "$1(/#book)") ?? null,
+}));
 
 export function getLocalPosts(): LocalPost[] {
   return [...ALL_POSTS].sort(

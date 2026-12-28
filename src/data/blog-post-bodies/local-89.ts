@@ -1,155 +1,50 @@
-export const body = `SEIS tax relief UK is one of the most generous government incentives for early-stage investing in the UK. Whether you are a founder looking to attract seed capital or an investor assessing startup investment relief, understanding SEIS rules will help you make better decisions and unlock tax benefits.
+export const body = `A founder wants to raise £250,000. An investor asks whether they could put in the full amount and get 50% Income Tax relief on it this year. The answer turns on two different limits under the Seed Enterprise Investment Scheme (SEIS).
 
-## What is SEIS and why it matters
+For 2026/27, a qualifying company can raise up to **£250,000 in total** under SEIS. An individual can claim Income Tax relief on up to **£200,000 of qualifying investments per tax year**. At 50%, that gives a maximum £100,000 reduction in their Income Tax bill for that year, subject to their UK tax liability.
 
-The Seed Enterprise Investment Scheme, commonly called SEIS or seed EIS, is designed to encourage investment in very early stage companies by offering attractive tax reliefs to investors. For many startups, SEIS makes raising a first round of equity easier because investors receive significant income tax and capital gains advantages that reduce the financial risk of backing a fledgling business.
+## How much can a company raise through SEIS?
 
-SEIS sits alongside the Enterprise Investment Scheme, or EIS, but targets businesses at an earlier stage with smaller company and investment limits. This post explains the key features of SEIS tax relief UK, compares SEIS vs EIS, and gives practical steps founders and investors should take to use SEIS effectively.
+The £250,000 ceiling applies across funding rounds. Previous SEIS investment and relevant de minimis state aid received in the three years up to the investment date count towards it.
 
-## Key SEIS tax reliefs at a glance
+If a company already raised £90,000 through SEIS and has no other amounts to count, it has at most £160,000 of capacity left. That calculation is only the first check. The company and the proposed shares must still qualify.
 
-- **Income tax relief** – Investors can claim tax relief worth 50% of the amount invested, up to a maximum of £100,000 per investor per tax year. That means a £10,000 investment could reduce your income tax bill by £5,000.
-- **Capital gains tax (CGT) exemption** – If you claim the income tax relief and hold the SEIS shares for at least three years, any gain on disposal of those shares is normally free of CGT.
-- **CGT reinvestment relief** – You can also claim 50% exemption on a capital gain that you reinvest into SEIS shares in the same tax year or the previous tax year, subject to limits.
-- **Loss relief** – If the company fails and the shares become worthless, investors can offset the loss against income or capital gains, reducing the downside.
+## Can your business qualify?
 
-These benefits are the reason SEIS is commonly called one of the best startup investment relief schemes for UK angel investors.
+Start with [HMRC’s SEIS company guidance](https://www.gov.uk/guidance/venture-capital-schemes-apply-to-use-the-seed-enterprise-investment-scheme). Check these points before agreeing a share issue.
 
-## Who can claim SEIS tax relief UK – investor eligibility
+- **Trading history.** The company must be established in the UK and carry on a new qualifying trade. If the trade has started, it must have been carried on for no more than three years, including time with someone who transferred it to the company. Incorporating an existing business doesn’t restart that clock.
+- **Assets and employees.** At the share issue, gross assets must be £350,000 or less and the business must have fewer than 25 full-time equivalent employees. Include subsidiaries in these checks.
+- **Previous funding.** A company that has already received EIS or Venture Capital Trust investment cannot subsequently issue SEIS shares. Plan the order of funding rounds carefully.
+- **Share rights.** The investor must pay in full in cash for newly issued ordinary shares that put their capital at risk. Redeemable shares, special rights over assets or arrangements protecting an investor from loss can rule out relief.
+- **Use of funds.** Spend the money within three years of the share issue on a qualifying trade, preparation for that trade or R&D expected to lead to it.
 
-Investors must meet certain conditions to qualify for SEIS relief. The basic points are:
+Review ownership, previous trades and any excluded activities with an adviser. Meeting the financial limits alone doesn’t secure eligibility.
 
-- You must be a UK taxpayer and make a qualifying investment into a qualifying company.
-- The maximum income tax relief you can claim is 50% of the sum invested, up to £100,000 in a single tax year.
-- You must hold the shares for at least three years beginning from the date the shares are issued and the company must continue to meet SEIS conditions throughout that period.
-- There are rules about being a “connected person” – if you are employed by the company, or hold a significant stake or control, different restrictions apply. Being a director may be possible in certain circumstances but you should check the specifics for connected persons.
+## What can an investor claim?
 
-Because the detailed connection and employment tests are technical, investors should seek tailored advice before assuming they qualify.
+An eligible investor subscribing £20,000 for new qualifying shares could reduce their UK Income Tax bill by £10,000. If they owe only £6,000 for the year, relief for that year is limited to £6,000. They may be able to treat part of the investment as made in the previous tax year, subject to that year’s limits and available tax liability. They cannot carry unused Income Tax relief forward.
 
-## Company qualification – when a startup can offer SEIS shares
+Check your own position before investing. Employment, a directorship, or a combined holding with associates of more than 30% of certain rights can affect entitlement. Some exceptions apply to directors. Read [HMRC’s investor guidance](https://www.gov.uk/guidance/venture-capital-schemes-tax-relief-for-investors) for the full tests.
 
-To issue SEIS-qualifying shares the company must meet several conditions at the time the shares are issued and throughout the three-year qualifying period. Key company rules include:
+### What about Capital Gains Tax?
 
-- The company must be based in the UK and carry out a qualifying trade.
-- The company must generally be less than two years old from the date of its first commercial sale.
-- Gross assets must be no more than £200,000 immediately before the share issue.
-- Fewer than 25 full-time equivalent employees immediately before the investment.
-- The company can raise no more than £150,000 altogether through SEIS funding.
-- Shares issued must be ordinary shares that are not redeemable and must not give the investor a preferential exit.
+Two separate reliefs can matter.
 
-Some trades are excluded from SEIS eligibility – for example, certain financial activities, property development and legal or accountancy services where eligibility can be limited. Always check the detailed list on GOV.UK before relying on SEIS status.
+- **Reinvesting a gain.** If a qualifying gain and the SEIS Income Tax claim fall in the same tax year, up to half the qualifying gain reinvested may be exempt, subject to a £100,000 cap on the gain relieved. For example, reinvesting a £50,000 gain could exempt £25,000 of that gain. The cash tax saving depends on the tax otherwise payable.
+- **Selling the SEIS shares.** A gain on the shares may be exempt if you received and kept the relevant Income Tax relief, held the shares for at least three years and met the other conditions. An early sale can lead to relief being withdrawn.
 
-For the official government guidance see: https://www.gov.uk/guidance/seed-enterprise-investment-scheme-seis
+If the investment fails, separate loss relief may be available. Any calculation must allow for Income Tax relief retained. You can still lose your capital.
 
-## How to apply and claim SEIS relief – process step by step
+## From advance assurance to an SEIS3 certificate
 
-For founders
+1. **Before the round**, gather trading dates, forecasts, details of prospective investors, proposed share rights and a spending plan. You can [ask HMRC for advance assurance](https://www.gov.uk/guidance/venture-capital-schemes-apply-for-advance-assurance). It covers the proposed company arrangements and cannot confirm an individual investor’s eligibility.
+2. **After the share issue**, keep a record of subscriptions and qualifying spending. The company can submit its SEIS1 compliance statement once it or a qualifying 90% subsidiary has carried on the new qualifying trade for at least four months or spent at least 70% of the amount raised by that issue.
+3. **Once HMRC authorises the company**, the company completes and issues SEIS3 certificates to the relevant investors. Investors need their certificate to claim. Keep it with the subscription paperwork and check eligibility again before selling shares or changing the share rights.
 
-1. **Consider advance assurance** – Before you begin fundraising many companies apply to HMRC for advance assurance. This is not mandatory but gives potential investors confidence that the company appears likely to qualify for SEIS. Advance assurance requests include company details, business plan and proposed investment structure.
-2. **Issue qualifying shares** – Make sure the share class and documentation meet SEIS rules. Shares must be fully paid up in cash and satisfy the ordinary share requirement.
-3. **Submit the compliance statement (SEIS1)** – After shares are issued the company must submit a compliance statement to HMRC. Once HMRC agree, they will issue SEIS3 certificates that the company must give to investors.
-4. **Maintain qualifying conditions** – The company must continue to meet SEIS conditions for at least three years from share issue, otherwise investors risk losing relief.
+## Planning a later funding round
 
-For investors
+A company can move from SEIS to [the Enterprise Investment Scheme](/blog/eis-tax-relief-uk-enterprise-investment-scheme) if it meets the separate requirements. Money already raised through SEIS counts towards the relevant EIS funding limits.
 
-1. **Obtain the SEIS3 certificate** – Do not claim relief until you have the SEIS3 form from the company. This is your proof that HMRC accepted the company’s SEIS compliance statement.
-2. **Claim income tax relief** – Use your Self Assessment tax return or contact HMRC to claim the income tax relief for the tax year in which the shares were issued.
-3. **Claim CGT reinvestment relief if relevant** – If you reinvest a capital gain into SEIS shares in the same tax year or the previous one you can claim up to 50% exemption on that gain.
-4. **Keep records** – Maintain the SEIS3 certificate and evidence of share transactions and any correspondence with HMRC.
+For help checking your figures, prepare a list of earlier investments and grants, your latest balance sheet and the proposed share terms. [Book a discovery call](/#book) to discuss your funding timetable and [investor reporting](/services/board-investor-reporting).
 
-## SEIS vs EIS – which scheme fits your situation?
-
-Both SEIS and EIS encourage investment into growing businesses but they have different target companies and relief levels.
-
-- **Stage of company**: SEIS is for very early stage startups – younger, smaller and with lower asset and employee limits. EIS is aimed at somewhat later-stage, higher-growth companies.
-- **Income tax relief**: SEIS gives 50% income tax relief on investments up to £100,000 per tax year. EIS provides 30% relief, but the annual investor limit under EIS is higher – typically up to £1,000,000 or £2,000,000 for knowledge-intensive companies.
-- **Company limits**: SEIS company gross assets limit is £200,000 and headcount under 25. EIS companies can have larger assets and up to 250 employees depending on circumstances.
-- **Total amount raised**: Under SEIS the maximum a company can raise via SEIS is £150,000. EIS allowed fundraising amounts are larger.
-
-In short – use SEIS when your business is in the very earliest seed phase and you want to attract investors looking for the highest upfront income tax relief. Use EIS when you are a slightly more mature growth company and need larger rounds.
-
-## Example calculations
-
-Example 1 – income tax relief
-
-- Investor invests £20,000 in SEIS-qualifying shares.
-- Income tax relief at 50% equals £10,000.
-- Net out-of-pocket cost after relief = £10,000, subject to the investor having sufficient income tax liability to claim against.
-
-Example 2 – reinvestment relief and exit
-
-- Investor realises a capital gain of £50,000 and reinvests £50,000 into SEIS shares in the same tax year.
-- Up to 50% of that reinvested gain (£25,000) can be exempt from CGT due to reinvestment relief.
-- If the investor later sells the SEIS shares after holding for three years and they have increased in value, provided the income tax relief was claimed and qualifying conditions met, the sale gain is typically exempt from CGT.
-
-Example 3 – loss relief
-
-- If an investor's SEIS-backed company becomes worthless and their net loss after reliefs is £10,000, they can offset that loss against income tax or capital gains, reducing their ultimate tax exposure.
-
-These examples are illustrative. Individual tax circumstances vary and reliefs depend on meeting all SEIS conditions.
-
-## Practical tips for founders raising SEIS funding
-
-- Apply for advance assurance early to reassure investors.
-- Structure ordinary shares carefully and document everything – HMRC looks at the substance of the arrangement.
-- Maintain accurate payroll and bookkeeping records so you can demonstrate employee counts and qualifying trading activities – good systems, such as Xero, make this simpler and can reduce the risk of mistakes. Consider professional bookkeeping to support compliance: [Bookkeeping & Xero](/services#bookkeeping-xero).
-- Plan the cap table and future fundraising with SEIS and EIS rules in mind so later rounds do not inadvertently invalidate earlier reliefs.
-- Keep in touch with investors about the SEIS compliance process and provide the SEIS3 certificates promptly after HMRC approval.
-
-## Practical tips for investors
-
-- Always ask for advance assurance evidence and the SEIS3 certificate before claiming relief.
-- Check your eligibility and whether you are a connected person. If you plan to take an active, paid role in the business, get advice first.
-- Use SEIS to diversify your early-stage portfolio, but remember the high risk profile of seed investments.
-- Understand the three-year holding period and plan exit strategies accordingly.
-
-## Common pitfalls and risks
-
-- **Company non-compliance** – If HMRC determines the company did not meet SEIS conditions during the three-year period you could lose relief.
-- **Improper share class** – Non-qualifying share terms can prevent relief.
-- **Insufficient tax liability** – Income tax relief only reduces income tax liability. If you have no taxable income to offset, the relief may not be fully usable in that year though you may be able to carry back or carry forward some reliefs in certain circumstances.
-- **Tax rule changes** – Though SEIS has been stable for many years, tax rules can change. Check current guidance and seek advice.
-
-## How Figures can help
-
-At Figures we guide founders and investors through SEIS applications, compliance and reporting so you can focus on building the business. We support:
-
-- Advance assurance applications and preparing the investor pack.
-- Preparing the SEIS compliance statement and issuing SEIS3 certificates.
-- Ongoing statutory accounts and tax services to ensure the company continues to meet qualifying conditions: [Statutory Accounts & Tax](/services#statutory-accounts-tax).
-- Bookkeeping and systems set-up so headcounts, payroll and trading records are accurate for HMRC review: [Bookkeeping & Xero](/services#bookkeeping-xero).
-
-If you want specialist support with SEIS or broader financial strategy, book a time to talk: [book a discovery call](/).
-
-## UK tax and legal accuracy
-
-This article is for informational purposes only and does not constitute professional tax or financial advice. Please speak to a qualified accountant before taking action. Tax rules and thresholds can change – this guidance is current for the tax year 2026/27.
-
-## Frequently asked questions
-
-**What is the single biggest benefit of SEIS for investors?**
-
-The most immediate benefit is the 50% income tax relief on qualifying investments up to £100,000 per tax year, which significantly reduces the investor's upfront risk.
-
-**Can a company use both SEIS and EIS?**
-
-Yes, a company can use SEIS and later raise funds under EIS, but there are timing and qualification rules to follow. SEIS funding is limited and applies at an earlier stage. Discuss planned rounds with your adviser to avoid invalidating relief.
-
-**Do I need advance assurance from HMRC before accepting investments?**
-
-Advance assurance is not mandatory but is strongly recommended. It reassures investors that the company appears to meet SEIS conditions. Without it, some investors may be reluctant to commit.
-
-**How long do I have to hold SEIS shares to keep the tax benefits?**
-
-You normally must hold SEIS shares for at least three years from the date of issue to retain income tax relief and CGT exemption on disposal, provided the company continues to meet qualifying conditions.
-
-**If the company fails can I get back the tax I paid?**
-
-If the investment is lost, loss relief allows you to offset the loss against income or capital gains, which can reduce your tax bill. Specifics depend on the individual situation and how much relief you initially claimed.
-
-## Summary and next steps
-
-SEIS tax relief UK is a powerful tool for encouraging early-stage investment and can materially lower the cost and risk of backing seed-stage companies. For founders it makes raising first equity rounds easier; for investors it offers substantial income tax and CGT incentives. To use SEIS effectively you need correct company structuring, HMRC compliance and clear record-keeping.
-
-If you are considering SEIS investment or planning to raise a SEIS round, Figures can help with advance assurance, compliance statements and the accounting processes that support ongoing eligibility. Book a discovery call to discuss your situation in detail and get specialist support: [book a discovery call](/).
-`;
+This guide explains the tax rules for 2026/27. Get advice on your particular share issue or investment before committing funds.`;

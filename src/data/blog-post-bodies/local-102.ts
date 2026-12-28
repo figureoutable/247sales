@@ -215,6 +215,6 @@ If you need practical help preparing transfer pricing documentation or reviewing
 
 References and further reading
 
-- HMRC guidance on transfer pricing: https://www.gov.uk/transfer-pricing
+- HMRC guidance on transfer pricing: https://www.gov.uk/guidance/transfer-pricing-transactions-between-connected-companies
 
 `;

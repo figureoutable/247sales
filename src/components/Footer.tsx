@@ -15,7 +15,13 @@ import { SW_LONDON_TOWN_PAGES } from "@/data/locations-sw-towns";
 
 const FOOTER_LINKS = [
   { href: "/services", label: "Services" },
+  { href: "/accountstax", label: "Accounts & tax" },
+  { href: "/fractionalcfo", label: "Fractional CFO" },
+  { href: "/mtdincometax", label: "Making Tax Digital" },
   { href: "/about", label: "About" },
+  { href: "/home-expense-calculator", label: "Home expense calculator" },
+  { href: "/tax-deductible-expenses", label: "Tax-deductible expenses" },
+  { href: "/checklists", label: "Free checklists" },
   { href: "/blog", label: "Blog" },
   { href: FINANCE_DASHBOARD_URL, label: "Finance Dashboard" },
   { href: "/contact", label: "Contact" },
@@ -170,7 +176,8 @@ export function Footer() {
           </div>
         </div>
         <p className="mt-8 border-t border-slate-200 pt-8 text-center text-sm text-slate-500">
-          © {new Date().getFullYear()} figures. All rights reserved.
+          © {new Date().getFullYear()} figures. All rights reserved.{" "}
+          <Link href="/privacypolicy" className="underline underline-offset-2">Privacy policy</Link>
         </p>
       </div>
     </footer>

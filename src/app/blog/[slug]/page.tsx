@@ -27,6 +27,7 @@ type SanityPost = {
 
 async function getPostFromSanity(slug: string): Promise<SanityPost | null> {
   try {
+    if (!client) return null;
     return await client.fetch<SanityPost | null>(postBySlugQuery, { slug });
   } catch {
     return null;
@@ -37,12 +38,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const sanityPost = await getPostFromSanity(slug);
   const canonical = `/blog/${slug}`;
+  const shared = { url: canonical, siteName: "Figures", locale: "en_GB" };
   if (sanityPost)
     return {
       title: seoTitle(sanityPost.title),
       description: seoDescription(sanityPost.excerpt),
       alternates: { canonical },
-      openGraph: { type: "article", publishedTime: sanityPost.publishedAt },
+      openGraph: { ...shared, type: "article", publishedTime: sanityPost.publishedAt },
     };
   const localPost = getLocalPostBySlug(slug);
   if (localPost)
@@ -51,6 +53,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: seoDescription(localPost.excerpt),
       alternates: { canonical },
       openGraph: {
+        ...shared,
         type: "article",
         publishedTime: localPost.publishedAt,
         modifiedTime: localPost.updatedAt ?? localPost.publishedAt,
@@ -140,8 +143,9 @@ export default async function BlogPostPage({ params }: Props) {
           <h1 className="mt-2 text-4xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-5xl">
             {localPost.title}
           </h1>
-          <time dateTime={localPost.publishedAt} className="mt-4 block text-slate-500">
-            {new Date(localPost.publishedAt).toLocaleDateString("en-GB", {
+          <time dateTime={localPost.updatedAt ?? localPost.publishedAt} className="mt-4 block text-slate-500">
+            {localPost.updatedAt ? "Updated " : ""}
+            {new Date(localPost.updatedAt ?? localPost.publishedAt).toLocaleDateString("en-GB", {
               day: "numeric",
               month: "long",
               year: "numeric",

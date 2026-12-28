@@ -30,7 +30,6 @@ export function buildAggregatedRows(bundle: FinanceDemoBundle, period: PeriodMod
     const rev = sumByIndices(bundle.revenue, b.indices);
     const cogs = sumByIndices(bundle.totalCogs, b.indices);
     const opex = sumByIndices(bundle.totalOpex, b.indices);
-    const gp = sumByIndices(bundle.grossProfit, b.indices);
     const ebitda = sumByIndices(bundle.ebitda, b.indices);
     const margin = rev === 0 ? 0 : weightedGrossMarginPct(bundle.grossProfit, bundle.revenue, b.indices);
     return {
@@ -51,7 +50,7 @@ export function buildAggregatedRows(bundle: FinanceDemoBundle, period: PeriodMod
     closing: bundle.closingCash[b.indices[b.indices.length - 1]],
   }));
 
-  const kpi: ChartRow[] = buckets.map((b, i) => ({
+  const kpi: ChartRow[] = buckets.map((b) => ({
     label: b.label,
     ltv: sumByIndices(bundle.ltv, b.indices) / b.indices.length,
     cac: sumByIndices(bundle.cac, b.indices) / b.indices.length,

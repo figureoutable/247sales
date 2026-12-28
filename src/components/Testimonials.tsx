@@ -26,6 +26,7 @@ export function Testimonials({ compact = false }: TestimonialsProps) {
       const w = el.getBoundingClientRect().width;
       const nextVisible = w >= 1024 ? 3 : w >= 640 ? 2 : 1;
       const nextGap = nextVisible === 1 ? 16 : 24;
+      setIndex(i => Math.min(i, Math.max(0, TOTAL - nextVisible)));
       setVisible(nextVisible);
       setGapPx(nextGap);
       setStepPx((w - (nextVisible - 1) * nextGap) / nextVisible + nextGap);
@@ -41,10 +42,6 @@ export function Testimonials({ compact = false }: TestimonialsProps) {
       setIndex((i) => (i >= maxIndex ? 0 : i + 1));
     }, 6000);
     return () => clearInterval(id);
-  }, [maxIndex]);
-
-  useEffect(() => {
-    setIndex((i) => Math.min(i, maxIndex));
   }, [maxIndex]);
 
   const go = (delta: number) => {
@@ -109,25 +106,6 @@ export function Testimonials({ compact = false }: TestimonialsProps) {
                         <span className="block font-semibold">{t.name}</span>
                         <span className="mt-0.5 block text-xs font-normal text-slate-600 dark:text-zinc-400">{t.role}</span>
                       </cite>
-
-                      <span
-                        className="inline-flex items-center gap-1 rounded-md border border-emerald-200 bg-emerald-50 px-2 py-1 text-xs font-semibold text-emerald-700 dark:border-emerald-900 dark:bg-emerald-950 dark:text-emerald-200"
-                        aria-label="Verified testimonial"
-                      >
-                        <svg
-                          className="h-3.5 w-3.5"
-                          viewBox="0 0 16 16"
-                          fill="none"
-                          xmlns="http://www.w3.org/2000/svg"
-                          aria-hidden
-                        >
-                          <path
-                            d="M6.6 11.1L3.7 8.2L4.7 7.2L6.6 9.1L11.3 4.4L12.3 5.4L6.6 11.1Z"
-                            fill="currentColor"
-                          />
-                        </svg>
-                        Verified
-                      </span>
                     </div>
                   </footer>
                 </blockquote>

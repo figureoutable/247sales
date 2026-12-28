@@ -1,76 +1,26 @@
-export const body = `Selling a business in the UK can be a complex and emotionally charged process. However, understanding the tax implications and planning accordingly can significantly impact your net gain from the sale. This article explores tax-efficient methods to sell a business in the UK, focusing on strategies like business asset disposal relief and entrepreneurs relief to optimise your returns.
+export const body = `Before accepting a price for your business, ask the buyer exactly what they intend to buy. A £500,000 offer for your shares and a £500,000 offer for the company's assets can leave very different amounts in your personal bank account.
 
-## Understanding the Basics of Selling a Business
+## Who receives the sale proceeds?
 
-When you decide to sell your business, it's crucial to be aware of the tax obligations that come with the sale. The primary tax concern is Capital Gains Tax (CGT), which applies to the profit you make from selling your business. Fortunately, there are several reliefs and strategies you can use to reduce your CGT liability.
+When you sell shares you own personally, the buyer normally pays you. Your taxable gain depends on the proceeds, allowable acquisition costs, qualifying sale expenses and any adjustments.
 
-## Business Asset Disposal Relief
+When a limited company sells assets, the buyer normally pays the company. The company may owe [Corporation Tax on the disposal](https://www.gov.uk/capital-gains-tax-businesses). Moving the remaining money into your hands can create a separate tax charge. Ask for a calculation covering both stages.
 
-Previously known as Entrepreneurs Relief, Business Asset Disposal Relief (BADR) is a vital tool for business owners looking to sell their business in the UK. BADR can significantly reduce the amount of CGT you pay, allowing you to retain more of your profits.
+## Business Asset Disposal Relief in 2026/27
 
-### Eligibility for BADR
+Business Asset Disposal Relief, formerly Entrepreneurs' Relief, applies at **18%** on qualifying gains for disposals from 6 April 2026. The [lifetime limit](https://www.gov.uk/business-asset-disposal-relief/how-to-claim) is £1 million of qualifying gains, including relevant earlier claims. Check how much you've used before assuming the whole gain qualifies.
 
-To qualify for BADR, you must meet certain criteria:
+For a typical sale of non-EMI shares, review the following for at least the two years before disposal.
 
-- The business must be a trading company, not an investment company.
-- You must have held the shares for at least two years prior to the sale.
-- You must be an employee or officer of the company.
+- Were you an employee or office holder of the company or group?
+- Was the company a trading company or the holding company of a trading group?
+- Did you have at least 5% of the ordinary share capital and voting rights?
+- Did you also have the required 5% economic interest, through rights to distributable profits and winding-up assets, or through your entitlement to sale proceeds?
 
-### Benefits of BADR
+Share classes and dilution can matter. [HMRC's eligibility guidance](https://www.gov.uk/business-asset-disposal-relief) also covers Enterprise Management Incentive shares and sales by sole traders and partners.
 
-- If eligible, you can pay a reduced CGT rate of 10% on qualifying gains.
-- The lifetime limit for BADR is £1 million, meaning you can apply this relief to gains up to this amount.
+## How much difference could it make?
 
-## Structuring the Sale for Tax Efficiency
+Assume a £100,000 taxable gain after losses and exemptions. If the whole gain would otherwise fall within the [24% rate](https://www.gov.uk/capital-gains-tax/rates), tax would be £24,000. If the entire gain qualifies for relief at 18%, the figure is £18,000. The difference is £6,000. Gains already taxed at 18% may see no rate saving.
 
-How you structure the sale of your business can have a significant impact on your tax liability. Here are a few strategies:
-
-### Asset Sale vs Share Sale
-
-- **Asset Sale**: Selling individual assets can result in a higher overall tax burden as each asset might be taxed separately.
-- **Share Sale**: Selling shares of the company generally results in lower overall tax because the sale is treated as a single transaction subject to CGT.
-
-### Deferred Consideration
-
-- Spreading payments over several years can potentially reduce your immediate tax liability and allow you to plan for future taxes more effectively.
-
-## Entrepreneurs Relief
-
-Entrepreneurs Relief, now part of BADR, still offers significant tax savings for business owners who qualify. Understanding how this relief works can help you maximise your tax efficiency.
-
-### Key Considerations
-
-- **Ownership and Employment**: Ensure you meet the ownership and employment requirements to qualify.
-- **Timing**: Properly timing the sale to meet the two-year holding period is crucial.
-- **Lifetime Allowance**: Be aware of the £1 million lifetime allowance to plan multiple sales.
-
-## Utilising Professional Advice
-
-Navigating the complexities of selling a business while maximising tax efficiency can be challenging. Engaging with professionals can provide insights and strategies tailored to your specific situation.
-
-- **Accountants**: Work with accountants familiar with UK tax laws and business sales.
-- **Legal Advisors**: Ensure all legal aspects of the sale are compliant and optimised for tax efficiency.
-
-Consider utilising services such as [Statutory Accounts & Tax](/services#statutory-accounts-tax) and [Bookkeeping & Xero](/services#bookkeeping-xero) to ensure your financial documentation is in order and up-to-date.
-
-## UK tax and legal accuracy
-
-This article is for informational purposes only and does not constitute professional tax or financial advice. Please speak to a qualified accountant before taking action. Relevant for the 2023/24 tax year.
-
-## Frequently asked questions
-
-**What is Business Asset Disposal Relief?**  
-Business Asset Disposal Relief is a tax relief that reduces the amount of Capital Gains Tax you pay when selling a business, subject to certain conditions.
-
-**How much CGT will I pay when selling my business?**  
-The standard rate of CGT is 20% for higher rate taxpayers, but with BADR, you may qualify for a reduced rate of 10% on certain gains.
-
-**What is the lifetime allowance for Entrepreneurs Relief?**  
-The lifetime allowance for Entrepreneurs Relief, now part of BADR, is £1 million.
-
-**Is it better to sell assets or shares of my business?**  
-Selling shares is generally more tax-efficient as it is treated as a single transaction for CGT purposes, unlike selling individual assets.
-
-## Summary and next steps
-
-Selling a business in the UK requires careful planning and consideration of tax implications. By understanding Business Asset Disposal Relief and structuring your sale efficiently, you can significantly reduce your tax liability. For tailored advice and support, consider reaching out to Figures to [book a discovery call](/).`;
+Before signing, bring the proposed terms, share history, articles of association and past claims to a [discovery call](/#book). Flag deferred payments or earn-outs early so you can check when the tax falls due against when you expect to be paid.`;

@@ -50,16 +50,16 @@ SBA gives a tax deduction based on a proportion of qualifying expenditure each y
 A simple worked example to illustrate a building allowance claim:
 
 
-- Purchase price of commercial unit: Â£500,000
-- Land value (non-qualifying): Â£100,000
-- Qualifying SBA expenditure: Â£400,000
+- Purchase price of commercial unit: £500,000
+- Land value (non-qualifying): £100,000
+- Qualifying SBA expenditure: £400,000
 - Typical SBA rate (example): 2% per year
 
 
-Annual SBA tax deduction = Â£400,000 x 2% = Â£8,000 per year.
+Annual SBA tax deduction = £400,000 x 2% = £8,000 per year.
 
 
-That Â£8,000 reduces taxable profits available for corporation tax in each qualifying accounting period until the allowance is exhausted. Please check the current SBA rate and rules on GOV.UK before applying the exact percentage to your figures – see the official guidance at https://www.gov.uk/guidance/structures-and-buildings-allowance.
+That £8,000 reduces taxable profits available for corporation tax in each qualifying accounting period until the allowance is exhausted. Please check the current SBA rate and rules on GOV.UK before applying the exact percentage to your figures – see the official guidance at https://www.gov.uk/guidance/claiming-capital-allowances-for-structures-and-buildings.
 
 
 ## Practical steps to prepare a building allowance claim
@@ -220,5 +220,5 @@ Structures and buildings allowance UK can deliver valuable tax relief on qualify
 If you would like specialist help preparing an SBA claim or modelling the tax impact for a property acquisition or development, we can help. Book a discovery call with Figures to discuss your project and how we can support your tax and reporting needs — [book a discovery call](/).
 
 
-For further official guidance and legislative detail, see the HMRC SBA guidance at https://www.gov.uk/guidance/structures-and-buildings-allowance.
+For further official guidance and legislative detail, see the HMRC SBA guidance at https://www.gov.uk/guidance/claiming-capital-allowances-for-structures-and-buildings.
 `;

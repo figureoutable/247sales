@@ -72,5 +72,5 @@ Yes, if you disagree with HMRC's findings, you have the right to appeal. It is c
 
 Preparing for an HMRC investigation UK involves understanding the process, keeping accurate financial records, and seeking professional guidance. By taking these steps, you can ensure your business is well-prepared and compliant. For tailored advice and support, consider reaching out to us at Figures to [book a discovery call](/).
 
-[Read more about HMRC compliance](https://www.gov.uk/topic/business-tax/self-assessment)
+[Read more about HMRC compliance](https://www.gov.uk/browse/tax/self-assessment)
 `;

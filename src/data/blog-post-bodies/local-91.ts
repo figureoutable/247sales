@@ -15,7 +15,7 @@ To claim patent box relief a company must meet several basic eligibility conditi
 - Own the patent or have an exclusive licence to exploit the patent in the UK and EEA where conditions allow.
 - Carry on a trade that exploits the patented invention or licence income from the patent.
 
-Qualifying patents are normally granted patents effective in the UK – this includes UK-granted patents and European patents validated in the UK. There are also rules for related rights in some territories. For full details of qualifying IP and patent requirements see HMRC guidance on GOV.UK: https://www.gov.uk/guidance/patent-box.
+Qualifying patents are normally granted patents effective in the UK – this includes UK-granted patents and European patents validated in the UK. There are also rules for related rights in some territories. For full details of qualifying IP and patent requirements see HMRC guidance on GOV.UK: https://www.gov.uk/guidance/corporation-tax-the-patent-box.
 
 ## What counts as qualifying IP profits
 
@@ -152,7 +152,7 @@ If you need help incorporating Patent Box effects into forecasting or board repo
 
 ## Time limits and administrative deadlines
 
-Claims must be made in compliance with HMRC rules and filing deadlines. The election to enter Patent Box is made in the company tax return for the accounting period concerned. There are time limits for amending returns and making late claims, so do not delay once you believe you have a qualifying position. Refer to HMRC guidance for the exact deadlines and procedural steps: https://www.gov.uk/guidance/patent-box.
+Claims must be made in compliance with HMRC rules and filing deadlines. The election to enter Patent Box is made in the company tax return for the accounting period concerned. There are time limits for amending returns and making late claims, so do not delay once you believe you have a qualifying position. Refer to HMRC guidance for the exact deadlines and procedural steps: https://www.gov.uk/guidance/corporation-tax-the-patent-box.
 
 ## Common questions about ownership and licences
 
@@ -173,7 +173,7 @@ A short feasibility study usually clarifies whether a full claim is justified.
 
 This article is for informational purposes only and does not constitute professional tax or financial advice. Please speak to a qualified accountant before taking action. Relevant tax year: 2026/27.
 
-For definitive HMRC guidance and the legal text consult GOV.UK: https://www.gov.uk/guidance/patent-box.
+For definitive HMRC guidance and the legal text consult GOV.UK: https://www.gov.uk/guidance/corporation-tax-the-patent-box.
 
 ## Frequently asked questions
 

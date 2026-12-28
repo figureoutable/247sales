@@ -1,65 +1,44 @@
-export const body = `Navigating the complexities of R&D tax credits in the UK can be a daunting task for small business owners. However, these credits offer significant financial benefits for those engaged in innovative projects. Whether you're involved in developing new products, processes, or services, understanding how to leverage research and development relief could substantially reduce your tax liability.
+export const body = `A small company spends £50,000 developing a product. How much of that can go into an R&D tax claim? Start by finding the technical problem the team had to solve. A product can be commercially successful without qualifying, and an experiment that failed can still count.
 
-## Understanding R&D Tax Credits
+## What counts as research and development?
 
-R&D tax credits are a government incentive designed to encourage companies to invest in innovation. They can be a vital source of cash for small businesses undertaking research and development work. The relief is available to companies that seek to advance knowledge or capability in a field of science or technology.
+For UK Corporation Tax relief, the project must seek an advance in science or technology. A competent professional in the field must face genuine uncertainty about whether or how the team can achieve that advance. Learning a technique that specialists already know how to apply is unlikely to meet that test.
 
-### SME R&D Scheme
+Imagine a manufacturer testing a lighter component. Choosing a new supplier is a commercial decision. Working out whether a new material can tolerate repeated stress at a much lower weight could involve qualifying work, depending on what specialists could already achieve.
 
-The SME R&D scheme is tailored for small and medium-sized enterprises. To qualify, a company must have less than 500 staff and a turnover of under €100 million or a balance sheet total under €86 million. Under this scheme, companies can deduct an extra 130% of their qualifying R&D costs from their yearly profit, as well as the normal 100% deduction, making a total 230% deduction.
+Keep a note of the starting point, the technical question, who assessed it, which tests you ran and when you resolved the uncertainty or stopped trying. [HMRC explains how to identify qualifying projects](https://www.gov.uk/guidance/corporation-tax-research-and-development-rd-relief).
 
-#### Qualifying Costs
+## Which R&D tax scheme applies?
 
-Eligible costs include:
+The **start of your accounting period** determines which rules apply. For periods starting on or after 1 April 2024, the merged expenditure credit and enhanced R&D intensive support replaced the previous SME and RDEC schemes.
 
-- Staff costs related to R&D activities
-- Consumables and materials used in R&D
-- Software directly involved in R&D projects
+### Merged R&D expenditure credit
 
-### RDEC: Research and Development Expenditure Credit
+Companies of different sizes can qualify. The gross credit is **20% of qualifying expenditure** and is taxable.
 
-The RDEC is primarily available to larger companies but can also be claimed by SMEs in certain circumstances, such as when they have been subcontracted to do R&D work by a large company. The RDEC allows a company to claim back up to 13% of their qualifying R&D expenditure.
+If £30,000 of the £50,000 product budget qualifies, the gross credit is £6,000. For a company taxed at a flat 25% on that credit, the illustrative tax cost is £1,500, leaving a £4,500 benefit before other adjustments. HMRC may apply the credit against taxes due. The cash reaching your bank depends on your wider tax position and the payment rules.
 
-### The Claim Process
+### Enhanced R&D intensive support (ERIS)
 
-To claim R&D tax credits UK, businesses must:
+This route is for eligible SMEs that have a trading loss for tax purposes before the extra R&D deduction. Relevant R&D spending normally needs to represent at least **30% of total expenditure**, using the statutory calculation and including connected companies. A limited grace period can apply after a qualifying year.
 
-- Identify eligible R&D projects and costs
-- Prepare a technical narrative explaining how the project meets the criteria
-- File the claim with their corporation tax return
+An eligible company can deduct an extra 86% of qualifying expenditure and may surrender eligible losses for a payable credit of up to 14.5% of the loss surrendered. The amount available depends on the losses and limits in the calculation. You cannot claim both schemes on the same costs.
 
-## Benefits of Claiming R&D Tax Credits
+Check [HMRC’s merged scheme and ERIS rules](https://www.gov.uk/guidance/research-and-development-rd-tax-relief-the-merged-scheme-and-enhanced-rd-intensive-support) and [how HMRC calculates the relief](https://www.gov.uk/guidance/work-out-your-research-and-development-tax-relief). Earlier accounting periods need a separate calculation under the rules that applied then.
 
-Claiming R&D tax credits can provide several benefits:
+## Which costs can you include?
 
-- **Cash flow improvement**: Direct cash payments for loss-making companies
-- **Increased competitiveness**: Extra funds can be reinvested in further R&D
-- **Enhanced innovation**: Encourages continuous improvement and development
+- **People.** Apportion eligible salary, employer National Insurance and pension costs to the time staff spent on qualifying activities. Retain the evidence for your allocation.
+- **Materials and software.** Identify what the team used in the qualifying work. Some data licences and cloud computing costs may qualify too.
+- **Contracted work.** Review the contract and who decided to undertake the R&D. Special restrictions can apply to overseas work and externally provided staff.
 
-## UK Tax and Legal Accuracy
+Separate routine production, sales and marketing from the technical work. Reconcile the claim to your accounts using [HMRC’s qualifying cost categories](https://www.gov.uk/guidance/check-what-research-and-development-rd-costs-you-can-claim).
 
-This article is for informational purposes only and does not constitute professional tax or financial advice. Please speak to a qualified accountant before taking action. Information is accurate for the 2023/2024 tax year.
+## Two forms to check before filing
 
-## Frequently Asked Questions
+1. **Claim notification.** For periods beginning on or after 1 April 2023, first-time claimants and some previous claimants must notify HMRC. The window normally closes six months after the end of your period of account. For a year ending 31 December 2026, that means 30 June 2027. Check [whether you must notify HMRC](https://www.gov.uk/guidance/tell-hmrc-that-youre-planning-to-claim-research-and-development-rd-tax-relief) early.
+2. **Additional information.** For each accounting period claimed, submit the [additional information form](https://www.gov.uk/guidance/submit-detailed-information-before-you-claim-research-and-development-rd-tax-relief) before the Company Tax Return containing the claim. If you send both on the same day, send the form first. Notification alone does not make the claim.
 
-**What is the SME R&D scheme?**
+## What to bring to your accountant
 
-The SME R&D scheme is designed for companies with fewer than 500 employees and allows them to claim a higher rate of relief on R&D expenditure.
-
-**How do I know if my project qualifies for R&D tax credits?**
-
-Your project must aim to make an advance in science or technology and involve overcoming scientific or technological uncertainties.
-
-**Can loss-making companies benefit from R&D tax credits?**
-
-Yes, loss-making companies can receive cash payments as part of their R&D tax credit claims.
-
-**What is the difference between the SME scheme and RDEC?**
-
-The SME scheme offers higher rates of relief for small companies, while RDEC is aimed at larger firms but can also be accessed by SMEs in specific circumstances.
-
-## Summary and Next Steps
-
-Understanding and claiming R&D tax credits UK can significantly impact your business's financial health, providing essential support for innovation and development. To maximise the benefits, consider consulting with an expert. At Figures, our team is ready to assist you with [Statutory Accounts & Tax](/services#statutory-accounts-tax) and [Cash Flow Management](/services#cash-flow-management). For personalised advice, [book a discovery call](/) with us today.
-
-For more detailed information on R&D tax credits, visit [GOV.UK](https://www.gov.uk/guidance/corporation-tax-research-and-development-rd-relief).`;
+Bring the dates of your accounting period, any earlier claims, a technical project summary and your cost breakdown. If a customer paid for the work, include the contract. We can look at the filing dates and how the figures fit your [Corporation Tax return](/services/statutory-accounts-tax). [Book a discovery call](/#book) to discuss the next step.`;

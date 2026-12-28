@@ -1,66 +1,50 @@
-export const body = `In an era where technology is reshaping every aspect of business operations, the UK's Making Tax Digital for income tax (MTD ITSA) initiative is a significant step towards modernising tax compliance. This initiative is designed to help businesses streamline their tax affairs by requiring them to keep digital tax records and submit these electronically to HMRC. As a small business owner or limited company director, understanding what this means for you is crucial.
+export const body = `Making Tax Digital for Income Tax started on **6 April 2026** for the first group of sole traders and landlords. To check your own start date, find the turnover and rental income on the relevant Self Assessment return. Your profit figure alone won’t tell you whether you’re in scope.
 
-## Understanding Making Tax Digital for Income Tax
+## When do you need to start?
 
-### What is MTD ITSA?
-Making Tax Digital for Income Tax Self Assessment (MTD ITSA) is a part of the broader Making Tax Digital programme initiated by HMRC. It aims to improve the accuracy and efficiency of the tax system by requiring businesses and landlords with an income above a certain threshold to maintain digital tax records and submit income tax updates to HMRC quarterly.
+HMRC uses your combined qualifying income from self-employment and property, before expenses. If you submit Self Assessment returns and no exemption applies, check the dates below.
 
-### Key Features of MTD ITSA
-- **Digital Tax Records:** Businesses must maintain their financial records digitally. This means using compatible software to record income and expenses.
-- **Quarterly Updates:** Instead of a single annual tax return, businesses will submit updates to HMRC four times a year. This will help keep their tax liability up to date and reduce the risk of errors.
-- **End of Period Statement (EOPS):** After the fourth quarter, businesses will need to complete an EOPS, which provides a final overview of the year's income and expenses.
-- **Final Declaration:** The final step is to confirm the total income and expenses for the year, ensuring all information is correct before finalising the tax liability.
+| Tax return used | Qualifying income | Start date |
+| --- | --- | --- |
+| 2024/25 | Over £50,000 | 6 April 2026 |
+| 2025/26 | Over £30,000 | 6 April 2027 |
+| 2026/27 | Over £20,000 | 6 April 2028 |
 
-### Who Needs to Comply?
-MTD ITSA applies to self-employed individuals and landlords with business or property income above £10,000 annually. While this threshold is subject to change, it is essential for those affected to prepare for MTD compliance now.
+The word **over** matters. Exactly £30,000 in 2025/26 would not by itself trigger the April 2027 start. Once you’re in the scheme, check the rules for leaving before stopping your updates.
 
-## Preparing for MTD ITSA
+Use [HMRC’s start date checker](https://www.gov.uk/guidance/find-out-if-and-when-you-need-to-use-making-tax-digital-for-income-tax) if you have a new business, jointly owned property or a possible exemption. If you should already have started, check [how to sign up](https://www.gov.uk/guidance/sign-up-for-making-tax-digital-for-income-tax) now.
 
-### Selecting Compatible Software
-One of the first steps in preparing for MTD ITSA is selecting software compatible with HMRC's systems. Many accounting software providers, such as Xero and QuickBooks, offer solutions that meet HMRC's requirements. These tools help streamline the process of maintaining digital tax records and submitting them to HMRC.
+## What counts towards the threshold?
 
-### Training and Support
-Understanding how to use your chosen software effectively is vital. Many providers offer training and support to help businesses transition smoothly to digital tax records. It's worth investing time in these resources to ensure your business is compliant and efficient.
+Imagine you invoiced £26,000 as a sole trader and received £8,000 in gross rent from a property you own outright during 2025/26. That gives you **£34,000 of qualifying income**. Even if expenses reduce your combined profit to £19,000, you’re above the £30,000 threshold. Assuming you weren’t already in scope, you would normally start on 6 April 2027.
 
-### Reviewing Current Processes
-Take the opportunity to review your current financial processes and identify areas for improvement. This might include:
-- Streamlining data entry
-- Automating regular tasks
-- Ensuring all income and expenses are accurately recorded
+Employment income, dividends and the turnover of your limited company do not count towards this test. A company director who also lets a property or runs a separate sole trade should check those income sources.
 
-### Engaging with a Professional
-If the transition to MTD ITSA seems daunting, consider engaging a professional accountant. They can offer guidance and support, ensuring your business meets its compliance obligations. At Figures, our [Statutory Accounts & Tax](/services#statutory-accounts-tax) service can assist you in navigating these changes.
+## What do you have to send?
 
-## Benefits of Making Tax Digital
+Keep digital records of your business and property income and expenses. Use compatible software to send HMRC a summary for each business. Each update covers the year to date, so changes you make to earlier records can flow into the next update.
 
-### Improved Accuracy
-Digital tax records reduce the risk of errors associated with traditional paper-based methods. This can ultimately lead to more accurate tax submissions and a reduced likelihood of HMRC inquiries.
+These are the standard tax-year periods and submission deadlines for 2026/27.
 
-### Enhanced Financial Management
-With quarterly updates, businesses gain a clearer picture of their financial standing throughout the year. This regular insight can assist in better decision-making and strategic planning.
+| Records covered | Update due |
+| --- | --- |
+| 6 April to 5 July 2026 | 7 August 2026 |
+| 6 April to 5 October 2026 | 7 November 2026 |
+| 6 April 2026 to 5 January 2027 | 7 February 2027 |
+| 6 April 2026 to 5 April 2027 | 7 May 2027 |
 
-### Reduced Administrative Burden
-MTD ITSA can simplify the administrative burden by automating many of the processes involved in tax record-keeping. This allows business owners to focus more on growing their business rather than managing paperwork.
+If you use calendar quarters, the periods end on 30 June, 30 September, 31 December and 31 March. The deadlines stay the same. You still need to send an update for a quiet quarter with no transactions. [Check HMRC’s quarterly update guidance](https://www.gov.uk/guidance/use-making-tax-digital-for-income-tax/send-quarterly-updates).
 
-## UK tax and legal accuracy
-This article is for informational purposes only and does not constitute professional tax or financial advice. Please speak to a qualified accountant before taking action. This information is accurate as of the 2023/24 tax year.
+## Do you still file a tax return?
 
-## Frequently asked questions
+Yes. After the fourth update, check your records, make any year-end adjustments, and add other income and gains. Submit your annual tax return using compatible software. The return for 2026/27 is due by **31 January 2028**.
 
-**What is Making Tax Digital for income tax?**
-Making Tax Digital for income tax is a government initiative aimed at moving tax reporting online. It requires certain businesses and landlords to maintain digital tax records and submit updates to HMRC quarterly.
+Quarterly updates do not create quarterly Income Tax payment dates. Your usual Self Assessment payment deadlines still apply, including payments on account where relevant. See [HMRC’s annual filing instructions](https://www.gov.uk/guidance/use-making-tax-digital-for-income-tax/submit-your-tax-return).
 
-**Who must comply with MTD ITSA?**
-MTD ITSA is mandatory for self-employed individuals and landlords with an annual income above £10,000. Businesses below this threshold are not required to comply but may opt in voluntarily.
+## Getting ready for the next deadline
 
-**When does MTD ITSA come into effect?**
-The MTD ITSA requirements are scheduled to be fully implemented by April 2026, with some businesses required to comply earlier as part of a pilot programme.
+1. Compare your qualifying income with the correct tax year in the first table.
+2. [Choose software that supports your income sources](https://www.gov.uk/guidance/find-software-that-works-with-making-tax-digital-for-income-tax). Check whether it can also submit your year-end return.
+3. Agree who will keep the records, reconcile the bank account and send each update. If an accountant handles the submissions, give them time to check your figures.
 
-**What software can I use for MTD ITSA?**
-You can use any HMRC-approved accounting software that supports MTD ITSA. Popular options include Xero, QuickBooks, and Sage.
-
-**How do quarterly updates work?**
-Quarterly updates involve submitting financial data to HMRC every three months. This keeps your tax position up-to-date and helps identify any potential issues early on.
-
-## Summary and next steps
-Making Tax Digital for income tax is a significant change for many UK businesses. By understanding the requirements and preparing in advance, you can ensure a smooth transition to digital tax records and quarterly reporting. At Figures, we offer a range of services, including [Bookkeeping & Xero](/services#bookkeeping-xero) and [Management Reporting](/services#management-reporting), to help your business stay compliant and efficient. To discuss how we can support your transition to MTD ITSA, [book a discovery call](/) with us today.`;
+You can [check your Making Tax Digital start date](/mtdincometax) with Figures. If you need help organising your records or catching up, [book a discovery call](/#book) and bring your most recent Self Assessment return.`;

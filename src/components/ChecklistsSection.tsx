@@ -1,15 +1,16 @@
 import Image from "next/image";
 import { CHECKLISTS } from "@/data/checklists";
 
-export function ChecklistsSection({ className }: { className?: string }) {
+export function ChecklistsSection({ className, standalone = false }: { className?: string; standalone?: boolean }) {
+  const Heading = standalone ? "h1" : "h2";
   return (
     <section className={className} aria-labelledby="checklists-heading">
-      <h2
+      <Heading
         id="checklists-heading"
         className="text-center text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl"
       >
         Free checklists for smarter accounting
-      </h2>
+      </Heading>
       <div className="mt-12 grid gap-3 text-left sm:grid-cols-3 sm:gap-4">
         {CHECKLISTS.map((checklist) => (
           <a

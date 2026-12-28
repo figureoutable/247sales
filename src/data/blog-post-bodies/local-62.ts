@@ -1,56 +1,25 @@
-export const body = `Navigating the intricacies of P11D benefits in kind in the UK can be daunting for employers. Understanding these taxable benefits, what needs to be reported, and the deadlines involved is crucial to ensure compliance with HMRC regulations. This comprehensive guide aims to demystify P11D benefits in kind for UK employers and help you manage your payroll obligations effectively. 
+export const body = `Start with one list of benefits for each employee and director. For the tax year ending **5 April 2027**, mark each item as exempt, taxed through payroll or still to be reported. This helps prevent someone paying tax twice on the same private medical cover or company car.
 
-## What are P11D Benefits in Kind?
+## When do you need a P11D?
 
-P11D benefits in kind refer to the non-cash benefits provided by employers to their employees, which are not included in their standard salary. These benefits are considered taxable and must be reported to HMRC. Common examples include company cars, private medical insurance, and interest-free loans over a certain threshold.
+The P11D tells HMRC about taxable expenses and benefits for an individual that you haven't already reported through payroll. The P11D(b) reports the employer's Class 1A National Insurance liability across the business.
 
-### Types of P11D Benefits
+Suppose you correctly payrolled an employee's medical insurance but provided a separate taxable benefit outside payroll. Include the outstanding item on their P11D. Account for both benefits on the P11D(b) if they attract Class 1A. If all taxable benefits were correctly payrolled, an individual P11D may be unnecessary, but you must still report the Class 1A due.
 
-Understanding the different types of P11D benefits is essential for accurate reporting:
-- **Company Cars**: If you provide a company car to your employees, you must report this on the P11D form. The taxable benefit is calculated based on the car's CO2 emissions and its list price.
-- **Private Medical Insurance**: Premiums paid by the employer on behalf of the employee for private medical insurance are considered a taxable benefit.
-- **Interest-Free Loans**: Loans provided to employees that exceed £10,000 at any point during the tax year must be reported.
-- **Accommodation**: If you provide living accommodation to your employees, this must be reported as a benefit in kind.
+[HMRC sets out how to report each case](https://www.gov.uk/employer-reporting-expenses-benefits/reporting-and-paying).
 
-## How to File P11D Benefits
+## What should you check?
 
-### P11D Filing Process
+- **Company cars.** Check the list price, emissions, fuel type and days available for private use. Private fuel can create a separate benefit.
+- **Medical insurance.** Identify the amount attributable to each person and any qualifying payments they made towards the cover.
+- **Employee loans.** Check the combined balances and interest paid. A loan balance alone doesn't establish the benefit. Review [the exemptions for employee loans](https://www.gov.uk/expenses-and-benefits-loans-provided-to-employees/whats-exempt).
 
-Filing P11D forms involves completing and submitting forms for each employee who receives taxable benefits. Here's a step-by-step guide:
-1. **Identify Taxable Benefits**: Review the benefits provided during the tax year and categorise them according to HMRC guidelines.
-2. **Calculate the Value**: Use HMRC's provided methods to calculate the cash equivalent of each benefit.
-3. **Complete the P11D Form**: Fill out a separate P11D form for each employee, detailing the benefits and their values.
-4. **Submit to HMRC**: Ensure forms are submitted by the P11D deadline, typically 6th July following the end of the tax year.
-5. **Provide Copies to Employees**: Supply each relevant employee with a copy of their P11D form.
+For 2026/27 the usual [Class 1A rate on benefits](https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027) is 15%. A £1,200 taxable benefit subject to that rate creates a £180 employer liability.
 
-### P11D Deadline
+## Deadlines for 2026/27
 
-Meeting deadlines is crucial to avoid penalties. The P11D deadline for submission to HMRC is 6th July following the end of the tax year. This allows employees to receive their forms in time for their self-assessment tax returns.
+By **6 July 2027**, file any required P11Ds and P11D(b) online and give employees the relevant P11D information. Provide the [statement for payrolled benefits](https://www.gov.uk/guidance/payrolling-tax-employees-benefits-and-expenses-through-your-payroll) by 1 June following the tax year.
 
-## Common Mistakes to Avoid
+Class 1A payment normally needs to reach HMRC by **22 July** electronically or **19 July** by cheque. Check [HMRC's deadlines](https://www.gov.uk/employer-reporting-expenses-benefits/deadlines) and allow for bank processing.
 
-- **Incorrect Valuation**: Ensure you use the correct methods to calculate the cash equivalent of benefits.
-- **Missed Deadlines**: Submitting late can result in penalties. Mark the P11D deadline in your calendar.
-- **Incomplete Forms**: Double-check all information to avoid incomplete forms, which can delay processing.
-
-## UK Tax and Legal Accuracy
-
-This article is for informational purposes only and does not constitute professional tax or financial advice. Please speak to a qualified accountant before taking action. This information is relevant for the 2023/2024 tax year.
-
-## Frequently Asked Questions
-
-**What are P11D benefits in kind UK?**  
-P11D benefits in kind in the UK are non-cash benefits provided to employees that are taxable and must be reported to HMRC.
-
-**When is the P11D deadline?**  
-The P11D deadline for submitting forms to HMRC is 6th July following the end of the tax year.
-
-**What happens if I miss the P11D filing deadline?**  
-Missing the P11D filing deadline can result in penalties from HMRC. It is crucial to submit all necessary forms on time.
-
-**How do I calculate the value of P11D benefits?**  
-The value of P11D benefits is calculated using HMRC's provided methods, often based on market values or specific calculations for items like company cars.
-
-## Summary and Next Steps
-
-Successfully navigating P11D benefits in kind for UK employers requires careful attention to detail and adherence to deadlines. By understanding the types of taxable benefits and the filing requirements, you can ensure compliance and avoid unnecessary penalties. For detailed guidance tailored to your business, consider reaching out to [Figures for Payroll & PAYE](/services#payroll-paye) assistance or [book a discovery call](/) to discuss your needs further.`;
+Our [payroll team](/services/payroll-paye) can reconcile invoices, payroll and benefits records. [Book a discovery call](/#book) if you need help with the year-end return.`;

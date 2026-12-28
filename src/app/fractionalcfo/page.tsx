@@ -10,7 +10,7 @@ export const metadata: Metadata = {
 
 export default function FractionalCFOPage() {
   return (
-    <div className="min-h-screen bg-white">
+    <main className="min-h-screen bg-white">
       {/* SECTION 1 — HEADLINE */}
       <section className="px-4 pt-16 pb-2 sm:px-6 sm:pt-20 sm:pb-4 lg:px-8">
         <div className="mx-auto max-w-3xl text-center">
@@ -119,7 +119,7 @@ export default function FractionalCFOPage() {
       <section className="border-t border-slate-200 bg-slate-50/30 px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
         <div className="mx-auto max-w-4xl">
           <h2 className="text-center text-2xl font-bold tracking-tight text-slate-900 sm:text-3xl">
-            Book your free 30-minute discovery call
+            Book your free discovery call
           </h2>
           <p className="mt-4 text-center text-lg text-slate-600">
             No obligation. No hard sell. An honest conversation about
@@ -135,6 +135,6 @@ export default function FractionalCFOPage() {
           </div>
         </div>
       </section>
-    </div>
+    </main>
   );
 }

@@ -8,7 +8,7 @@ import { mergePostLists, type PostListItem } from "@/lib/blog-posts-merge";
 async function getLatestPosts(): Promise<PostListItem[]> {
   let sanityPosts: PostListItem[] = [];
   try {
-    sanityPosts = await client.fetch<PostListItem[]>(latestPostsQuery);
+    if (client) sanityPosts = await client.fetch<PostListItem[]>(latestPostsQuery);
   } catch {
     // use local posts only
   }

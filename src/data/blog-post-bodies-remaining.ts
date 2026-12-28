@@ -9,11 +9,11 @@ We cover the main categories of allowable expenses, what HMRC expects you to pro
 
 ## What counts as a tax-deductible expense for a limited company?
 
-In broad terms, an expense is deductible for corporation tax if it is incurred "wholly and exclusively" for the purposes of the trade. That means the cost must be for the business, not for private use or a mix of both. If there is a mixed use (e.g. a car or phone), you can usually claim only the business proportion. Capital expenditure (e.g. equipment) is not deducted as an expense in one go; instead you claim capital allowances, which have their own rules.
+Start with the purpose of the cost. A trading expense generally needs to be incurred wholly and exclusively for the business. Where a separate business element is identifiable, you may be able to deduct that element. Paying a private cost through the company can also create a tax or reporting obligation for the director.
 
 **Revenue vs capital**
 
-Day-to-day running costs (rent, salaries, utilities, professional fees, insurance) are revenue expenses and reduce your profit in the period you incur them. Buying a laptop or a van is capital; you claim allowances over time. Your accountant will separate the two and apply the right treatment. For more on year-end and tax, see our [Statutory Accounts & Tax](/services#statutory-accounts-tax) service.
+Rent for an office and ordinary business insurance are usually running costs. A new laptop or van is usually a capital purchase. Capital allowances may give full relief immediately or spread it over time. See our [capital allowances guide](/blog/capital-allowances-explained-uk).
 
 ## Common deductible expenses for UK limited companies
 
@@ -23,11 +23,11 @@ Salaries, wages, employer National Insurance, pension contributions, and staff b
 
 **Premises and overheads**
 
-Rent, rates, light, heat, and insurance for business premises are deductible. If you work from home, you can claim a proportion of household costs that relate to business use; HMRC accepts simplified methods (e.g. a flat rate per room or per hour) or actual costs. [HMRC guidance on business expenses](https://www.gov.uk/expenses-if-youre-self-employed) covers the principles.
+Rent, rates, utilities and insurance on business premises normally qualify. For directors working from home, the company can cover certain extra household costs under a regular homeworking arrangement. Sole trader simplified expenses do not apply to limited companies. See [HMRC’s homeworking guidance](https://www.gov.uk/expenses-and-benefits-homeworking/homeworking-expenses-and-benefits-that-are-exempt-from-tax).
 
 **Professional and admin**
 
-Accountancy fees, legal fees for business matters, bank charges, and insurance are deductible. Subscriptions to professional bodies that are relevant to your trade can also qualify.
+Routine accountancy fees and business bank charges normally qualify. Check legal fees separately because buying a property or issuing shares has a different tax treatment from collecting a trading debt.
 
 **Travel and subsistence**
 
@@ -45,31 +45,31 @@ A small consultancy pays office rent, salaries, software subscriptions, and prof
 
 HMRC can ask to see evidence that expenses are genuine and business-related. You should keep:
 
-- Invoices and receipts for significant costs.
+- Invoices and receipts for business purchases, including smaller costs.
 - A record of business vs private use where relevant (e.g. mileage, home office).
 - Board minutes or approval for larger or unusual items.
 
-Records must be kept for at least six years from the end of the accounting period. Good [bookkeeping](/services#bookkeeping-xero) makes this straightforward.
+Keep company records for at least six years from the end of the financial year they relate to. [Some records need to be kept longer](https://www.gov.uk/running-a-limited-company/company-and-accounting-records), for example during an ongoing compliance check.
 
 ## What is not deductible
 
 - Drawings or dividends (they are distributions, not expenses).
 - Personal or private expenditure.
 - Fines and penalties (e.g. parking fines, HMRC penalties).
-- Entertainment of clients beyond modest amounts (rules are strict).
+- Client entertaining, including a modest restaurant bill for a customer.
 - Political donations (with limited exceptions).
 
 If in doubt, ask your accountant before claiming. Disallowing an expense at enquiry is painful; getting it right from the start is simpler.
 
 ## UK tax and legal accuracy
 
-The rules described reflect the position for UK corporation tax and accounting periods in 2024/25 and 2025/26. "Wholly and exclusively" is a long-standing test in case law. HMRC’s Company Taxation Manual and the Corporation Tax Act 2009 set out the detailed rules. This article is for informational purposes only and does not constitute professional tax or financial advice. Please speak to a qualified accountant before taking action.
+This guide reflects UK rules at 28 December 2026. Check the rules for your own accounting period and circumstances before acting.
 
 ## Frequently asked questions
 
 **Can I claim my home office as an expense?**
 
-Yes, if you use part of your home exclusively for business. You can claim a proportion of costs (rent, utilities, etc.) or use a simplified flat rate. The key is that the use must be for the business and properly documented.
+Start with the extra costs of working at home. A dedicated office room is not automatically required. Paying part of a director’s usual rent or mortgage through the company raises separate issues and needs individual advice.
 
 **Are client meals deductible?**
 
@@ -77,7 +77,7 @@ Entertainment of clients is generally not deductible for corporation tax. Staff 
 
 **What is the difference between an expense and capital expenditure?**
 
-An expense is a day-to-day cost that you deduct from profit in the period. Capital expenditure is on assets (equipment, property, etc.) and is dealt with through capital allowances over time.
+Buying long-term equipment is usually capital expenditure. If the purchase qualifies for the annual investment allowance, you may still get full tax relief in the year you buy it.
 
 **Can I claim the cost of my accountant?**
 
@@ -85,7 +85,7 @@ Yes. Accountancy fees for preparing accounts and tax returns, and for advice on 
 
 **Do I need to keep paper receipts?**
 
-HMRC accept digital records. The important thing is that you can show the expense was incurred, for the business, and for the amount claimed. Invoices and bank statements are usually enough when supported by a clear policy (e.g. what you claim for travel).
+You can usually keep clear digital copies. Keep enough detail to show what the company bought, how much it paid and why the cost relates to the business. A payment on a bank statement alone may leave those questions unanswered.
 
 ## Summary and next steps
 
@@ -163,7 +163,7 @@ Management accounts show what actually happened (actuals). Your plan or forecast
 
 Business financial planning for a small business in the UK means building a realistic view of profit and cash, updating it regularly (at least quarterly), and using it to make decisions. Include revenue, costs, cash flow, and clear assumptions. Keep it simple enough to maintain and detailed enough to be useful.
 
-If you would like help with financial planning, budgets, or reforecasts, we would be glad to help. At Figures we work with UK founders and small businesses on planning and reporting. You can [book a discovery call](/) or look at our [Management Reporting](/services#management-reporting) and [Financial Planning](/services#financial-planning-analysis) support.`;
+If you would like help with financial planning, budgets, or reforecasts, we would be glad to help. At Figures we work with UK founders and small businesses on planning and reporting. You can [book a discovery call](/) or look at our [Management Reporting](/services#management-reporting) and [Financial Planning](/services#budgeting-forecasting) support.`;
 
 export const bodyLocal3 = `VAT can feel like a maze. When do you need to register? What rate do you charge? How do you report it? For small businesses in the UK, getting VAT wrong can mean unnecessary cost, admin headaches, or trouble with HMRC. This article explains how VAT works for small businesses in the UK in plain terms: registration, rates, returns, and the main schemes you might use.
 
@@ -179,11 +179,13 @@ If you are not registered, you cannot charge VAT and you cannot reclaim it. Once
 
 ## When do you have to register for VAT?
 
-You must register for VAT if your taxable turnover in the last 12 months has gone over the threshold (currently £90,000 for 2024/25 and 2025/26), or you expect it to in the next 30 days. "Taxable" means supplies that are not exempt. You can register voluntarily below the threshold if you want to reclaim input tax (e.g. you have high upfront costs). [HMRC guidance on VAT registration](https://www.gov.uk/vat-registration) has the full rules and thresholds.
+The UK registration threshold is £90,000 of taxable turnover. At each month end, check the previous 12 months. If the total exceeds £90,000, apply within 30 days of that month end. Registration normally starts on the first day of the second month after you crossed the threshold.
+
+There is a separate test if you expect to exceed £90,000 in the next 30 days alone. Apply by the end of those 30 days. Your registration starts on the day you first had that expectation. See [HMRC’s registration guidance](https://www.gov.uk/register-for-vat), especially if you are based outside the UK.
 
 **What counts as turnover**
 
-Turnover is the value of your taxable supplies, not profit. If you are close to the threshold, monitor your rolling 12-month total. Crossing it triggers a requirement to register from a set date; missing that date can mean penalties.
+Add up standard-rated, reduced-rated and zero-rated sales. Exempt sales and income outside the scope of UK VAT generally stay out of the calculation. For example, £82,000 of standard-rated sales plus £9,000 of zero-rated sales gives £91,000 of taxable turnover.
 
 ## The main VAT schemes for small businesses
 
@@ -193,29 +195,29 @@ You report output VAT and input VAT on each return (usually quarterly). You pay 
 
 **Flat rate scheme**
 
-You pay a fixed percentage of your turnover (including VAT) to HMRC. You do not reclaim input VAT (except on certain capital purchases). The percentage depends on your trade. It can simplify admin and sometimes reduce the net VAT cost for businesses with few reclaimable inputs.
+The [Flat Rate Scheme](/blog/vat-flat-rate-scheme-explained) applies a percentage to VAT-inclusive turnover. You generally lose the ability to reclaim purchase VAT. Businesses spending very little on qualifying goods may have to use the higher 16.5% rate.
 
 **Cash accounting scheme**
 
-You account for VAT when you are paid and when you pay your suppliers, not when you invoice or receive an invoice. That can help cash flow if your customers pay late. There are eligibility conditions; see [GOV.UK VAT schemes](https://www.gov.uk/vat-schemes).
+You account for VAT when you are paid and when you pay your suppliers, not when you invoice or receive an invoice. That can help cash flow if your customers pay late. There are eligibility conditions; see [GOV.UK VAT schemes](https://www.gov.uk/how-vat-works/vat-schemes).
 
 ## Returns and deadlines
 
-Most businesses submit a VAT return quarterly. The return and any payment are due one month and seven days after the end of the period. You must keep digital records and submit via compatible software (Making Tax Digital for VAT). Missing the deadline can lead to penalties and interest.
+Most businesses file quarterly using compatible software and keep digital records. The usual deadline for the return and cleared payment is one month and seven days after the period ends. Check your VAT account for the exact date and any special arrangements.
 
 ## UK tax and legal accuracy
 
-VAT is governed by the Value Added Tax Act 1994 and HMRC guidance. Thresholds and rates can change. The information here reflects the position for 2024/25 and 2025/26. This article is for informational purposes only and does not constitute professional tax or financial advice. Please speak to a qualified accountant before taking action.
+This guide reflects UK rules at 28 December 2026. Check the rules for your own accounting period and circumstances before acting.
 
 ## Frequently asked questions
 
 **Do I charge VAT on everything I sell?**
 
-No. Only on taxable supplies at the relevant rate (standard, reduced, or zero). Exempt supplies (e.g. some financial or insurance services) are not taxable. Some sales are outside the scope of UK VAT (e.g. certain exports).
+Apply the [correct rate](https://www.gov.uk/vat-rates) for each sale. Exempt sales differ from zero-rated sales, particularly when you work out how much purchase VAT you can recover. Cross-border sales need a separate check.
 
 **What if I am under the threshold?**
 
-You do not have to register. You can register voluntarily if it helps (e.g. to reclaim input tax). Once registered, you usually stay in the system.
+Most UK-established businesses can choose whether to register if neither turnover test is met. Consider what you could reclaim and whether customers could recover the VAT on your invoices.
 
 **Can I reclaim VAT on a car?**
 
@@ -223,11 +225,11 @@ Generally not for a car available for private use. There are exceptions (e.g. ca
 
 **How do I cancel my VAT registration?**
 
-If your turnover falls below the threshold and you expect it to stay there, you can apply to HMRC to cancel. You will need to submit a final return and may have to account for VAT on stock and assets.
+If you expect taxable turnover below £88,000 in the next 12 months, you can generally [apply to cancel your registration](https://www.gov.uk/register-for-vat/cancel-your-registration). Keep accounting for VAT until the effective date of cancellation and check the final return rules for stock and assets.
 
 **What is the VAT flat rate percentage for my business?**
 
-HMRC publish a list of sectors and their flat rate percentages. The percentage depends on your trade. Some businesses (with limited costs) benefit; others are better on the standard scheme.
+Check [HMRC’s sector list and limited cost rules](https://www.gov.uk/vat-flat-rate-scheme/how-much-you-pay). Compare what you would owe under both methods using a typical quarter.
 
 ## Summary and next steps
 
@@ -267,7 +269,7 @@ A short note explaining the main movements: why revenue was up or down, what dro
 
 **Example**
 
-A small agency receives monthly management accounts with a one-page P&L (actual vs budget), a cash summary, and three paragraphs of commentary. The director uses them in the monthly team meeting to discuss why a project ran over and whether to adjust the next quarter’s targets. [HMRC does not prescribe management accounts](https://www.gov.uk/prepare-file-annual-accounts), but your accountant will align the numbers with your year-end accounts.
+A small agency receives monthly management accounts with a one-page P&L (actual vs budget), a cash summary, and three paragraphs of commentary. The director uses them in the monthly team meeting to discuss why a project ran over and whether to adjust the next quarter’s targets. [HMRC does not prescribe management accounts](https://www.gov.uk/prepare-file-annual-accounts-for-limited-company), but your accountant will align the numbers with your year-end accounts.
 
 ## Management accounts vs statutory accounts
 
@@ -324,29 +326,29 @@ We cover how salary and dividends are taxed, the role of the director's loan acc
 
 **Salary**
 
-Salary is subject to income tax and National Insurance (employee and employer). You get a personal allowance (currently £12,570 for 2024/25 and 2025/26). Above that, tax rates apply (20%, 40%, 45%). Employer NI is due on salary above the secondary threshold; that is an extra cost to the company. Many directors take a salary at or just below the NI threshold so they qualify for the state pension and use the allowance, but keep the employer NI bill low.
+For a full-year director in the usual National Insurance category, the 2026/27 employee threshold is £12,570. The company generally pays 15% employer National Insurance above £5,000, before any relief. A £5,000 salary alone falls below the £6,708 lower earnings limit for building a qualifying year. Check your other earnings and credits before choosing a salary. See [HMRC’s payroll thresholds](https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027).
 
 **Dividends**
 
-Dividends are paid from profits after corporation tax. They do not attract National Insurance. There is a dividend allowance (£500 for 2025/26); above that, dividends are taxed at 8.75% (basic rate), 33.75% (higher rate), and 39.35% (additional rate). So for many owner-managers, taking the rest of their income as dividends is more tax-efficient than taking it as salary, because NI is avoided. The company must have sufficient retained profits to pay the dividend; otherwise it can be reclassified. For more on taking money out of the company, see our [Statutory Accounts & Tax](/services#statutory-accounts-tax) service.
+In 2026/27 the dividend allowance is £500. Above available allowances, dividend tax rates are 10.75%, 35.75% and 39.35% for basic, higher and additional rate taxpayers respectively. Dividends count towards your tax bands even when the dividend allowance covers them. They do not attract National Insurance. The company can only pay dividends out of available distributable profits after allowing for Corporation Tax.
 
-## The typical pattern: low salary, rest as dividend
+## How to compare two pay options
 
-A common approach is:
+Compare the company’s total cost and the cash you keep under each option.
 
-1. Pay yourself a salary up to the NI primary threshold (or just below the employer NI threshold) so you get state pension years and use the personal allowance.
-2. Take the rest of your required income as dividends, declared properly with board minutes and a dividend voucher.
-3. Keep the director's loan account clear: do not take ad-hoc cash without declaring it as salary or dividend.
+1. Calculate salary, employer National Insurance and the effect of those costs on taxable company profits. [Employment Allowance](https://www.gov.uk/claim-employment-allowance/eligibility) is generally unavailable when one director is the only employee liable for employer National Insurance.
+2. Calculate distributable profits after Corporation Tax, then check share rights before declaring a dividend.
+3. Add your other personal income to the calculation and check which bands the dividends fall into.
 
 **Example**
 
-For 2025/26, a director might take £12,570 salary (using the personal allowance, minimal or no NI) and £30,000 in dividends. The dividends are taxed at 8.75% on the amount above the £500 allowance. Total tax on the dividends is much lower than if the same amount were taken as salary (which would attract 20% income tax plus NI). The exact numbers depend on other income and the company's profits. [HMRC guidance on dividends](https://www.gov.uk/tax-on-dividends) explains the rates.
+Suppose an England-based director has a full personal allowance, no other income, £12,570 salary and £30,000 of dividends in 2026/27. All the dividends fit in the basic rate band. After the £500 allowance, £29,500 at 10.75% gives **£3,171.25 of dividend tax**. On the usual full-year director basis the company would also pay **£1,135.50** in employer National Insurance on salary before any relief. These figures exclude Corporation Tax. [Check the dividend rates](https://www.gov.uk/tax-on-dividends).
 
 ## What to watch out for
 
-**Reasonable salary**
+**Your role at the company**
 
-If you are the only director and you take no or very low salary while taking large dividends, HMRC may argue that some of the dividend should be reclassified as salary (especially if you are doing a full-time job). There is no fixed "reasonable" amount, but paying yourself at least something as salary is normal and reduces risk.
+Check whether the director also has an employment contract. An employment relationship can bring minimum wage and other obligations. A dividend is a return on shares and cannot replace wages already owed.
 
 **Retained profits**
 
@@ -354,21 +356,21 @@ You can only pay a dividend if the company has enough distributable reserves (ac
 
 **Director's loan account**
 
-Any money you take that is not salary or dividend goes through the director's loan account. If you owe the company at the year end and do not repay within nine months, the company may have to pay Section 455 tax. Keep the DLA tidy. For support with [payroll and PAYE](/services#payroll-paye), we help directors get the salary side right so the rest stacks up.
+Where a shareholder borrows from a close company, an amount still outstanding nine months after the accounting period ends can trigger a separate company tax charge under section 455. The rate depends on when the loan was made. [HMRC explains the applicable rate](https://www.gov.uk/hmrc-internal-manuals/company-taxation-manual/ctm61505). Repaying the loan and quickly borrowing again can trigger anti-avoidance rules.
 
 ## UK tax and legal accuracy
 
-The rules described apply to the UK tax years 2024/25 and 2025/26. Dividend and NI thresholds can change. This article is for informational purposes only and does not constitute professional tax or financial advice. Please speak to a qualified accountant before taking action.
+This guide reflects UK rules at 28 December 2026. Check the rules for your own accounting period and circumstances before acting.
 
 ## Frequently asked questions
 
 **Is it legal to take a low salary and high dividends?**
 
-Yes, provided the company has sufficient profits and the dividend is properly declared. The salary should be reasonable for the work you do; otherwise HMRC may seek to reclassify.
+It can be, if your employment terms permit it and you have sufficient distributable profits. Follow the share rights, keep minutes and issue dividend vouchers.
 
 **What is the most tax-efficient split?**
 
-It depends on your total income, other earnings, and the company's profits. For many, a salary at or just below the NI threshold plus the rest as dividends is efficient. Your accountant can model different scenarios.
+Model the actual numbers. Other jobs, the personal allowance taper, Scottish rates on salary, pension contributions and the company’s tax position can all change the result.
 
 **Do I need to pay myself through payroll?**
 
@@ -380,11 +382,11 @@ Yes. You can adjust salary (subject to payroll) and declare dividends when the c
 
 **What about the dividend allowance?**
 
-The dividend allowance (£500 for 2025/26) means the first £500 of dividend income is tax-free. Above that, dividend tax applies. The allowance has been reduced in recent years; check current rates with your accountant.
+The £500 dividend allowance in 2026/27 is shared across all your taxable dividend income, including dividends from other companies.
 
 ## Summary and next steps
 
-Director salary vs dividend tax efficiency in the UK comes down to using salary to secure state pension and personal allowance with minimal NI, and dividends to take the rest of your income at lower tax rates. Keep the structure legal (retained profits, proper paperwork) and the director's loan account clear.
+Before you transfer money, check your payslip, the profits available for dividends and the balance on your director’s loan account.
 
 If you would like to discuss how you pay yourself from your company, we would be glad to help. At Figures we work with UK limited company directors on salary, dividends, and tax. You can [book a discovery call](/) or look at our [Statutory Accounts & Tax](/services#statutory-accounts-tax) and [Payroll & PAYE](/services#payroll-paye) services.`;
 
@@ -414,7 +416,7 @@ Net margin is profit after tax as a percentage of revenue. It is the bottom line
 
 **Example**
 
-A design agency finds that one type of project has a 50% gross margin and another 25%. By shifting capacity toward the 50% work and raising prices on the 25% work, they lift overall gross margin from 35% to 42% without a big rise in revenue. [HMRC does not define margin](https://www.gov.uk/prepare-file-annual-accounts), but your P&L will show the numbers to work with.
+A design agency finds that one type of project has a 50% gross margin and another 25%. By shifting capacity toward the 50% work and raising prices on the 25% work, they lift overall gross margin from 35% to 42% without a big rise in revenue. [HMRC does not define margin](https://www.gov.uk/prepare-file-annual-accounts-for-limited-company), but your P&L will show the numbers to work with.
 
 ## How to improve operating and net margin
 
@@ -458,17 +460,17 @@ How to improve profit margins for a small business in the UK: know your gross an
 
 If you would like help with margin analysis, pricing, or management reporting, we would be glad to help. At Figures we work with UK SMEs on numbers that drive decisions. You can [book a discovery call](/) or look at our [Management Reporting](/services#management-reporting) service.`;
 
-export const bodyLocal7 = `Corporation tax is one of the main taxes your limited company pays. Knowing the rate, when it applies, and how it is calculated helps you plan and avoid surprises. This article explains the corporation tax rate in the UK for 2025 and how it applies to small companies, including the small profits rate and the main rules that affect what you pay.
+export const bodyLocal7 = `A company with £100,000 of taxable profits does not necessarily owe £25,000 in Corporation Tax. It may qualify for marginal relief. The difference depends on the accounting period, related companies and certain distributions received.
 
 We cover the main rate and the small profits rate, what counts as profit for tax, and how payments work. This is for directors and owners of UK limited companies who want a clear overview without reading the legislation.
 
-## What is the corporation tax rate in the UK for 2025?
+## Which Corporation Tax rate applies?
 
-For the financial year beginning 1 April 2025, the main corporation tax rate is **25%** for companies with profits over £250,000. Companies with profits of £50,000 or less (the "small profits rate" band) pay **19%**. Between £50,000 and £250,000, there is a taper: marginal relief applies so that the effective rate increases gradually between 19% and 25%. These thresholds are divided by the number of associated companies (companies under common control); if you have more than one company, the bands are shared.
+For the financial year starting 1 April 2026, eligible companies with augmented profits of £50,000 or less usually pay **19%** on taxable profits. The main rate is **25%** above £250,000, with marginal relief available between the limits. These figures assume a full twelve-month period and no associated companies. Special rules apply to some businesses, including ring fence operations.
 
 **Why it matters**
 
-Your company's accounting period is aligned to the financial year for tax purposes (with rules for periods that span rate changes). Knowing the rate and the bands helps you forecast tax and plan distributions. For more on corporation tax and year-end, see our [Statutory Accounts & Tax](/services#statutory-accounts-tax) service.
+Augmented profits include certain exempt distributions from unrelated companies. For a UK trading company with £100,000 in both taxable and augmented profits and the full limits, start with £25,000. Deduct (£250,000 − £100,000) × 3/200, or £2,250. That gives **£22,750 Corporation Tax**. [Check marginal relief with HMRC](https://www.gov.uk/guidance/corporation-tax-marginal-relief).
 
 ## How profit is calculated for corporation tax
 
@@ -476,25 +478,25 @@ Taxable profit is not the same as accounting profit. You start with the profit i
 
 ## When and how you pay
 
-Corporation tax is due 9 months and 1 day after the end of your accounting period. So for a year end of 31 March 2026, the tax is due by 1 January 2027. You must pay on time even if the return is not yet filed; many companies estimate and pay, then true up when the return is submitted. The return itself is due 12 months after the period end.
+Most smaller companies pay nine months and one day after the accounting period ends and file the return within twelve months. Large and very large companies can have earlier instalment deadlines. Check the [payment timetable](/blog/when-is-corporation-tax-due-uk).
 
 ## Associated companies and the small profits rate
 
-If you have more than one company under the same control (e.g. you own two limited companies), they are "associated". The £50,000 and £250,000 limits are divided by the number of associated companies. So with two companies, each has a £25,000 lower limit and a £125,000 upper limit for the small profits rate and taper. This can push one or both into a higher effective rate.
+Generally, divide each limit by the total number of companies in the calculation, including your own. Two trading companies under common control could each have limits of £25,000 and £125,000. Check the control rules and any exclusions before applying this calculation.
 
 ## UK tax and legal accuracy
 
-Rates and thresholds are set by Parliament and can change. The information here reflects the position for the financial year from 1 April 2025. This article is for informational purposes only and does not constitute professional tax or financial advice. Please speak to a qualified accountant before taking action.
+This guide reflects UK rules at 28 December 2026. Check the rules for your own accounting period and circumstances before acting.
 
 ## Frequently asked questions
 
 **What is the small profits rate?**
 
-The small profits rate is 19% for companies with taxable profits of £50,000 or less (before dividing by associated companies). It is designed to support small companies.
+For eligible companies, it is 19% up to the adjusted lower limit. Companies that are close investment-holding companies generally cannot claim this rate.
 
 **When did the main rate go to 25%?**
 
-The main rate increased to 25% for the financial year starting 1 April 2023 and remains at 25% for 2025/26. The small profits rate and marginal relief apply as described above.
+The main rate increased to 25% on 1 April 2023. Check the [official rates by financial year](https://www.gov.uk/government/publications/rates-and-allowances-corporation-tax/rates-and-allowances-corporation-tax).
 
 **Do I pay corporation tax on turnover?**
 
@@ -502,7 +504,7 @@ No. You pay on taxable profit (income minus allowable expenses and after adjustm
 
 **What if my accounting period is not 12 months?**
 
-Short or long periods are still charged to corporation tax. The limits for the small profits rate and taper are pro-rated for the length of the period.
+Short accounting periods reduce both limits proportionately. A Corporation Tax accounting period cannot exceed twelve months. Longer company accounts normally require two returns, each with its own thresholds.
 
 **Can I reduce my corporation tax bill legally?**
 
@@ -510,7 +512,7 @@ Yes. Claim all allowable expenses and reliefs (e.g. capital allowances, R&D if y
 
 ## Summary and next steps
 
-The corporation tax rate in the UK for 2025 is 25% for profits over £250,000 (main rate) and 19% for profits of £50,000 or less (small profits rate), with marginal relief in between. Associated companies share the limits. Tax is due 9 months and 1 day after the period end. Getting the calculation and payment right keeps you compliant and avoids interest and penalties.
+Check your accounting period, taxable profits, exempt distributions and any associated companies before setting aside cash for your bill.
 
 If you would like help with corporation tax, year-end accounts, or tax planning, we would be glad to help. At Figures we work with UK limited companies on accounts and tax. You can [book a discovery call](/) or look at our [Statutory Accounts & Tax](/services#statutory-accounts-tax) service.`;
 
@@ -687,7 +689,7 @@ KPIs are metrics that reflect the health and progress of the business. They shou
 - Debt (if any).
 - Working capital (current assets minus current liabilities).
 
-Not every business needs every one. Pick the ones that drive your decisions and that your board or investors care about. [HMRC does not define KPIs](https://www.gov.uk/prepare-file-annual-accounts), but your management accounts can be built around them.
+Not every business needs every one. Pick the ones that drive your decisions and that your board or investors care about. [HMRC does not define KPIs](https://www.gov.uk/prepare-file-annual-accounts-for-limited-company), but your management accounts can be built around them.
 
 ## Operational and customer KPIs
 
@@ -737,7 +739,7 @@ KPIs for small businesses in the UK should be a small set of financial (and wher
 
 If you would like help defining or reporting KPIs, we would be glad to help. At Figures we build KPI-driven [management](/services#management-reporting) and [investor](/services#board-investor-reporting) packs for UK SMEs. You can [book a discovery call](/) or look at our services.`;
 
-export const bodyLocal11 = `One of the first big decisions when you start a business in the UK is whether to operate as a sole trader or set up a limited company. The choice affects tax, liability, admin, and how you are seen by customers and lenders. This article compares sole trader vs limited company in the UK for 2025, so you can make an informed choice.
+export const bodyLocal11 = `Choosing a business structure affects who is responsible for debts, how you take money out and how much tax you pay. Start with the profit you expect to make, the amount you need for living costs and the risks you take on for clients.
 
 We cover the main differences in tax, liability, and administration, and when one structure might suit you better than the other. This is for new and existing business owners in the UK who are deciding on or reviewing their structure.
 
@@ -751,15 +753,15 @@ You are the business. There is no legal separation between you and the business.
 
 The company is a separate legal entity. It has its own name, bank account, and tax obligations. You are a director and (usually) a shareholder. The company pays corporation tax on its profits; you pay tax on what you take out (salary and dividends). Your personal assets are generally protected if the company fails, except where you have given personal guarantees. Setup involves registering with Companies House and following company law. For more on company accounts and tax, see our [Statutory Accounts & Tax](/services#statutory-accounts-tax) service.
 
-## Tax: sole trader vs limited company UK 2025
+## Comparing tax in 2026/27
 
 **Sole trader**
 
-You pay income tax (20%, 40%, 45% bands) and Class 2 and Class 4 National Insurance on your taxable profits. There are no dividends; all profit is taxed as income. You pay tax on profits whether or not you draw them.
+Tax is based on taxable profits even if you leave cash in the business. In 2026/27, most self-employed people pay Class 4 National Insurance at 6% on profits above £12,570 up to £50,270 and 2% above that. Class 2 is generally treated as paid at profits of £7,105 or more. Below that level, voluntary contributions may help protect your record. [Check self-employed National Insurance](https://www.gov.uk/self-employed-national-insurance-rates).
 
 **Limited company**
 
-The company pays corporation tax (19% on small profits, 25% on profits over £250k for 2025/26). You then take money out as salary and/or dividends. Salary is subject to income tax and NI; dividends have a separate (and often lower) tax treatment and no NI. So at higher profit levels, a limited company can be more tax-efficient because of the mix of corporation tax and dividend tax. The gap depends on your level of profit and other income. [GOV.UK business structures](https://www.gov.uk/set-up-business) and HMRC guidance explain the tax rules.
+The company pays Corporation Tax, usually at 19% or 25% with marginal relief available between the relevant profit limits. Directors may then pay tax on [salary and dividends](/blog/director-salary-vs-dividend-tax-efficiency-uk). Compare both layers of tax plus employer National Insurance and the cost of company accounts.
 
 ## Liability and risk
 
@@ -767,7 +769,9 @@ As a sole trader, you are personally liable for business debts. If the business 
 
 ## Administration
 
-Sole traders: self assessment, record-keeping, and (if applicable) VAT. Limited companies: Companies House filings (annual accounts, confirmation statement), corporation tax, payroll if you pay yourself a salary, and more detailed record-keeping. Running a limited company is more admin; an accountant can handle most of it. See our [bookkeeping](/services#bookkeeping-xero) and [statutory accounts](/services#statutory-accounts-tax) services.
+Sole traders keep business records and usually file Self Assessment returns. Making Tax Digital for Income Tax applies from 6 April 2026 to qualifying sole traders and landlords whose combined gross income from self-employment and property exceeded £50,000 in 2024/25, unless exempt. For those over £30,000 in 2025/26 it starts from 6 April 2027. It involves digital records, quarterly updates and a tax return through compatible software. [Check when it applies to you](https://www.gov.uk/guidance/find-out-if-and-when-you-need-to-use-making-tax-digital-for-income-tax).
+
+Limited companies have separate accounting records, annual accounts, a confirmation statement, company tax returns and possibly payroll. [Compare UK business structures](https://www.gov.uk/set-up-business).
 
 ## When might you choose sole trader?
 
@@ -785,7 +789,7 @@ Sole traders: self assessment, record-keeping, and (if applicable) VAT. Limited 
 
 ## UK tax and legal accuracy
 
-Tax rates and thresholds for 2024/25 and 2025/26 apply. Rules can change. This article is for informational purposes only and does not constitute professional tax or financial advice. Please speak to a qualified accountant before choosing or changing structure.
+This guide reflects UK rules at 28 December 2026. Check the rules for your own accounting period and circumstances before acting.
 
 ## Frequently asked questions
 
@@ -795,7 +799,7 @@ Yes. You would set up a company, transfer the business (or its assets), and foll
 
 **Do I pay less tax as a limited company?**
 
-It depends on your profit level and how you take money out. At higher profits, the combination of corporation tax and dividend tax can be lower than sole trader income tax and NI. At lower profits, the difference may be small or favour the sole trader.
+There is no universal break-even profit. Model two scenarios using the same trading figures. First assume you take out all the post-tax profit, then assume you retain some to fund your next hire. Compare the personal cash available as well as the company’s balance.
 
 **What about pensions and benefits?**
 
@@ -811,7 +815,7 @@ You can be a sole trader in one venture and a director of a limited company in a
 
 ## Summary and next steps
 
-Sole trader vs limited company in the UK in 2025: sole trader is simpler and you are personally liable; limited company gives liability protection and can be more tax-efficient at higher profits, with more admin. The right choice depends on your profits, risk, and plans. Many businesses start as sole traders and incorporate when they grow or need the protection.
+If you are deciding whether to incorporate, bring your latest accounts, a realistic forecast and your monthly living costs. Consider liability and administration alongside tax.
 
 If you would like to discuss your structure or switch from sole trader to limited company, we would be glad to help. At Figures we work with UK sole traders and limited companies on tax and accounts. You can [book a discovery call](/) or look at our [Statutory Accounts & Tax](/services#statutory-accounts-tax) service.`;
 
@@ -835,7 +839,7 @@ A P&L for the month and year to date. Include:
 - Operating expenses by category.
 - Operating profit and net profit.
 
-Show actual vs budget and vs same period last year. That comparison is where you see variances and trends. [HMRC](https://www.gov.uk/prepare-file-annual-accounts) does not prescribe this format, but it should tie to your accounting records.
+Show actual vs budget and vs same period last year. That comparison is where you see variances and trends. [HMRC](https://www.gov.uk/prepare-file-annual-accounts-for-limited-company) does not prescribe this format, but it should tie to your accounting records.
 
 **2. Cash flow summary**
 
@@ -901,28 +905,28 @@ We cover the mechanics of the scheme, the flat rate percentages by sector, and t
 
 ## What is the VAT flat rate scheme?
 
-Under the flat rate scheme, you pay HMRC a fixed percentage of your turnover (including VAT). You do not work out output VAT and input VAT separately; you apply the percentage to your VAT-inclusive turnover and pay that amount. In return, you generally cannot reclaim VAT on purchases (except on certain capital purchases over £2,000 including VAT). The percentage depends on your trade; HMRC publish a list of business types and their rates. For more on VAT and which scheme to use, see our [Statutory Accounts & Tax](/services#statutory-accounts-tax) service.
+You still invoice customers at the VAT rate for the goods or services you supply. You then apply a separate flat rate percentage to the VAT-inclusive turnover covered by the scheme. You generally cannot recover purchase VAT separately. [VAT Notice 733](https://www.gov.uk/guidance/flat-rate-scheme-for-small-businesses-vat-notice-733--2) explains exceptions.
 
 ## How the flat rate percentage works
 
-You take your turnover for the period (including VAT), multiply by your flat rate percentage, and that is the VAT you pay. For example, if your turnover including VAT is £120,000 in a quarter and your flat rate is 12%, you pay £14,400 for the quarter. You do not reclaim input VAT on normal purchases. The scheme is designed to simplify admin and, for businesses with few reclaimable inputs, can result in a lower net VAT cost than the standard scheme. [GOV.UK flat rate scheme](https://www.gov.uk/vat-flat-rate-scheme) has the full rules and sector list.
+A business invoices £10,000 plus £2,000 VAT this quarter. With an illustrative 12% flat rate and no other adjustments it pays £1,440 on the £12,000 gross sales. Under standard accounting, if it can recover £600 on purchases it pays £1,400. Standard accounting costs £40 less in this example.
 
 ## Who can use the flat rate scheme?
 
-You can join if your taxable turnover (excluding VAT) is £150,000 or less in the next 12 months. Once in the scheme, you must leave if your turnover in the last 12 months goes over £230,000 (including VAT), or if you expect it to in the next 12 months. You also cannot join if you have left the scheme in the last 12 months, or if you are in the cash accounting scheme and want to use the flat rate scheme in a way that conflicts with the rules. There are other conditions; your accountant can check eligibility.
+To join, you normally need expected taxable turnover of £150,000 or less, excluding VAT, for the coming year. Other restrictions apply. Check income including VAT at the anniversary of joining against the £230,000 exit limit. Also check whether income will exceed £230,000 in the next 30 days alone. [HMRC’s rules](https://www.gov.uk/vat-flat-rate-scheme/eligibility) explain the separate entry and exit tests.
 
-## Flat rate vs standard scheme: when does flat rate help?
+## Check the limited cost rule each period
 
-Flat rate tends to suit businesses that:
+The limited cost rate is 16.5%. It can apply when qualifying goods account for less than 2% of turnover including VAT, or when the spend clears that percentage but falls below £1,000 a year, adjusted for the return period. See [which goods count](https://www.gov.uk/vat-flat-rate-scheme/how-much-you-pay).
 
-- Have few VATable purchases (so there is little input VAT to reclaim anyway).
-- Want simpler returns (one percentage applied to turnover).
-- Operate in a sector where the flat rate is lower than the effective rate they would pay on the standard scheme.
+- A consultant may have large bills for software subscriptions, rent and accountants. Those services do not count as goods.
+- For a normal three-month return the annual £1,000 figure becomes £250.
+- At 16.5%, the £12,000 example above gives a £1,980 payment. That is £580 more than under standard accounting.
 
-It tends to be less attractive when:
+## When to compare standard accounting
 
-- You have high VATable costs (e.g. materials, equipment) and would reclaim a lot on the standard scheme.
-- Your sector flat rate is high relative to your actual margin.
+- When you start buying more materials, subcontracted services or equipment.
+- When the mix of exempt and taxable sales changes.
 
 A quick comparison: work out what you would pay on the standard scheme (output VAT minus input VAT) versus flat rate (percentage of turnover) for a typical period. That will tell you which is better for you. We can run this for clients as part of [VAT and tax](/services#statutory-accounts-tax) support.
 
@@ -932,17 +936,17 @@ If you are in your first year of VAT registration, you get a 1% discount on the 
 
 ## UK tax and legal accuracy
 
-The flat rate scheme is set out in VAT legislation and HMRC guidance. Rates and thresholds can change. The information here reflects the position for 2024/25 and 2025/26. This article is for informational purposes only and does not constitute professional tax or financial advice. Please speak to a qualified accountant before joining or leaving the scheme.
+This guide reflects UK rules at 28 December 2026. Check the rules for your own accounting period and circumstances before acting.
 
 ## Frequently asked questions
 
 **Can I reclaim VAT on anything on the flat rate scheme?**
 
-You can reclaim VAT on capital purchases of £2,000 or more (including VAT) in a single purchase (e.g. a machine or a vehicle used only for business). You cannot reclaim VAT on normal day-to-day purchases.
+A single purchase of qualifying capital expenditure goods costing at least £2,000 including VAT can qualify. Services do not count and the usual restrictions on recovering VAT still apply.
 
 **What is my flat rate percentage?**
 
-HMRC publish a list of business types and their percentages. Your trade determines which percentage you use. If your business fits more than one category, you use the one that best describes your main activity.
+Start with your main business activity and the [list of flat rates](https://www.gov.uk/vat-flat-rate-scheme/how-much-you-pay). Check the limited cost rule before applying the sector rate.
 
 **Can I switch back to the standard scheme?**
 
@@ -954,11 +958,11 @@ Yes. You account for VAT differently: you record the flat rate amount you pay to
 
 **What if I have zero-rated or exempt sales?**
 
-The flat rate scheme applies to your total turnover including VAT. Some businesses with mixed supplies have to leave the scheme or use a different calculation. Your accountant can advise based on your mix of sales.
+Flat rate turnover normally includes exempt and zero-rated sales even where you charged no VAT. Check the detailed turnover rules, particularly for overseas supplies and disposals of capital goods.
 
 ## Summary and next steps
 
-The VAT flat rate scheme lets you pay a fixed percentage of your turnover to HMRC and generally not reclaim input VAT. It can simplify returns and sometimes reduce net VAT cost for businesses with few reclaimable inputs. Check your sector rate, compare to the standard scheme, and consider the first year discount if you have just registered.
+Compare a normal quarter and a high-cost quarter. Check whether the limited cost rate applies to either period and factor in any first-year discount separately.
 
 If you would like help deciding between the flat rate and standard scheme, or with VAT returns, we would be glad to help. At Figures we work with UK businesses on VAT and tax. You can [book a discovery call](/) or look at our [Statutory Accounts & Tax](/services#statutory-accounts-tax) service.`;
 
@@ -1038,21 +1042,21 @@ A VAT return is a summary of your VAT for a period (usually three months). You r
 - Input VAT (VAT you paid on purchases that you can reclaim).
 - The difference (payable to HMRC or reclaimable).
 
-The return and any payment are due one month and seven days after the end of the period. So for a period ending 31 March, the return and payment are due by 7 May. You must submit the return online via software that is compatible with Making Tax Digital for VAT. For more on VAT and compliance, see our [Statutory Accounts & Tax](/services#statutory-accounts-tax) service.
+For a standard quarterly period ending 31 March, the usual deadline for filing and cleared payment is 7 May. Your [VAT account](https://www.gov.uk/submit-vat-return) shows the dates. Most businesses must submit through compatible software, with specific exemptions.
 
 ## The main boxes on the VAT return
 
 **Box 1: Output VAT**
 
-The VAT you charged on sales (and other outputs) in the period. This includes standard, reduced, and zero-rated supplies that carry VAT. Exempt supplies are not included. You must use the correct rate for each supply. [HMRC VAT return guide](https://www.gov.uk/vat-returns) explains each box in detail.
+Enter VAT due on sales and other outputs. Zero-rated sales add no VAT. Include relevant adjustments such as reverse charges and postponed import VAT. [HMRC’s guide to the nine boxes](https://www.gov.uk/guidance/how-to-fill-in-and-submit-your-vat-return-vat-notice-70012) sets out the special cases.
 
 **Box 2: VAT due on acquisitions**
 
-VAT due on goods you acquired from other EU countries (under the old rules). Post-Brexit, this may not apply to many UK businesses; check the current rules.
+This covers acquisition VAT due on goods brought into Northern Ireland from EU member states. A business buying only domestic UK supplies would normally enter zero here.
 
 **Box 3: Total VAT due**
 
-The sum of Box 1 and Box 2 (and any other VAT due in the period).
+Add boxes 1 and 2.
 
 **Box 4: Input VAT to reclaim**
 
@@ -1060,40 +1064,40 @@ VAT you paid on business purchases that you are entitled to reclaim. You must ha
 
 **Box 5: Net VAT**
 
-Box 3 minus Box 4. If positive, you pay HMRC. If negative, you reclaim (subject to the return being submitted and any compliance checks).
+Find the difference between boxes 3 and 4. If box 3 is greater, you owe HMRC. If box 4 is greater, you normally have a repayment due. Enter the difference without a minus sign.
 
 **Box 6: Total sales excluding VAT**
 
-The total value of your sales (excluding VAT) in the period. This is a disclosure figure so HMRC can sense-check your return.
+Report the value of sales and other outputs excluding VAT, including relevant zero-rated and exempt supplies. Check adjustments for exports and reverse charges.
 
-**Box 7 and 8: Total purchases and total value of supplies to other EU countries**
+**Box 7. Total purchases and other inputs**
 
-Further disclosure figures. Your software or accountant will map your figures to the right boxes.
+Include the relevant purchases excluding VAT, including zero-rated and exempt purchases. Leave out wages, dividends and loan repayments.
 
-**Box 9: Total value of acquisitions from other EU countries**
+**Boxes 8 and 9. Goods moving between Northern Ireland and the EU**
 
-Again, may not apply to many UK businesses now; follow current guidance.
+Box 8 covers qualifying supplies of goods from Northern Ireland to EU member states. Box 9 covers qualifying acquisitions of goods into Northern Ireland from the EU. Report the values without VAT, also including them in boxes 6 and 7 respectively. Services do not go in these two boxes.
 
 ## Records you need
 
-You must keep records that allow you to complete an accurate return. That means records of sales (with VAT amounts) and purchases (with VAT amounts and valid invoices where you are reclaiming). Records must be kept digitally and submitted via MTD-compatible software. We keep [bookkeeping](/services#bookkeeping-xero) in shape so VAT returns are straightforward.
+Keep the sales and purchase records behind each figure. Most businesses must keep the required digital records and submit totals through compatible software. You do not routinely send every invoice with your VAT return. See how our [bookkeeping team](/services/bookkeeping-xero) can help.
 
 ## Common mistakes
 
 - **Wrong VAT rate.** Apply 20% (or 5%, 0%) correctly. Some supplies are exempt; do not include them in Box 1.
 - **Reclaiming what you cannot.** Blocked input VAT (e.g. entertainment, certain cars) must not go in Box 4.
 - **Missing the deadline.** Late returns and payments can attract penalties and interest. Set a reminder for the due date.
-- **Rounding errors.** Use the correct rounding (usually to the nearest penny) and check that the return balances.
+- **Rounding errors.** Boxes 1 to 5 include pence. Boxes 6 to 9 use whole pounds.
 
 ## UK tax and legal accuracy
 
-VAT returns and MTD are governed by the VAT Act 1994 and HMRC guidance. The information here reflects the position for 2024/25 and 2025/26. This article is for informational purposes only and does not constitute professional tax or financial advice. Please speak to a qualified accountant before completing or submitting a return.
+This guide reflects UK rules at 28 December 2026. Check the rules for your own accounting period and circumstances before acting.
 
 ## Frequently asked questions
 
 **Can I submit a VAT return manually on paper?**
 
-No. VAT-registered businesses must submit returns electronically via MTD-compatible software. Paper returns are no longer accepted for the main scheme.
+Most businesses must use compatible software. If you cannot use digital services, ask HMRC about exemptions before changing how you file.
 
 **What if I have nothing to report in a period?**
 
@@ -1105,7 +1109,7 @@ You can correct errors on a later return if they are within limits (both in valu
 
 **Do I pay VAT on the same day I submit the return?**
 
-Payment is due by the same deadline as the return (one month and seven days after the period end). You can pay before that. Direct debit is a common way to ensure payment is on time.
+You can usually submit before you pay. Check the date when funds must reach HMRC and allow for processing time.
 
 **What is the flat rate scheme and does it change the return?**
 
@@ -1113,7 +1117,7 @@ On the flat rate scheme you do not fill Boxes 1–4 in the same way; you apply y
 
 ## Summary and next steps
 
-How to complete a VAT return in the UK: report output VAT (Box 1), input VAT (Box 4), and the other required figures. Use MTD-compatible software, keep the right records, and submit and pay by the deadline (one month and seven days after the period end). Getting it right keeps you compliant and avoids penalties.
+Reconcile each return to your records before submitting. For example, with £2,400 in box 1, zero in box 2 and £900 of recoverable VAT in box 4, you would expect a £1,500 payment.
 
 If you would like help with VAT returns, bookkeeping, or MTD, we would be glad to help. At Figures we work with UK businesses on [VAT and tax](/services#statutory-accounts-tax) and [bookkeeping](/services#bookkeeping-xero). You can [book a discovery call](/) or look at our services.`;
 
@@ -1129,7 +1133,7 @@ Manual spreadsheets and paper ledgers are error-prone and slow. Good software au
 
 **Making Tax Digital (MTD) for VAT**
 
-If you are VAT registered, you must use software that can submit VAT returns to HMRC under MTD. Most cloud packages (Xero, QuickBooks, FreeAgent, Sage) are MTD-compatible. Check that the product you choose is approved for MTD. [GOV.UK MTD](https://www.gov.uk/guidance/software-for-sending-income-tax-updates) lists compatible software.
+If you are VAT registered, you must use software that can submit VAT returns to HMRC under MTD. Most cloud packages (Xero, QuickBooks, FreeAgent, Sage) are MTD-compatible. Check that the product you choose is approved for MTD. [GOV.UK MTD](https://www.gov.uk/guidance/find-software-thats-compatible-with-making-tax-digital-for-vat) lists compatible software.
 
 **Bank feeds and automation**
 

@@ -13,11 +13,11 @@ As a limited company director in the UK, you typically take money out in three w
 
 **Salary**
 
-A salary is paid through your company's payroll. It is subject to income tax and National Insurance (both employee and employer). Many directors take a small salary up to the National Insurance primary threshold (around £12,570 for 2024/25 and 2025/26) so they qualify for the state pension and use of the personal allowance, without incurring much NI. The rest of their income often comes as dividends, which are taxed more lightly than salary above that level.
+For a full-year director in the usual National Insurance category, the 2026/27 employee threshold is £12,570. The company generally pays 15% employer National Insurance above £5,000, before any relief. A £5,000 salary alone falls below the £6,708 lower earnings limit for building a qualifying year. Check your other earnings and credits before choosing a salary. See [the current rates](https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2026-to-2027).
 
 **Dividends**
 
-Dividends are paid from profits after corporation tax. They do not attract National Insurance. There is a dividend allowance (currently £500 for 2025/26), and above that dividends are taxed at 8.75% (basic rate), 33.75% (higher rate), and 39.35% (additional rate). Your company must have enough retained profits to justify the dividend; otherwise you risk it being reclassified.
+In 2026/27 the dividend allowance is £500. Above available allowances, dividend tax rates are 10.75%, 35.75% and 39.35% for basic, higher and additional rate taxpayers respectively. Dividends count towards your tax bands even when the dividend allowance covers them. They do not attract National Insurance. Before paying one, check distributable profits and share rights. Record the decision in minutes and issue a dividend voucher. [GOV.UK covers the paperwork](https://www.gov.uk/running-a-limited-company/taking-money-out-of-a-limited-company).
 
 **Director's loan account**
 
@@ -25,7 +25,7 @@ Any money you take from the company that is not salary, dividend, or a legitimat
 
 ## The director's loan account in practice
 
-The director's loan account is a running balance between you and the company. Every time you take money that is not salary or dividend, the balance changes. Every time you put money in (or leave profit in the company instead of drawing it), the balance moves the other way.
+Lending £3,000 to your company normally creates a credit of £3,000 in your loan account. If it later repays £1,200 of principal, the company still owes you £1,800. Retaining profits in the company does not by itself create a loan to the company.
 
 **What counts as a director's loan?**
 
@@ -37,23 +37,23 @@ The director's loan account is a running balance between you and the company. Ev
 
 - Salary or dividends (they are recorded separately).
 - Repayment of expenses you paid personally on behalf of the company.
-- Dividends or salary that you have formally declared and recorded.
+- Money invested as share capital.
 
 **Example**
 
-Sarah runs a small limited company. She takes a monthly salary of £1,000 and a quarterly dividend of £5,000. In March she needs £2,000 for a one-off personal cost and takes it from the company bank account without declaring a dividend. That £2,000 is a director's loan (debit balance). She must record it, and either repay it or clear it with a dividend or salary before the company's year end, or face possible tax charges (see below). HMRC provides guidance on [director's loans (GOV.UK)](https://www.gov.uk/directors-loans).
+Sarah starts with a nil loan account. She transfers £2,000 from the company bank account for a personal cost. There was no salary, declared dividend or expense claim to cover it, so she records a £2,000 loan. She checks the repayment date, the terms and whether any approvals are needed.
 
 ## Tax and reporting: when the company lends you money
 
-If your director's loan account is in debit (you owe the company) at the end of the company's accounting period, and you have not repaid it within nine months of the year end, the company may have to pay Section 455 tax (currently 33.75% for 2024/25 and 2025/26) on the outstanding amount. This is not a permanent cost: when you repay the loan, the company can reclaim the Section 455 tax. But it creates a cash flow and reporting burden.
+Where a shareholder borrows from a close company, an amount still outstanding nine months after the accounting period ends can trigger a separate company tax charge under section 455. The rate depends on when the loan was made. [HMRC explains the applicable rate](https://www.gov.uk/hmrc-internal-manuals/company-taxation-manual/ctm61505). Repaying the loan and quickly borrowing again can trigger anti-avoidance rules.
 
 **Key points:**
 
 - The nine-month deadline is from the end of the company's accounting period, not the tax year.
-- If the loan is written off or released, it is treated as dividend income for you and may be taxable.
+- A write-off can create personal tax and National Insurance consequences.
 - Loans between you and the company must be recorded in the company's accounts and on your personal tax return if relevant.
 
-Keeping the DLA at zero or in credit (company owes you) by the year end, or repaying within nine months, avoids Section 455. For full details on deadlines and reporting, see [HMRC guidance on company loans](https://www.gov.uk/directors-loans).
+Where the company has already paid section 455 tax, it can generally claim relief after repayment. Relief is delayed until nine months and one day after the end of the accounting period in which the repayment took place. Read [HMRC’s loan reporting guidance](https://www.gov.uk/directors-loans/you-owe-your-company-money).
 
 ## How to keep records and stay compliant
 
@@ -67,19 +67,19 @@ Use your accounting software (e.g. Xero) to maintain a dedicated director's loan
 
 ## UK tax and legal accuracy
 
-The rules described in this article reflect the position for the UK tax years 2024/25 and 2025/26. Thresholds and rates may change. Section 455 and director's loan rules are set out in the Corporation Tax Act 2010. HMRC and Companies House both have a role in how director's loans are reported and taxed.
+This guide reflects UK rules at 28 December 2026. Check the rules for your own accounting period and circumstances before acting.
 
-This article is for informational purposes only and does not constitute professional tax or financial advice. Please speak to a qualified accountant before taking action.
+Check employment terms, the company’s available profits and any director loan balance before moving cash.
 
 ## Frequently asked questions
 
 **Do I have to take a salary as a director?**
 
-No, but many directors take a small salary up to the NI threshold to protect their state pension entitlement and use their personal allowance. Taking no salary at all is possible but you may miss out on those benefits.
+Holding office alone does not automatically require a salary. Check any separate employment or worker arrangements and how a low salary could affect your National Insurance record.
 
 **What is the difference between a director's loan and a dividend?**
 
-A dividend is a formal distribution of profit, decided by the directors, documented with minutes and a voucher, and taxable as dividend income. A director's loan is money you take from (or put into) the company that is not salary or dividend. If you take cash without declaring a dividend, it is a loan until you formalise it.
+A dividend distributes available company profits to shareholders. A loan creates an obligation to repay. Declaring a dividend later cannot turn an earlier withdrawal into a dividend retrospectively.
 
 **Can I repay my director's loan with a dividend?**
 
@@ -87,11 +87,11 @@ Yes. You can declare a dividend that is used to clear the loan (the company pays
 
 **What happens if I do not repay the loan within nine months?**
 
-The company may have to pay Section 455 tax (33.75% of the outstanding loan) to HMRC. The tax can be reclaimed when the loan is repaid. If the loan is written off, it is typically treated as dividend income for you.
+A company tax charge may arise under section 455. Ask your accountant to check the original loan date, each repayment and any new advances before calculating the liability.
 
 **Do I need to charge interest on a director's loan?**
 
-There is no legal requirement to charge interest. If you do charge interest, it must be at a commercial rate; otherwise HMRC may treat the arrangement differently. If no interest is charged and you owe the company, there can be benefit-in-kind implications. Your accountant can advise.
+A cheap or interest-free loan can give rise to a taxable employment benefit, particularly if the combined balance exceeds £10,000 at any time in the tax year. Check the official rate of interest, actual interest paid and any reporting obligations.
 
 **How does this differ from being a sole trader?**
 
@@ -99,7 +99,7 @@ As a sole trader, you and the business are the same for tax purposes. You can dr
 
 ## Summary and next steps
 
-Paying yourself as a limited company director in the UK comes down to three things: choosing the right mix of salary and dividends, keeping your director's loan account clear and documented, and repaying any loan (or clearing it with a dividend) before the nine-month deadline to avoid Section 455 tax.
+Keep salary, dividend payments, expense reimbursements and loan movements separate in your accounts. Reconcile them each month and review loans well before the company tax payment date.
 
 If you would like to discuss how you pay yourself from your company, or you need help with director's loan accounts and year-end compliance, we would be glad to help. At Figures we work with UK founders and small businesses to keep their accounts and tax in order. You can [book a discovery call](/) or explore our [Statutory Accounts & Tax](/services#statutory-accounts-tax) service to see how we can support you.`;
 
@@ -145,7 +145,7 @@ Interest on loans and overdrafts is deducted next. Then you get profit before ta
 
 **Example**
 
-A small consultancy has revenue of £100,000 in the quarter. Cost of sales (freelancers and direct project costs) is £30,000, so gross profit is £70,000 (70% margin). Operating expenses (salaries, rent, software, marketing) total £50,000. Operating profit is £20,000. After £1,000 interest and an estimate for tax, net profit might be around £15,000. That is the kind of story a P&L tells. [HMRC guidance on company accounts](https://www.gov.uk/prepare-file-annual-accounts) explains the statutory format.
+A small consultancy has revenue of £100,000 in the quarter. Cost of sales (freelancers and direct project costs) is £30,000, so gross profit is £70,000 (70% margin). Operating expenses (salaries, rent, software, marketing) total £50,000. Operating profit is £20,000. After £1,000 interest and an estimate for tax, net profit might be around £15,000. That is the kind of story a P&L tells. [HMRC guidance on company accounts](https://www.gov.uk/prepare-file-annual-accounts-for-limited-company) explains the statutory format.
 
 ## What to look at first when you read a P&L
 
@@ -209,11 +209,11 @@ For a limited company, corporation tax is due on the profits of each accounting 
 
 **Payment deadline**
 
-Corporation tax must be paid no later than **9 months and 1 day after the end of your accounting period**. So if your year end is 31 March 2025, the corporation tax for that period is due by 1 January 2026. If your year end is 31 December 2025, it is due by 1 October 2026. This is different from the filing deadline: you must pay on time even if your accounts are not yet finalised. Many companies estimate and pay before the deadline, then adjust when the return is filed.
+Most smaller companies pay **nine months and one day after their Corporation Tax accounting period ends**. For a 31 December 2026 year end, that means 1 October 2027. [Large companies may need to pay in instalments](https://www.gov.uk/guidance/corporation-tax-paying-in-instalments), sometimes before their year end.
 
 **Filing deadline**
 
-The corporation tax return (CT600) and the computation must be filed with HMRC within **12 months of the end of the accounting period**. So for a 31 March 2025 year end, the return is due by 31 March 2026. Late filing can result in penalties. [HMRC guidance on corporation tax deadlines](https://www.gov.uk/corporation-tax) sets out the full rules.
+The usual Company Tax Return deadline is **twelve months after the accounting period ends**. For a 31 December 2026 year end, file by 31 December 2027. The later filing date does not give you extra time to pay. [Check the official timetable](https://www.gov.uk/prepare-file-annual-accounts-for-limited-company).
 
 ## What you need to file and pay
 
@@ -221,8 +221,8 @@ You need to:
 
 1. Prepare accounts for the period (for the company and for HMRC).
 2. Calculate the corporation tax liability (profits, adjustments, reliefs).
-3. File the CT600 and computation with HMRC.
-4. Pay the tax by the 9-month-and-1-day deadline.
+3. Pay the tax by your payment deadline or tell HMRC if no tax is due.
+4. Submit the CT600 with accounts and tax computations by the filing deadline.
 
 Your accountant can do steps 2–4; many also prepare the accounts. At Figures we handle [Statutory Accounts & Tax](/services#statutory-accounts-tax) so you meet both Companies House and HMRC deadlines.
 
@@ -230,7 +230,7 @@ Your accountant can do steps 2–4; many also prepare the accounts. At Figures w
 
 **Companies House**
 
-Your annual accounts (the set that goes to Companies House) are due within 9 months of the year end. So for a 31 March 2025 year end, they are due by 31 December 2025. The same underlying figures feed your corporation tax return; the two filings are linked but have different deadlines.
+Private companies usually file annual accounts within nine months after the financial year ends. For 31 December 2026, that means 30 September 2027. First accounts are usually due 21 months after incorporation. Always check the date on the Companies House register.
 
 **VAT**
 
@@ -238,7 +238,7 @@ If you are VAT registered, your VAT return and payment have their own cycle (usu
 
 **Making Tax Digital (MTD) for income tax**
 
-From April 2026, many sole traders and landlords will need to follow MTD for income tax: keep digital records and submit quarterly updates to HMRC, plus an end-of-period statement and final declaration. This does not change when corporation tax is due for limited companies, but it is a major change for the self-employed. If you are a sole trader or landlord, you may need to sign up and use compatible software. [GOV.UK MTD for income tax](https://www.gov.uk/guidance/join-the-making-tax-digital-for-income-tax-pilot) has the latest.
+Making Tax Digital for Income Tax applies from 6 April 2026 to qualifying sole traders and landlords whose combined gross income from self-employment and property exceeded £50,000 in 2024/25, unless exempt. For those over £30,000 in 2025/26 it starts from 6 April 2027. It involves digital records, quarterly updates and a tax return through compatible software. [Check when it applies to you](https://www.gov.uk/guidance/find-out-if-and-when-you-need-to-use-making-tax-digital-for-income-tax).
 
 ## Planning so you do not miss deadlines
 
@@ -248,25 +248,25 @@ From April 2026, many sole traders and landlords will need to follow MTD for inc
 
 ## UK tax and legal accuracy
 
-The deadlines described apply to the current UK rules for corporation tax and Companies House. Tax years 2024/25 and 2025/26 may see further changes. This article is for informational purposes only and does not constitute professional tax or financial advice. Please speak to a qualified accountant before taking action.
+This guide reflects UK rules at 28 December 2026. Check the rules for your own accounting period and circumstances before acting.
 
 ## Frequently asked questions
 
 **When is corporation tax due for a new company?**
 
-The same rule applies: 9 months and 1 day after the end of your first accounting period. Your first period starts when the company is incorporated and usually runs for 12 months to your chosen year end.
+Your first Corporation Tax accounting period usually begins when the company becomes active for tax purposes. [An accounting period cannot exceed twelve months](https://www.gov.uk/corporation-tax-accounting-period). If your first accounts cover more than a year of trading, you will normally need two returns and two payment dates.
 
 **What if my accounting period is shorter than 12 months?**
 
-Short periods (e.g. when you change year end) still have a payment deadline 9 months and 1 day after the period end, and a filing deadline 12 months after the period end.
+For most smaller companies the usual payment and filing rules apply to the actual end date of each short Corporation Tax period.
 
 **Do I pay corporation tax before or after the return is filed?**
 
-You must pay by the 9-month-and-1-day deadline even if the return is not yet filed. Many companies pay an estimated amount and then true up when the return is submitted.
+Estimate your liability before the payment date. If your estimate is too low, interest can run on the shortfall. Reconcile your payment with the submitted return.
 
 **What is Making Tax Digital and does it affect my limited company?**
 
-MTD for income tax (from April 2026) applies to sole traders and landlords above the threshold. MTD for corporation tax is not yet in place for most companies. So for now, corporation tax deadlines for limited companies are unchanged by MTD.
+Making Tax Digital for Income Tax concerns personal trading and property income. It does not move your limited company’s Corporation Tax deadlines.
 
 **Can I get an extension for corporation tax?**
 
@@ -274,7 +274,7 @@ HMRC can allow extra time to file in certain circumstances. Payment is still due
 
 ## Summary and next steps
 
-Corporation tax in the UK is due 9 months and 1 day after the end of your accounting period; the return is due within 12 months. Keep track of your year end and both deadlines, and get your information to your accountant early. If you are a sole trader or landlord, also watch for MTD for income tax from April 2026.
+Enter three separate dates in your calendar for annual accounts, the tax payment and the tax return. If your year end changes, review all three.
 
 If you would like help with corporation tax, year-end accounts, or Making Tax Digital, we would be glad to help. At Figures we work with UK limited companies and sole traders to stay compliant. You can [book a discovery call](/) or look at our [Statutory Accounts & Tax](/services#statutory-accounts-tax) service.`;
 

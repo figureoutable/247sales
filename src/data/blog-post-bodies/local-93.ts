@@ -58,7 +58,7 @@ Example
 5. Apply any reduced withholding rates under the treaty and, where required, submit treaty claims or forms to the foreign tax authority.
 6. Claim DTA relief and/or foreign tax credit UK in your UK corporation tax computations and include necessary disclosure on your tax return.
 
-Relevant HMRC guidance: https://www.gov.uk/government/publications/double-taxation-relief
+Relevant HMRC guidance: https://www.gov.uk/hmrc-internal-manuals/international-manual/intm161100
 
 ## Common issues UK companies face with overseas trading tax
 

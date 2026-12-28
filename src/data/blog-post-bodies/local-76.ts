@@ -56,4 +56,4 @@ Benefits include aligning your financial year with business cycles, managing tax
 
 Changing your company year end date in the UK requires careful planning and understanding of both the process and its implications. Whether you are looking to align with business cycles or optimise tax planning, adjusting your accounting reference date can be a strategic decision. For tailored advice and support, consider reaching out to Figures. We offer comprehensive [Statutory Accounts & Tax](/services#statutory-accounts-tax) and [Bookkeeping & Xero](/services#bookkeeping-xero) services to ensure your business remains compliant and well-organised. You can also [book a discovery call](/) with us to discuss your specific needs.
 
-For further information on changing your accounting reference date, visit the [GOV.UK guidance on company year end dates](https://www.gov.uk/change-your-company-year-end).`;
+For further information on changing your accounting reference date, visit the [GOV.UK guidance on company year end dates](https://www.gov.uk/change-your-companys-year-end).`;

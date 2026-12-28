@@ -1,55 +1,25 @@
-export const body = `Navigating the world of business expenses can be a daunting task for both employees and directors in the UK. One option that simplifies this process is the use of flat rate expenses. This method, endorsed by HMRC, allows for streamlined claims without the need for detailed record-keeping. Understanding how flat rate expenses UK work can be pivotal for those looking to manage their finances efficiently.
+export const body = `A £60 flat rate expense does not mean a £60 refund. It reduces the pay on which you owe Income Tax. If the whole deduction falls in a 20% tax band, it saves £12. At 40%, the saving would be £24, assuming you've paid enough tax.
 
-## Understanding Flat Rate Expenses in the UK
+## What can employees claim?
 
-Flat rate expenses are predetermined amounts that employees and directors can claim for certain expenses, reducing the need for meticulous documentation. This method is particularly beneficial for those who incur standard costs related to their employment, such as uniforms, tools, or professional subscriptions.
+HMRC agrees fixed amounts for certain occupations where workers pay for the upkeep of uniforms or specialist clothing, or to repair or replace small tools. Check the [occupation and industry list](https://www.gov.uk/guidance/job-expenses-for-uniforms-work-clothing-and-tools) to find the amount for your job.
 
-### HMRC Flat Rate Deductions
+If your job isn't listed, a £60 annual deduction can apply if you still meet the conditions. A job title alone does not qualify you. You must have a relevant expense that you bear personally. Being a company director gives you no separate automatic allowance.
 
-HMRC provides specific flat rate deductions to help employees and directors simplify their expense claims. These deductions cover:
+## Uniform, ordinary clothes or protective equipment?
 
-- **Uniforms and work clothing**: If your job requires you to wear specific clothing, you can claim a uniform allowance.
-- **Tools and equipment**: For roles that necessitate particular tools or equipment, flat rate deductions are available.
-- **Professional subscriptions**: Membership fees for professional bodies may also be claimed under HMRC flat rate deductions, provided the organisation is approved by HMRC.
+- A nurse who pays to wash a required uniform at home may qualify if the employer provides no free laundry service or reimbursement.
+- A director who buys ordinary suits for client meetings cannot claim for their upkeep, even if the dress code requires them.
+- An employer must provide or reimburse required personal protective equipment. Employees cannot claim this relief for PPE.
 
-### How Flat Rate Expenses Work
+Check [HMRC's clothing and tools guidance](https://www.gov.uk/tax-relief-for-employees/uniforms-work-clothing-and-tools) before deciding whether to claim actual costs or a fixed allowance for the same expenditure. Keep evidence if you use actual costs.
 
-The primary advantage of flat rate expenses is their simplicity. Employees and directors can claim these expenses without needing to keep detailed receipts or records. Instead, they rely on HMRC’s predefined rates which are designed to cover typical costs incurred in similar roles across industries.
+## Professional subscriptions are a separate claim
 
-### Eligibility Criteria
+A required professional fee or an eligible annual subscription to an approved professional body may qualify if it relates to your work and you pay it yourself. Exclude lifetime membership and amounts paid by your employer. Check the [professional fees rules](https://www.gov.uk/tax-relief-for-employees/professional-fees-and-subscriptions) and keep payment evidence.
 
-Not everyone can claim flat rate expenses. Eligibility depends on several factors:
+## How to make a claim
 
-- **Employment status**: Only employees and directors can claim these expenses.
-- **Nature of expenses**: The expenses must be necessary for the performance of your duties.
-- **HMRC guidelines**: The expenses must fall within the categories outlined by HMRC.
+Check your tax code first in case you already receive an allowance. If you complete Self Assessment, claim through your return. Otherwise, follow [HMRC's employee expenses process](https://www.gov.uk/tax-relief-for-employees). You can generally claim for the current tax year and the previous four, checking eligibility separately for each year.
 
-## Maximising Flat Rate Expenses
-
-To make the most out of flat rate expenses, it is crucial to understand how they integrate with your overall financial strategy. Here are a few pointers:
-
-- **Review HMRC guidelines** regularly to ensure you are claiming the correct amounts.
-- **Combine flat rate expenses** with other allowable expenses to optimise your claims.
-- **Consult a professional accountant** for advice tailored to your specific circumstances.
-
-## UK tax and legal accuracy
-
-This article is for informational purposes only and does not constitute professional tax or financial advice. Please speak to a qualified accountant before taking action. The information provided here is relevant for the 2023/2024 tax year.
-
-## Frequently asked questions
-
-**What are flat rate expenses UK?**  
-Flat rate expenses UK refer to predetermined amounts set by HMRC that employees and directors can claim for work-related expenses without keeping detailed records.
-
-**Can directors claim flat rate expenses?**  
-Yes, directors can claim flat rate expenses provided they meet HMRC's eligibility criteria and the expenses are necessary for their roles.
-
-**What is the uniform allowance?**  
-The uniform allowance is a type of flat rate expense that employees can claim for the cost of maintaining mandatory work clothing.
-
-**Are professional subscriptions tax-deductible?**  
-Professional subscriptions can be tax-deductible if the organisation is on HMRC's approved list and the membership is necessary for your work.
-
-## Summary and next steps
-
-Understanding flat rate expenses in the UK can simplify the expense claiming process for employees and directors alike. By leveraging HMRC flat rate deductions, such as uniform allowances and professional subscriptions, you can manage your finances more effectively. To optimise your tax strategy, consider consulting with a professional accountant and explore additional resources like our [Statutory Accounts & Tax](/services#statutory-accounts-tax) and [Bookkeeping & Xero](/services#bookkeeping-xero) services. For personalised advice, [book a discovery call](/) with Figures today.`;
+If you run payroll, review what the business has already reimbursed before staff claim personally. [Book a discovery call](/#book) to check how your expense policy works in practice.`;

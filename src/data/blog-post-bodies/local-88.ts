@@ -20,7 +20,7 @@ There is a statutory threshold and specific rules that determine whether a compa
 - The presence of associated companies, which can reduce the threshold available to each entity
 - The length of the accounting period
 
-Practical point: HMRC provides detailed guidance on which companies must pay by instalments and how to calculate the relevant thresholds. See HMRC guidance for the precise tests and examples: https://www.gov.uk/guidance/corporation-tax-paying-corporation-tax-by-instalments
+Practical point: HMRC provides detailed guidance on which companies must pay by instalments and how to calculate the relevant thresholds. See HMRC guidance for the precise tests and examples: https://www.gov.uk/guidance/corporation-tax-paying-in-instalments
 
 Because associated companies and short or long accounting periods affect the calculation, directors should check the HMRC guidance or consult their accountant before assuming whether instalments apply.
 
@@ -156,7 +156,7 @@ A specialist adviser can model likely instalments, handle payments, and help red
 
 ## Useful HMRC links and further reading
 
-- HMRC guidance on paying corporation tax by instalments: https://www.gov.uk/guidance/corporation-tax-paying-corporation-tax-by-instalments
+- HMRC guidance on paying corporation tax by instalments: https://www.gov.uk/guidance/corporation-tax-paying-in-instalments
 - General corporation tax payment methods and matters: https://www.gov.uk/pay-corporation-tax
 
 ## UK tax and legal accuracy

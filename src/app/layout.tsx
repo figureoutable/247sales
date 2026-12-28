@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     template: "%s | Figures",
   },
   description:
-    "UK accounting and advisory for founders and small businesses. Plain English, same-day response, transparent pricing. Surrey-based.",
+    "UK accounting and advisory for founders and small businesses. Plain English, a 48-hour reply promise for clients and transparent pricing. Surrey-based.",
   keywords: ["accounting", "advisory", "UK", "small business", "founders", "VAT", "payroll", "tax"],
   icons: {
     icon: [{ url: "/favicon.ico", sizes: "any" }],
@@ -25,6 +25,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     type: "website",
+    url: "./",
     locale: "en_GB",
     siteName: "Figures",
   },
@@ -39,7 +40,8 @@ export default function RootLayout({
   return (
     <html lang="en" className={plusJakarta.variable}>
       <head>
-        <script
+        <Script
+          strategy="beforeInteractive"
           type="text/javascript"
           charSet="UTF-8"
           src="https://cdn.cookie-script.com/s/eb65a2062c7ccdde1707b9f7ba62d907.js"

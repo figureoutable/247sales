@@ -92,7 +92,7 @@ Antiques VAT follows the same margin scheme principles when the item was acquire
 - attribution and restoration costs can affect the allowable purchase cost
 - if you restore or substantially improve an item, the margin calculation needs careful treatment
 
-If an antique has had VAT charged on an earlier supply, you cannot use the margin scheme on your sale. Detailed documentation about the item�s history helps if HMRC queries the treatment.
+If an antique has had VAT charged on an earlier supply, you cannot use the margin scheme on your sale. Detailed documentation about the item’s history helps if HMRC queries the treatment.
 
 When dealing with high-value items, consider getting written confirmation from sellers about VAT status at the point of purchase. This reduces uncertainty when you come to sell the item under the margin scheme.
 
@@ -119,7 +119,7 @@ If in doubt, avoid using the scheme until you have confirmed eligibility with HM
 
 The growth of online marketplaces has raised specific issues for second hand goods VAT. When you buy via an online platform, determine whether you bought from a private seller or a VAT-registered business, and whether VAT was charged on the sale.
 
-If you buy goods at auction, check the auctioneer�s invoice. Auctions sometimes sell lots where VAT is not charged, in which case the margin scheme may be available to a subsequent reseller.
+If you buy goods at auction, check the auctioneer’s invoice. Auctions sometimes sell lots where VAT is not charged, in which case the margin scheme may be available to a subsequent reseller.
 
 If you are using an online marketplace to sell and you use the margin scheme, make sure your listings and invoices clearly indicate that the margin scheme applies.
 
@@ -128,7 +128,7 @@ If you are using an online marketplace to sell and you use the margin scheme, ma
 
 Margin scheme VAT still needs to be included on your VAT return. The VAT you account for under the margin scheme is treated as output VAT for the period in which the sale took place.
 
-Keep your VAT return preparation accurate by tagging margin scheme sales in your bookkeeping system. If you submit returns using HMRC�s online services or third-party software, check you are following current guidance – see HMRC guidance on how to fill in and submit your VAT return (VAT Notice 700/12): https://www.gov.uk/guidance/how-to-fill-in-and-submit-your-vat-return-vat-notice-70012.
+Keep your VAT return preparation accurate by tagging margin scheme sales in your bookkeeping system. If you submit returns using HMRC’s online services or third-party software, check you are following current guidance – see HMRC guidance on how to fill in and submit your VAT return (VAT Notice 700/12): https://www.gov.uk/guidance/how-to-fill-in-and-submit-your-vat-return-vat-notice-70012.
 
 Making Tax Digital for VAT remains in force for most VAT-registered businesses. Ensure your records and submissions comply with MTD requirements where applicable.
 

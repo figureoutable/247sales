@@ -9,6 +9,8 @@ import { FAQ } from "@/components/FAQ";
 import { CalEmbed } from "@/components/CalEmbed";
 import { OrganizationJsonLd } from "@/components/OrganizationJsonLd";
 
+export const metadata = { alternates: { canonical: "/" } };
+
 export default function Home() {
   return (
     <>
@@ -22,6 +24,7 @@ export default function Home() {
       <BlogPreview />
       <section
         className="px-4 py-[2.68rem] sm:px-6 sm:py-[3.35rem] lg:px-8 lg:py-[4.02rem]"
+        id="book"
         aria-labelledby="book-call-home-heading"
       >
         <div className="mx-auto max-w-4xl">

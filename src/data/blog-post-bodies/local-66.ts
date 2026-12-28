@@ -60,6 +60,6 @@ While automation tools can help maintain compliance by updating software with th
 
 ## Summary and Next Steps
 
-Automating your accounting workflow can transform your business operations, leading to increased efficiency and accuracy. By leveraging tools like Xero and Dext, UK businesses can maintain up-to-date financial records with minimal effort. To explore how accounting automation can benefit your business further, consider consulting with [Figures](#) to tailor the best solutions for your needs. Whether you need assistance with [Bookkeeping & Xero](/services#bookkeeping-xero) or [Statutory Accounts & Tax](/services#statutory-accounts-tax), our team is here to support your journey to financial clarity.
+Automating your accounting workflow can transform your business operations, leading to increased efficiency and accuracy. By leveraging tools like Xero and Dext, UK businesses can maintain up-to-date financial records with minimal effort. To explore how accounting automation can benefit your business further, consider consulting with [Figures](/contact) to tailor the best solutions for your needs. Whether you need assistance with [Bookkeeping & Xero](/services#bookkeeping-xero) or [Statutory Accounts & Tax](/services#statutory-accounts-tax), our team is here to support your journey to financial clarity.
 
 For more information on the tools mentioned, visit [GOV.UK](https://www.gov.uk/) for official resources and guidelines.`;

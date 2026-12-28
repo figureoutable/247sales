@@ -74,7 +74,7 @@ Key points:
 
 - VAT bad debt relief lets you reclaim VAT on invoices that remain unpaid after a specified period and are written off.
 - To claim, you must normally have issued the VAT invoice and accounted for the VAT on your VAT return.
-- There are time limits and conditions. See HMRC guidance on VAT bad debt relief: https://www.gov.uk/guidance/vat-bad-debt-relief
+- There are time limits and conditions. See HMRC guidance on VAT bad debt relief: https://www.gov.uk/guidance/relief-from-vat-on-bad-debts-notice-70018
 
 Because VAT and corporation tax have different rules, always claim VAT relief separately and keep the VAT evidence alongside your tax documentation.
 
@@ -120,20 +120,20 @@ Good documentation reduces the risk of HMRC disallowing a deduction and makes an
 
 Example 1 – small trade receivable
 
-- Company A sold goods worth Â£10,000 and included the sale in accounts and tax in year 1.
-- The customer becomes insolvent in year 2 and Company A writes off the Â£10,000 in year 2 accounts.
-- Company A can claim the Â£10,000 as a deduction in its corporation tax computation for year 2, provided it can evidence insolvency and recovery efforts.
+- Company A sold goods worth £10,000 and included the sale in accounts and tax in year 1.
+- The customer becomes insolvent in year 2 and Company A writes off the £10,000 in year 2 accounts.
+- Company A can claim the £10,000 as a deduction in its corporation tax computation for year 2, provided it can evidence insolvency and recovery efforts.
 
 Example 2 – doubtful debt provision then specific write-off
 
 - Company B creates a 5% doubtful debt provision across receivables in year 1. The provision is not deductible for corporation tax.
-- In year 2 a particular customer invoice of Â£5,000 is written off specifically. That write-off is deductible in year 2 even though a provision existed previously.
+- In year 2 a particular customer invoice of £5,000 is written off specifically. That write-off is deductible in year 2 even though a provision existed previously.
 
 Example 3 – partial recovery after write-off
 
-- Company C writes off a Â£4,000 invoice and claims the deduction in year 3.
-- In year 5 the company unexpectedly receives Â£1,000 from the debtor.
-- Company C must include the Â£1,000 as income in the taxable profits for year 5.
+- Company C writes off a £4,000 invoice and claims the deduction in year 3.
+- In year 5 the company unexpectedly receives £1,000 from the debtor.
+- Company C must include the £1,000 as income in the taxable profits for year 5.
 
 
 ## Common mistakes to avoid
@@ -172,7 +172,7 @@ No. A general doubtful debt provision is usually not tax deductible. Only specif
 
 **Can I reclaim VAT on a written-off invoice?**
 
-Possibly. You may be able to claim VAT bad debt relief if you accounted for the VAT and meet the time and evidence conditions. See HMRC guidance on VAT bad debt relief: https://www.gov.uk/guidance/vat-bad-debt-relief
+Possibly. You may be able to claim VAT bad debt relief if you accounted for the VAT and meet the time and evidence conditions. See HMRC guidance on VAT bad debt relief: https://www.gov.uk/guidance/relief-from-vat-on-bad-debts-notice-70018
 
 **What should I do if a director loan becomes irrecoverable?**
 
