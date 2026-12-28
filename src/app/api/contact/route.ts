@@ -1,20 +1,23 @@
-import { NextResponse } from "next/server";
-import { CONTACT_EMAIL, CONTACT_PHONE_DISPLAY } from "@/lib/constants";
+import { CONTACT_EMAIL, CONTACT_PHONE_DISPLAY } from "../../../lib/constants.ts";
 
 export async function POST(request: Request) {
   try {
-    const body = await request.json();
+    const body: unknown = await request.json().catch(() => null);
+    if (!body || typeof body !== "object" || Array.isArray(body)) {
+      return Response.json({ error: "Invalid contact details" }, { status: 400 });
+    }
     const { name, email, message } = body as { name?: string; email?: string; message?: string };
 
     if (typeof name !== "string" || !name.trim() || name.length > 150 || /[\r\n]/.test(name) ||
-        typeof email !== "string" || !/^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/.test(email.trim()) || email.length > 254 ||
+        typeof email !== "string" || !/^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/.test(email.trim()) || /[,;\r\n]/.test(email) || email.length > 254 ||
         typeof message !== "string" || !message.trim() || message.length > 12000) {
-      return NextResponse.json({ error: "Missing fields" }, { status: 400 });
+      return Response.json({ error: "Missing fields" }, { status: 400 });
     }
 
     const resendKey = process.env.RESEND_API_KEY;
     if (resendKey) {
-      const from = process.env.RESEND_FROM ?? "Figures Contact Form <onboarding@resend.dev>";
+      const sender = process.env.RESEND_FROM?.trim();
+      const from = sender && !/@resend\.dev>?$/i.test(sender) ? sender : `Figures <${CONTACT_EMAIL}>`;
       const headers = {
         "Content-Type": "application/json",
         Authorization: `Bearer ${resendKey}`,
@@ -32,12 +35,12 @@ export async function POST(request: Request) {
         }),
       });
       if (!staffRes.ok) {
-        return NextResponse.json({ error: "We couldn’t send your message. Please email us directly." }, { status: 502 });
+        return Response.json({ error: "We couldn’t send your message. Please email us directly." }, { status: 502 });
       }
 
-      const thankYouText = `Hi ${name.trim()},
+      const thankYouText = `Hello,
 
-Thank you for reaching out to Figures, we've received your enquiry and will be in touch shortly.
+Thank you for contacting Figures. We’ve received your enquiry and will be in touch shortly.
 
 In the meantime, feel free to reply to this email or give us a call on ${CONTACT_PHONE_DISPLAY}.
 
@@ -62,11 +65,11 @@ ${CONTACT_EMAIL}`;
         console.error("Contact form acknowledgement could not be delivered.");
       }
     } else {
-      return NextResponse.json({ error: "The contact form is unavailable. Please email us directly." }, { status: 503 });
+      return Response.json({ error: "The contact form is unavailable. Please email us directly." }, { status: 503 });
     }
 
-    return NextResponse.json({ ok: true });
+    return Response.json({ ok: true });
   } catch {
-    return NextResponse.json({ error: "Could not send your message." }, { status: 500 });
+    return Response.json({ error: "Could not send your message." }, { status: 500 });
   }
 }

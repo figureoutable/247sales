@@ -3,6 +3,14 @@ import { metadataIndex } from "./approved-seo.mjs";
 
 const overrides = metadataIndex(approved);
 
+// Next resolves "./" against the current route. Pages replacing openGraph
+// (e.g. articles) must include these fields because Next merges shallowly.
+export const siteOpenGraph = {
+  url: "./",
+  locale: "en_GB",
+  siteName: "Figures",
+} as const;
+
 export function approvedMetadata(path: string) {
   const entry = overrides.get(path);
   return entry ? { title: { absolute: entry.title }, description: entry.description } : {};

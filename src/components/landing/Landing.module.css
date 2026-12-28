@@ -8,7 +8,7 @@
   letter-spacing: -.02em;
   line-height: 1.5;
 }
-.wrap { width: min(87.5%, 1320px); margin-inline: auto; }
+.wrap { width: var(--site-width); margin-inline: auto; }
 .page :is(h1,h2,h3), .strip h2, .docs h3 { font-weight: 700; text-wrap: balance; }
 .page h1, .page h2, .strip h2 { letter-spacing: -.052em; line-height: 1.05; }
 .page h1 { font-size: clamp(47px, 5.25vw, 82px); }
@@ -16,7 +16,7 @@
 .page mark { background: linear-gradient(transparent 72%, var(--lime) 72% 91%, transparent 91%); color: inherit; box-decoration-break: clone; }
 .page button { cursor: pointer; }
 .page :is(a,button):focus-visible, .strip a:focus-visible, .primary:focus-visible { outline: 3px solid #4087fb; outline-offset: 4px; }
-.page :is(section,div)[id] { scroll-margin-top: 84px; }
+.page :is(section,div)[id] { scroll-margin-top: 88px; }
 .hero,.split { display: grid; align-items: center; gap: clamp(34px,5vw,90px); grid-template-columns: minmax(0,1.03fr) minmax(0,1fr); padding-block: clamp(46px,5vw,84px); }
 .brow { font-weight: 700; margin-bottom: 1.15em; line-height: 1.35; letter-spacing: -.03em; }
 .copy > p:not(.brow),.subtitle,.strip p,.bookingHead p { color: var(--muted); font-size: clamp(17px,1.5vw,22px); margin-top: 1em; text-wrap: pretty; max-width: 56ch; }
@@ -31,7 +31,9 @@
 .textLink:hover { text-decoration-thickness: 2.5px; }
 .paper,.booking,.strip { padding-block: clamp(48px,5.6vw,88px); background:var(--paper); }
 .bookingHead,.strip .wrap { justify-content:space-between; }
+.booking { background: var(--lime); }
 .bookingHead { margin-bottom: 32px; }
+.bookingHead p { color:var(--ink); }
 .bookingHead p,.strip p { margin-top: .65em; }
 .calendar { width: 100%; height: 710px; border-radius: 24px; background: white; }
 .strip { background: var(--ink); color:white; }
@@ -100,7 +102,6 @@
 .info h2 { font-size:clamp(26px,2.25vw,36px); }
 .info p + h2 { margin-top:.6em; }
 @media(max-width:900px){
-  .wrap { width:min(89%,720px); }
   .hero,.split { grid-template-columns:minmax(0,1fr); gap:34px; }
   .page h1 { font-size:clamp(43px,8.4vw,66px); }
   .model,.discovery { padding:clamp(19px,5vw,36px); font-size:16px; }

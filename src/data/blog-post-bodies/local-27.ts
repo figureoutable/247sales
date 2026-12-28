@@ -1,68 +1,45 @@
-export const body = `Starting a new business venture can be both exciting and daunting. For many entrepreneurs, choosing to register a limited company in the UK is a significant step towards formalising their business operations. This process involves several key steps, including Companies House registration, and understanding these can make setting up a limited company smoother and more efficient.
+export const body = `Before you register a UK limited company, agree who will own it, where its official post will go and who will act as a director. If you have two founders, it’s worth sorting out the share split before either of you starts the online form.
 
-## Understanding the Basics of Company Formation
+This guide covers a private company limited by shares. The process differs for a company limited by guarantee.
 
-Before diving into the registration process, it's important to understand what setting up a limited company entails. A limited company is a separate legal entity from its owners, offering liability protection, potential tax advantages, and a professional image. Here’s a step-by-step guide to help you through the company formation UK process.
+## 1. Check the name and address
 
-## Step 1: Choose a Company Name
+Use the [Companies House naming rules and availability check](https://www.gov.uk/limited-company-formation/choose-company-name). Check existing trade marks separately. Registering a company name alone does not give you trade mark protection.
 
-The first step in registering a limited company is selecting an appropriate name. This name must be unique and not too similar to any existing company names. It's crucial to check the availability of your chosen name using the [Companies House name availability checker](https://www.gov.uk/limited-company-formation/register-your-company).
+Your registered office needs to be a physical address in the part of the UK where the company is registered. Anyone delivering documents must be able to obtain confirmation of delivery, and the mail must reach someone acting for the company. A PO Box alone won’t work.
 
-- Ensure the name complies with all naming regulations
-- Avoid using offensive words or phrases
-- Consider trademarking the name for brand protection
+**Your registered office appears on the public register.** If you want to keep your home address private, arrange a suitable address with permission before filing. Companies House also needs a monitored email address, which stays off the public register. [Check the address requirements](https://www.gov.uk/limited-company-formation/company-address).
 
-## Step 2: Prepare Company Details
+## 2. Choose the directors and shareholders
 
-Next, gather all necessary information about your company. This includes:
+A private company needs at least one director who is an individual aged 16 or over. It also needs at least one shareholder. The same person can fill both roles. A company secretary is optional.
 
-- **Registered office address**: This must be a physical address in the UK where official correspondence will be sent.
-- **Directors**: You need at least one director for your limited company.
-- **Shareholders**: Decide on the number of shares and who owns them.
-- **Company secretary** (optional): While not mandatory, appointing a company secretary can assist with administrative tasks.
+Decide how many shares to issue, their value and what rights they carry. For example, if you issue 100 ordinary shares with equal rights and one founder holds 60 while the other holds 40, both hold more than 25% of the shares. You should identify both as people with significant control (PSCs). Voting rights and other forms of control can also matter.
 
-## Step 3: Draft the Memorandum and Articles of Association
+Read [Companies House’s guidance on PSCs](https://www.gov.uk/guidance/people-with-significant-control-pscs) before assuming the share register tells the whole story.
 
-The memorandum and articles of association are legal documents that outline the rules for running the company. The memorandum confirms the intention to form the company, while the articles of association detail the company's internal management structure.
+## 3. Verify identities before you file
 
-- Use a standard template or draft your own
-- Ensure the articles of association are signed by all shareholders
+Each new director needs to [verify their identity with Companies House](https://www.gov.uk/guidance/verifying-your-identity-for-companies-house). You’ll need each director’s personal code for the application.
 
-## Step 4: Register with Companies House
+A new PSC must provide their code when added to the register or within 14 days of being added. If you’re both a director and a PSC, provide the code separately for each role. Check the [identity verification deadlines](https://www.gov.uk/guidance/when-you-need-to-verify-your-identity-for-companies-house).
 
-Once you have all your documents prepared, the next step is to complete the Companies House registration. This can be done online or by post.
+## 4. Prepare the documents and register
 
-- **Online Registration**: This is the quickest method, often completed within 24 hours.
-- **Postal Registration**: May take 8 to 10 days.
+Choose the SIC code that describes what the business does. Have your share details, registered office, email and director information ready. The [memorandum and articles](https://www.gov.uk/limited-company-formation/documents) set out the basis for the company. The memorandum records the founders’ agreement to form the company. The articles govern how the company runs. Standard model articles may suit a straightforward setup. If you need different voting or dividend rights, take legal advice before issuing shares.
 
-You will need to pay a registration fee of £12 for online applications or £40 for postal ones.
+At the time of writing, [registering directly with Companies House](https://www.gov.uk/limited-company-formation/register-your-company) costs **£100 online** and usually takes 24 hours. A postal application costs **£124** and usually takes 8 to 10 days. An agent may charge a separate fee.
 
-## Step 5: Register for Corporation Tax
+Keep the certificate of incorporation. It records the company number and the date the company came into existence.
 
-Within three months of starting business operations, you must register for Corporation Tax with HM Revenue & Customs (HMRC). This can be done online and requires your company’s Unique Taxpayer Reference (UTR) issued by Companies House upon registration.
+## 5. Check your Corporation Tax position
 
-## UK tax and legal accuracy
+The online registration service usually sets up Corporation Tax at the same time, unless the company is dormant. HMRC issues your company’s 10-digit Unique Taxpayer Reference (UTR). You’ll need it to [add Corporation Tax to your business tax account](https://www.gov.uk/limited-company-formation/add-corporation-tax-services-to-business-tax-account).
 
-This article is for informational purposes only and does not constitute professional tax or financial advice. Please speak to a qualified accountant before taking action. This guide is based on information for the tax year 2023/24.
+If the company becomes active and HMRC hasn’t been told, notify HMRC within three months of the start of its Corporation Tax accounting period. The date you begin trading can differ from the date on your incorporation certificate. [Check HMRC’s rules for active and dormant companies](https://www.gov.uk/guidance/corporation-tax-trading-and-non-trading).
 
-## Frequently asked questions
+## Before your first sale
 
-**How long does it take to register a limited company in the UK?**
+Set up a bank account for the company, keep receipts for setup costs and agree who records invoices. Check when you’ll need payroll or VAT registration. Put the first accounts and confirmation statement deadlines in your calendar.
 
-Registering a limited company online can be done in as little as 24 hours, while postal applications may take up to 10 days.
-
-**What is the cost of setting up a limited company in the UK?**
-
-The cost for online registration is £12, whereas postal registration costs £40.
-
-**Do I need a company secretary?**
-
-Appointing a company secretary is optional but can be beneficial for handling administrative duties.
-
-**Can I use my home address as the registered office?**
-
-Yes, your home address can be used as the registered office, but it will be publicly available on the Companies House register.
-
-## Summary and next steps
-
-Registering a limited company in the UK involves several steps, from selecting a suitable name to completing Companies House registration. By following this guide, you can streamline the process and focus on growing your new business. For further assistance, consider [booking a discovery call](/) with Figures to discuss [Statutory Accounts & Tax](/services#statutory-accounts-tax) or [Management Reporting](/services#management-reporting). Let us help you navigate the complexities of company formation and set your business on the path to success.`;
+Use our [new company checklist](/checklists) or [book a discovery call](/#book) to work through your first filing dates and [company accounts](/services/statutory-accounts-tax).`;

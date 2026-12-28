@@ -7,10 +7,10 @@ ATED stands for Annual Tax on Enveloped Dwellings. It is an annual charge aimed 
 Key points to remember:
 
 - ATED applies to non-natural persons such as limited companies, partnerships with corporate members and collective investment schemes. It does not apply to individuals who own property personally.
-- The threshold for ATED is properties valued above Â£500,000. If a company owns residential property valued above that threshold it will fall within the ATED regime unless a relief applies.
+- The threshold for ATED is properties valued above £500,000. If a company owns residential property valued above that threshold it will fall within the ATED regime unless a relief applies.
 - The charge is assessed annually and is separate from other taxes such as income tax, corporation tax, stamp duty land tax and capital gains tax.
 
-For the official HMRC overview and the most up-to-date rates and guidance, see the GOV.UK page on annual tax on enveloped dwellings: https://www.gov.uk/annual-tax-on-enveloped-dwellings.
+For the official HMRC overview and the most up-to-date rates and guidance, see the GOV.UK page on annual tax on enveloped dwellings: https://www.gov.uk/guidance/annual-tax-on-enveloped-dwellings-the-basics.
 
 ## Who is liable for ATED?
 
@@ -42,7 +42,7 @@ You must register for HMRCs online ATED service if you think the company is with
 
 ### Valuation and determining the band
 
-Whether a property is within scope depends on its value. HMRC uses market value to decide whether the property exceeds the Â£500,000 threshold. Because market value can be disputed, it is sensible to obtain a professional valuation for any property near the threshold.
+Whether a property is within scope depends on its value. HMRC uses market value to decide whether the property exceeds the £500,000 threshold. Because market value can be disputed, it is sensible to obtain a professional valuation for any property near the threshold.
 
 Once the property is within scope, ATED is charged according to bands that scale with property value. Rates and bands are set by HMRC and can change from year to year. Always check the GOV.UK rates page for the charge applicable to the relevant tax year.
 
@@ -50,17 +50,17 @@ Once the property is within scope, ATED is charged according to bands that scale
 
 Payments are due by the filing deadline. Late filing or late payment can attract penalties and interest, so make filing and payment a priority in your accounting calendar.
 
-## ATED reliefs â€” who can avoid the charge
+## ATED reliefs — who can avoid the charge
 
-ATED reliefs allow certain owners to avoid the ATED charge even when the property value exceeds the Â£500,000 threshold. Reliefs are not automatic. You must qualify and claim the relief on your ATED return, providing any required evidence.
+ATED reliefs allow certain owners to avoid the ATED charge even when the property value exceeds the £500,000 threshold. Reliefs are not automatic. You must qualify and claim the relief on your ATED return, providing any required evidence.
 
 Common ATED reliefs include:
 
-- **Letting relief** â€” where the property is let out on a commercial basis to a third party on standard commercial terms. Short term holiday lets or occupation by connected parties do not usually qualify.
-- **Trading or property development reliefs** â€” where the property is held by a company trading in property or developing properties for sale. The company must be genuinely trading and meet the detailed tests for these reliefs.
-- **Charity and registered pension scheme reliefs** â€” where the owner is a registered charity or a registered pension scheme and the property is held for qualifying purposes.
-- **Employee occupancy reliefs** â€” where the property is occupied by an employee for duties of employment and the occupation is necessary for the employee to perform their role.
-- **Public body reliefs** â€” some public bodies and statutory organisations may qualify for relief.
+- **Letting relief** — where the property is let out on a commercial basis to a third party on standard commercial terms. Short term holiday lets or occupation by connected parties do not usually qualify.
+- **Trading or property development reliefs** — where the property is held by a company trading in property or developing properties for sale. The company must be genuinely trading and meet the detailed tests for these reliefs.
+- **Charity and registered pension scheme reliefs** — where the owner is a registered charity or a registered pension scheme and the property is held for qualifying purposes.
+- **Employee occupancy reliefs** — where the property is occupied by an employee for duties of employment and the occupation is necessary for the employee to perform their role.
+- **Public body reliefs** — some public bodies and statutory organisations may qualify for relief.
 
 You should refer to HMRCs guidance for the full list of reliefs and the precise qualifying conditions. Claiming the wrong relief can result in HMRC denying relief and levying the full charge plus penalties.
 
@@ -72,13 +72,13 @@ You must register for HMRCs ATED online service to file returns and claim relief
 
 ### Completing the ATED return
 
-An ATED return requires you to say whether the property is chargeable, which band applies and whether you claim any reliefs. If you believe the property is not within scope you should still check whether a nil return or a relief claim is required â€” failing to file when required can attract penalties.
+An ATED return requires you to say whether the property is chargeable, which band applies and whether you claim any reliefs. If you believe the property is not within scope you should still check whether a nil return or a relief claim is required — failing to file when required can attract penalties.
 
 When claiming ATED reliefs you must keep documentary evidence: tenancy agreements, accounts showing trading activity, board minutes confirming use, professional valuations and any other supporting material that substantiates your claim.
 
 ### Transactional events during the year
 
-If the ownership situation changes during the year â€“ for example if the company disposes of the property or transfers it out of corporate ownership â€“ you may need to submit a return to report the change. Different time limits and reporting obligations can apply to disposals, acquisitions and changes in use.
+If the ownership situation changes during the year – for example if the company disposes of the property or transfers it out of corporate ownership – you may need to submit a return to report the change. Different time limits and reporting obligations can apply to disposals, acquisitions and changes in use.
 
 ## Accounting and tax treatment for companies
 
@@ -104,8 +104,8 @@ HMRC has specific penalty charges for late filing and late payment. For complex 
 
 If your company owns or is considering acquiring residential property, follow this practical checklist:
 
-- Identify all UK residential properties owned by the company and check market value against the Â£500,000 threshold. If in doubt obtain a professional valuation.
-- Consider who really needs to own the property â€“ company, trustee or individual. Do not attempt ad-hoc restructuring without professional advice as other taxes such as stamp duty land tax and capital gains tax may apply.
+- Identify all UK residential properties owned by the company and check market value against the £500,000 threshold. If in doubt obtain a professional valuation.
+- Consider who really needs to own the property – company, trustee or individual. Do not attempt ad-hoc restructuring without professional advice as other taxes such as stamp duty land tax and capital gains tax may apply.
 - Register for HMRCs ATED online service if there is potential liability.
 - Determine whether any ATED reliefs are available and gather documentary evidence to support claims before filing the ATED return.
 - Build ATED payments into your annual cash flow forecast and management reporting. If you need help with forecasting and scenario modelling, our Fractional CFO and Management Reporting services can help: /services#fractional-cfo and /services#management-reporting.
@@ -120,15 +120,15 @@ If your company owns or is considering acquiring residential property, follow th
 
 ## UK tax and legal accuracy
 
-This article is for informational purposes only and does not constitute professional tax or financial advice. Please speak to a qualified accountant before taking action. Tax rules change frequently â€“ this article refers to general rules relevant for the tax year 2026/27. For the latest legal and HMRC guidance see: https://www.gov.uk/annual-tax-on-enveloped-dwellings.
+This article is for informational purposes only and does not constitute professional tax or financial advice. Please speak to a qualified accountant before taking action. Tax rules change frequently – this article refers to general rules relevant for the tax year 2026/27. For the latest legal and HMRC guidance see: https://www.gov.uk/guidance/annual-tax-on-enveloped-dwellings-the-basics.
 
 ## Frequently asked questions
 
 **What is the ATED annual tax enveloped dwellings threshold?**
 
-The main threshold is properties valued above Â£500,000. If a non-natural person owns a UK residential property above that amount it will be within the ATED regime unless a relief applies.
+The main threshold is properties valued above £500,000. If a non-natural person owns a UK residential property above that amount it will be within the ATED regime unless a relief applies.
 
-**Do I have to file an ATED return if my company owns a property under Â£500,000?**
+**Do I have to file an ATED return if my company owns a property under £500,000?**
 
 If the property is under the threshold you are unlikely to be within scope, but you should check whether any specific reporting is required and confirm that the valuation is clear. If you previously submitted ATED returns and values have changed, you may need to update HMRC.
 
@@ -146,7 +146,7 @@ In many cases the ATED charge is treated as an allowable expense for corporation
 
 ## Summary and next steps
 
-ATED affects companies and similar entities that hold UK residential property with a market value over Â£500,000. The regime can be complex â€“ identifying whether your property is enveloped, checking valuations, claiming any available ATED reliefs and meeting filing and payment deadlines are essential compliance steps. Poor planning can create unexpected cash costs and penalties.
+ATED affects companies and similar entities that hold UK residential property with a market value over £500,000. The regime can be complex – identifying whether your property is enveloped, checking valuations, claiming any available ATED reliefs and meeting filing and payment deadlines are essential compliance steps. Poor planning can create unexpected cash costs and penalties.
 
 If your company owns residential property or you are planning an acquisition, speak to Figures. We can help with statutory accounts and tax compliance, bookkeeping and Xero setup, and strategic planning through our Fractional CFO and management reporting services. Book a conversation to review your position and next steps: /.
 

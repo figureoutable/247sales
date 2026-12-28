@@ -8,7 +8,7 @@ HMRC treats most cryptoassets as property rather than currency. For limited comp
 - Gains or losses on crypto held as investments feed into the company tax computation and affect taxable profits.
 - Income from mining, staking or airdrops is typically taxable on receipt at the sterling market value.
 
-For the official HMRC guidance see the Cryptoassets manual and related guidance on GOV.UK: https://www.gov.uk/government/collections/tax-on-cryptoassets.
+For the official HMRC guidance see the Cryptoassets manual and related guidance on GOV.UK: https://www.gov.uk/guidance/pay-tax-on-cryptoassets.
 
 ## Primary tax categories for crypto in a limited company
 
@@ -156,7 +156,7 @@ If you need help with tax, accounting or cash flow planning for crypto assets, s
 
 HMRC has increased its focus on crypto. Voluntary disclosure of errors is usually preferable to waiting for an enquiry. If you identify past incorrect returns or omitted transactions, discuss options with a tax adviser.
 
-For more on HMRCs approach and reporting expectations visit the official guidance at GOV.UK: https://www.gov.uk/government/collections/tax-on-cryptoassets.
+For more on HMRCs approach and reporting expectations visit the official guidance at GOV.UK: https://www.gov.uk/guidance/pay-tax-on-cryptoassets.
 
 ## UK tax and legal accuracy
 

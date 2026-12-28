@@ -3,25 +3,29 @@
  * Each body is markdown, rendered on the blog post page.
  */
 
-export const bodyLocal21 = `If you run a business in the UK, understanding the VAT registration threshold is essential. Get it wrong and you could face backdated VAT bills, penalties, and interest from HMRC. The VAT registration threshold for 2025/26 is £90,000 of taxable turnover in a rolling 12-month period. Once you hit that figure, you must register. This guide explains exactly how the threshold works, what counts towards it, and what to do when you reach it.
+export const bodyLocal21 = `A business can cross the VAT threshold with a single large order or a gradual increase in monthly sales. The event that triggers registration determines the date from which you owe VAT.
 
 We cover the current threshold, how to calculate your taxable turnover, what happens if you go over, and why some businesses register voluntarily even when they are below the limit. This is for UK business owners, founders, and directors who want to get VAT registration right.
 
 ## What is the VAT registration threshold?
 
-The VAT registration threshold is the level of taxable turnover at which a business must register for VAT with HMRC. For the 2025/26 tax year, the threshold is £90,000. This was increased from £85,000 in April 2024.
+The UK registration threshold is £90,000 of taxable turnover. At each month end, check the previous 12 months. If the total exceeds £90,000, apply within 30 days of that month end. Registration normally starts on the first day of the second month after you crossed the threshold.
 
-You must register if your taxable turnover in any rolling 12-month period exceeds £90,000, or if you expect it to exceed £90,000 in the next 30 days alone. This is not based on your accounting year or the tax year; HMRC looks at any consecutive 12-month period.
+There is a separate test if you expect to exceed £90,000 in the next 30 days alone. Apply by the end of those 30 days. Your registration starts on the day you first had that expectation.
 
-**Taxable turnover** includes the total value of everything you sell that is not exempt from VAT. It includes zero-rated sales (e.g. most food, children's clothing) as well as standard-rated and reduced-rate supplies. It does not include VAT-exempt income (e.g. certain financial or insurance services) or income from outside the UK in most cases.
+Both tests use taxable turnover before deducting expenses. These are the usual tests for businesses established in the UK. Non-established businesses and some cross-border transactions have different rules.
 
 ### How to check if you have reached the threshold
 
-At the end of each month, look back over the previous 12 months of taxable turnover. If the total exceeds £90,000, you must register. You have 30 days from the end of the month in which you exceeded the threshold to notify HMRC. Your VAT registration will then take effect from the first day of the second month after you exceeded the threshold.
+Add this month’s taxable sales to the previous running total and remove the month that has just fallen outside the twelve-month window. Use the VAT time of supply rules, which can differ from the date the customer pays.
 
-**Example:** Your taxable turnover for the 12 months ending 31 March 2025 is £92,000. You must notify HMRC by 30 April 2025. Your VAT registration date will be 1 May 2025.
+**An example at month end**
 
-If at any point you expect your taxable turnover to exceed £90,000 in the next 30 days alone (e.g. you win a large contract), you must register immediately. The effective date is the beginning of that 30-day period.
+Your rolling total first reaches £92,000 at 30 November 2026. Notify HMRC by 30 December 2026. Your normal registration date is 1 January 2027.
+
+**An example with a single order**
+
+On 1 December you know you will make £95,000 of taxable supplies in the next 30 days alone. Apply by 30 December. Your registration starts on 1 December, even if the customer pays later.
 
 ## What counts towards taxable turnover
 
@@ -32,16 +36,16 @@ Not everything you earn counts. Here is a breakdown:
 - Sales of goods and services at the standard rate (20%)
 - Sales at the reduced rate (5%)
 - Zero-rated sales (0% but still taxable)
-- Sales of business assets if they would normally be taxable
+- Certain services bought from abroad where the reverse charge applies
 
 **Excluded:**
 
 - VAT-exempt supplies (e.g. insurance, certain financial services, education)
-- Sales made outside the UK (in most cases)
+- Supplies whose place of supply is outside the UK
 - Income that is not from a business activity (e.g. employment income, dividends)
-- Sales of capital assets in some circumstances
+- Disposals of business capital assets in most cases
 
-If you are unsure whether a particular income stream counts, your accountant can advise. The distinction between zero-rated and exempt is important: zero-rated sales count towards the threshold even though no VAT is charged. For more detail, see [HMRC's guidance on VAT registration](https://www.gov.uk/vat-registration/when-to-register).
+Zero-rated exports of goods can count towards UK turnover. A customer’s overseas address alone does not settle the VAT treatment. Check [HMRC’s VAT registration guidance](https://www.gov.uk/register-for-vat).
 
 ## What happens when you register
 
@@ -67,13 +71,13 @@ Your accountant can help you decide which scheme works best for your business. F
 
 ## Voluntary registration
 
-You do not have to wait until you hit £90,000. Any business making taxable supplies can register voluntarily at any time. There are good reasons to do so:
+UK businesses making qualifying taxable supplies can often register voluntarily. Consider these factors.
 
 - **Reclaim input VAT.** If you buy goods or services with VAT on them, you can reclaim that VAT once registered. This is especially useful if you have high startup costs or buy from VAT-registered suppliers.
 - **Credibility.** Some larger businesses prefer to deal with VAT-registered suppliers. Having a VAT number can make your business look more established.
 - **Avoid a backdated bill.** If you are close to the threshold and expect to go over, registering early means you are in control of the timing.
 
-The downside is that you must charge VAT on your sales, which increases your prices for customers who are not VAT-registered (e.g. consumers). If your customers are mostly other VAT-registered businesses, this is less of an issue because they reclaim the VAT.
+If your customers cannot reclaim VAT, you may need to absorb the tax in your existing prices or agree a price change. VAT can be due from your effective registration date while you wait for a VAT number. During that wait, do not show VAT separately on invoices. You can adjust the total price if your contract permits, then reissue the relevant invoices with VAT details once your number arrives.
 
 ## What if you go over the threshold and do not register
 
@@ -88,21 +92,21 @@ The penalty for late registration depends on how much VAT is owed and how late t
 
 ## The deregistration threshold
 
-If your taxable turnover drops below the deregistration threshold (currently £88,000 for 2025/26), you can apply to deregister. This is optional; you can stay registered if you prefer. Deregistration can reduce admin if your turnover has genuinely fallen and is likely to stay below the threshold.
+You can generally [apply to cancel registration](https://www.gov.uk/register-for-vat/cancel-your-registration) if you expect taxable turnover below £88,000 in the next twelve months. Cancellation has its own effective date. Keep filing until your obligations end.
 
 ## UK tax and legal accuracy
 
-The VAT registration threshold of £90,000 applies from 1 April 2024. The deregistration threshold is £88,000. These figures are set by HMRC and can change at each Budget. The rules described here apply to UK businesses making taxable supplies. Different rules apply to businesses receiving services from abroad (reverse charge) and to distance selling. This article is for informational purposes only and does not constitute professional tax or financial advice. Please speak to a qualified accountant before taking action.
+This guide reflects UK rules at 28 December 2026. Check the rules for your own accounting period and circumstances before acting.
 
 ## Frequently asked questions
 
 **Does the VAT threshold apply to my total income or just sales?**
 
-It applies to your taxable turnover, which is the total value of taxable sales you make. It does not include VAT-exempt income, non-business income, or most overseas sales. Zero-rated sales are included.
+Use the value of taxable supplies, including zero-rated sales, and check the special rules for supplies from abroad. Salary and dividends do not form part of your business’s taxable turnover.
 
 **What happens if I go slightly over the threshold for one month?**
 
-You must still register. There is no grace period or buffer. If your rolling 12-month taxable turnover exceeds £90,000 at any month-end, you must notify HMRC within 30 days.
+A short-lived spike can qualify for [an exception from registration](https://www.gov.uk/guidance/apply-for-an-exception-from-registering-for-vat). Apply promptly with evidence that taxable turnover over the next year will be below £88,000. HMRC decides whether the exception applies. Do not assume it has been granted.
 
 **Can I deregister if my turnover drops?**
 
@@ -114,11 +118,11 @@ No. The same £90,000 threshold applies to all UK businesses regardless of how t
 
 **Do I include sales from before I started trading?**
 
-No. Only taxable supplies made in the course of business count. Pre-trading income is not included, although pre-trading expenses may have VAT you can reclaim once registered.
+Identify what the payment is for. A deposit towards a taxable supply can bring forward the VAT tax point. Ask an adviser before excluding receipts taken ahead of your official opening.
 
 ## Summary and next steps
 
-The VAT registration threshold UK 2025 is £90,000 of taxable turnover in a rolling 12-month period. Monitor your turnover monthly, understand what counts, and register on time to avoid penalties. If you are close to the threshold or have questions about voluntary registration, we can help.
+Record your rolling figure each month and check large new contracts as soon as they become likely. Keep the calculation and the date you first expected to cross the threshold.
 
 At Figures we handle VAT registration, scheme selection, and ongoing returns for UK businesses. [Book a discovery call](/) or see our [VAT service](/services#vat) to get started.`;
 
@@ -128,30 +132,32 @@ This guide walks you through how to decide whether you need to register for VAT,
 
 ## When you must register for VAT
 
-You are legally required to register for VAT if:
+For a business established in the UK, check these situations.
 
-- Your taxable turnover in any rolling 12-month period exceeds the VAT registration threshold (currently £90,000 for 2025/26).
+- Your taxable turnover for the past twelve months exceeds £90,000 at a month end.
 - You expect your taxable turnover to exceed £90,000 in the next 30 days alone.
-- You take over a VAT-registered business as a going concern and the combined turnover exceeds the threshold.
-- You receive goods from the EU worth more than the acquisition threshold.
+- You take over a business as a going concern. Check the previous owner’s relevant turnover as well as your own.
+- You acquire goods into Northern Ireland from EU countries. A separate acquisition test can apply, including to businesses making only exempt sales.
 
-The most common trigger is the first one. At the end of each month, look back over the previous 12 months of taxable turnover. If the total exceeds £90,000, you must notify HMRC within 30 days. See [HMRC's VAT registration guidance](https://www.gov.uk/vat-registration/when-to-register) for the full rules.
+The UK registration threshold is £90,000 of taxable turnover. At each month end, check the previous 12 months. If the total exceeds £90,000, apply within 30 days of that month end. Registration normally starts on the first day of the second month after you crossed the threshold.
+
+There is a separate test if you expect to exceed £90,000 in the next 30 days alone. Apply by the end of those 30 days. Your registration starts on the day you first had that expectation. Read [HMRC’s registration rules](https://www.gov.uk/register-for-vat) if your business is based abroad or sells across borders.
 
 ### What is taxable turnover?
 
-Taxable turnover is the total value of everything you sell that is not VAT-exempt. This includes sales at the standard rate (20%), reduced rate (5%), and zero rate (0%). It does not include exempt supplies (e.g. certain financial or insurance services) or non-business income.
+Include UK standard-rated, reduced-rated and zero-rated sales, plus relevant reverse charge services received from abroad. Exempt and outside-scope income generally stays out of the calculation.
 
 A common mistake is to assume that only standard-rated sales count. Zero-rated sales (e.g. most food, books, children's clothing) are still taxable supplies and count towards the threshold, even though the VAT rate is 0%.
 
 ## When you do not need to register
 
-You do not need to register if:
+These are common cases where compulsory registration is unlikely, provided no special registration rule applies.
 
-- Your taxable turnover is below £90,000 and you do not expect it to exceed that in the next 30 days.
+- Your UK-established business is below the rolling threshold and the next 30 days alone will not take you over £90,000.
 - You only make VAT-exempt supplies (e.g. some financial, insurance, or educational services).
 - You are not trading (e.g. you are employed and have no self-employment or company income that qualifies).
 
-If your turnover is close to the threshold but has not yet exceeded it, you still do not have to register. However, you should monitor your rolling 12-month total carefully. Our [bookkeeping service](/services#bookkeeping-xero) can help you track this in Xero so you are never caught off guard.
+A short-lived spike can qualify for [an exception from registration](https://www.gov.uk/guidance/apply-for-an-exception-from-registering-for-vat). Apply promptly with evidence that taxable turnover over the next year will be below £88,000. HMRC decides whether the exception applies. Do not assume it has been granted.
 
 ## When you might want to register voluntarily
 
@@ -169,11 +175,11 @@ Even if your turnover is below £90,000, you can choose to register for VAT. Thi
 
 If your customers are mainly consumers (not VAT-registered), charging VAT effectively increases your prices by up to 20%. This can put you at a competitive disadvantage against non-registered competitors. You also take on the admin of VAT returns and record-keeping.
 
-For most B2C businesses below the threshold, voluntary registration needs careful thought. Talk to your accountant before deciding. Our [VAT service](/services#vat) can walk you through the numbers.
+If you sell a service for £120 at the standard rate and hold that final price after registration, £20 becomes output VAT and £100 remains as net sales. Compare the VAT you can reclaim against the reduction in net revenue. See how our [VAT team](/services/vat) can help.
 
 ## How to register
 
-You can register for VAT online through your HMRC Government Gateway account. You will need:
+Most businesses can [register online](https://www.gov.uk/register-for-vat/how-register-for-vat). Gather the following details.
 
 - Your business details (name, address, legal structure)
 - Your bank details for refunds
@@ -181,13 +187,13 @@ You can register for VAT online through your HMRC Government Gateway account. Yo
 - Your expected VAT taxable turnover for the next 12 months
 - The date you want registration to start (or the date you were required to register)
 
-HMRC usually processes VAT registration within a few weeks and will issue your VAT registration number by post. You cannot charge VAT or show a VAT number on invoices until you receive confirmation.
+VAT can be due from your effective registration date while you wait for a VAT number. During that wait, do not show VAT separately on invoices. You can adjust the total price if your contract permits, then reissue the relevant invoices with VAT details once your number arrives.
 
 ### Choosing a VAT scheme
 
 When registering, you will be asked whether you want to join a special scheme:
 
-- **Flat rate scheme:** You pay a fixed percentage of gross turnover to HMRC and keep the difference. Simpler admin but not always cheapest.
+- **Flat Rate Scheme.** You pay a percentage of VAT-inclusive turnover and usually cannot recover purchase VAT. Check the limited cost rule first.
 - **Cash accounting:** You account for VAT when payment is received/made rather than when invoiced. Good for managing cash flow.
 - **Annual accounting:** One return per year with interim payments. Reduces admin.
 
@@ -198,11 +204,11 @@ Your accountant can advise which scheme suits your business. For a breakdown of 
 Once registered, you must:
 
 - **Charge VAT** on all taxable sales at the correct rate
-- **Issue VAT invoices** to customers (these must include your VAT number, the VAT amount, and other required information)
+- **Issue VAT invoices** when required, including the registration number and other required details.
 - **Keep digital records** of all sales and purchases under Making Tax Digital (MTD)
 - **Submit VAT returns** to HMRC, usually every quarter
 - **Pay any VAT owed** by the deadline (normally one month and seven days after the quarter end)
-- **Reclaim input VAT** on legitimate business purchases
+- **Check input VAT** against valid evidence and the rules on blocked or partly exempt purchases.
 
 Getting your returns in on time is important. Late filing or payment triggers automatic penalties under the new HMRC penalty points system. Our [VAT service](/services#vat) handles all of this for clients.
 
@@ -214,19 +220,19 @@ Getting your returns in on time is important. Late filing or payment triggers au
 
 **Forgetting zero-rated sales.** As mentioned, zero-rated supplies count towards the threshold. If you sell a mix of standard and zero-rated goods, include both.
 
-**Not registering on time.** You have 30 days from the end of the month you exceeded the threshold to tell HMRC. Miss it and you face penalties and backdated VAT.
+**Missing the forward test.** One large supply can require registration before the end of the month.
 
-**Charging VAT before registration.** You cannot charge VAT until HMRC confirms your registration and issues your number. Do not add VAT to invoices before then.
+**Waiting for the VAT number.** Allow for VAT from the effective registration date, even if you cannot yet issue a VAT invoice.
 
 ## UK tax and legal accuracy
 
-The VAT registration threshold is £90,000 from 1 April 2024. The deregistration threshold is £88,000. These figures apply to the UK and can change at each Budget. The rules here apply to standard UK domestic supplies; different provisions apply to imports, exports, and digital services. This article is for informational purposes only and does not constitute professional tax or financial advice. Please speak to a qualified accountant before taking action.
+This guide reflects UK rules at 28 December 2026. Check the rules for your own accounting period and circumstances before acting.
 
 ## Frequently asked questions
 
 **Do I need to register for VAT as a sole trader?**
 
-Yes, if your taxable turnover exceeds £90,000. The rules apply to all business structures, including sole traders, partnerships, and limited companies.
+Sole traders use the same standard UK turnover tests. Combine taxable sales across your sole trader activities, even where you use different trading names.
 
 **Can I register for VAT if I am below the threshold?**
 
@@ -242,40 +248,40 @@ No. HMRC uses a rolling 12-month period ending at the last day of each month. Yo
 
 **Do I need to charge VAT to overseas customers?**
 
-It depends. Sales of goods exported outside the UK are generally zero-rated. Services to overseas businesses may be outside the scope of UK VAT under the place of supply rules. The detail varies; your accountant can advise.
+It depends on where your supply is treated as taking place. Exports of goods can be zero-rated if you meet the evidence and timing conditions. Services have separate place-of-supply rules.
 
 ## Summary and next steps
 
-Whether you need to register for VAT in the UK depends on your taxable turnover, what you sell, and your customer base. If you are over £90,000, registration is mandatory. If you are under, voluntary registration may still make sense. Monitor your rolling 12-month turnover each month and act quickly if you cross the line.
+Calculate your taxable turnover, check new contracts and compare the effect of VAT on customer prices. If a deadline has already passed, contact HMRC promptly.
 
 At Figures we help UK businesses with VAT registration, scheme selection, and returns. If you are unsure whether to register, [book a discovery call](/) and we will walk you through it.`;
 
-export const bodyLocal23 = `Research and development tax credits are one of the most valuable reliefs available to UK businesses, yet many small companies either do not know they qualify or underestimate how much they could claim. R&D tax credits for UK small businesses can reduce your corporation tax bill or even generate a cash payment from HMRC. This guide explains how the scheme works, who qualifies, and how to make a claim.
+export const bodyLocal23 = `An expensive development project can have a commercial payoff without qualifying for R&D tax relief. Start with the scientific or technological uncertainty the team had to resolve and the knowledge available when the work began.
 
-We cover the SME R&D scheme, the merged scheme (RDEC), what counts as qualifying R&D, and the practical steps to submit a claim. If you are a UK limited company that develops products, processes, or services, this article is for you.
+This guide covers Corporation Tax accounting periods beginning on or after 1 April 2024. Earlier periods have different rules.
 
 ## What are R&D tax credits?
 
-R&D tax credits are a government incentive designed to encourage UK businesses to invest in innovation. If your company spends money on research and development, you may be able to claim tax relief that reduces your corporation tax bill or provides a cash credit.
+Qualifying companies may claim a taxable expenditure credit or enhanced support for eligible loss-making businesses. A project must seek an advance in the relevant field of science or technology.
 
-There are two main schemes:
+## Which scheme applies?
 
-- **SME R&D scheme:** For companies with fewer than 500 employees, turnover under 100 million euros, and a balance sheet under 86 million euros. This scheme offers the most generous relief.
-- **Merged scheme (RDEC):** From 1 April 2024, HMRC merged the large company RDEC scheme and introduced changes to how claims work. Companies that do not qualify as SMEs, or SMEs that are subcontracted to do R&D by a large company, use this route.
+- **Merged R&D expenditure credit (RDEC).** The gross taxable credit is 20% of qualifying expenditure. It is available to eligible trading companies of any size.
+- **Enhanced R&D intensive support (ERIS).** Eligible loss-making SMEs generally need qualifying R&D expenditure of at least 30% of relevant total spending, including connected company figures. A grace period may apply.
 
-Most small businesses will claim under the SME scheme or the merged regime depending on their accounting period. Your accountant can confirm which applies to you.
+A qualifying business can choose the merged scheme instead of ERIS. You cannot claim both on the same expenditure. [Compare the schemes and conditions](https://www.gov.uk/guidance/research-and-development-rd-tax-relief-the-merged-scheme-and-enhanced-rd-intensive-support).
 
 ## Who qualifies for R&D tax credits?
 
-To qualify, your company must be a UK limited company subject to corporation tax. The R&D must be a project that seeks to achieve an advance in science or technology. HMRC's definition is broad, but the key tests are:
+The company must be within the charge to UK Corporation Tax and meet the trading and project requirements. [Check HMRC’s project criteria](https://www.gov.uk/guidance/corporation-tax-research-and-development-rd-relief).
 
 - **Advance in science or technology.** The project must aim to achieve something that is not readily deducible by a competent professional in the field. It does not have to be ground-breaking; incremental improvements can qualify.
 - **Technological uncertainty.** There must be uncertainty about how to achieve the advance, whether it can be achieved at all, or the most efficient method.
 - **Systematic approach.** The work must be carried out in a systematic way, planned and evaluated as it progresses.
 
-### Examples of qualifying R&D
+### Where to look for qualifying work
 
-R&D tax credits are not just for labs and white coats. Many everyday business activities can qualify:
+These activities can form part of a qualifying project. Each still needs evidence of the advance sought and the uncertainty addressed.
 
 - Developing new software or significantly improving existing software
 - Designing new products or improving manufacturing processes
@@ -284,7 +290,7 @@ R&D tax credits are not just for labs and white coats. Many everyday business ac
 - Building prototypes or running trials
 - Overcoming technical challenges in delivering a project
 
-The key is that there must be a technical challenge or uncertainty. Routine development, cosmetic changes, or simply using existing technology in a standard way generally does not qualify.
+Ask what a competent professional could readily deduce at the time. A hard problem for your team alone is insufficient. Keep records of prior research, design choices, experiments and failed trials.
 
 ### What does not qualify
 
@@ -299,11 +305,11 @@ You can claim relief on costs directly attributable to the R&D project. The main
 
 **Staff costs.** Salaries, wages, employer NI, and pension contributions for employees directly involved in R&D. You can also claim for employees who supervise or support the R&D work.
 
-**Subcontractor costs.** Payments to external contractors or freelancers for R&D work. Under the SME scheme, you can claim 65% of subcontractor costs. Under the merged scheme, the rules differ.
+**Contractors and externally provided workers.** Check the contract, who planned or contemplated the R&D and where the work was done. Overseas costs face restrictions and limited exceptions. A contractor invoice alone does not establish eligibility.
 
 **Consumables.** Materials, utilities, and items used up or transformed in the R&D process. For example, raw materials used in prototyping.
 
-**Software.** Licences for software used directly in the R&D work.
+**Software and data.** Certain software, data licences and cloud computing costs can qualify to the extent used in eligible activities.
 
 **Clinical trials volunteers.** Payments to volunteers in clinical trials (mainly relevant to life sciences).
 
@@ -313,16 +319,16 @@ You cannot claim for capital expenditure (e.g. buying equipment), rent, or overh
 
 The benefit depends on which scheme you claim under and whether your company is profitable:
 
-**SME scheme (for accounting periods beginning before 1 April 2024):**
+**Enhanced support for intensive SMEs**
 
-- Profitable companies: An additional deduction of 86% of qualifying spend, which at the 25% corporation tax rate gives an effective benefit of roughly 21.5p per pound spent.
-- Loss-making companies: You can surrender the loss for a tax credit of up to 10% of the enhanced expenditure.
+- Qualifying companies can deduct a further 86% of eligible costs in calculating trading losses.
+- A payable credit of up to 14.5% of the surrenderable loss may be available. Limits, including the PAYE cap, can affect the amount paid.
 
-**Merged scheme (from 1 April 2024):**
+**Merged expenditure credit**
 
-- An above-the-line credit of 20% of qualifying R&D spend. After corporation tax, this gives a net benefit of 15% for profitable companies (at the 25% rate) or 16.2% for loss-making companies.
+The credit is taxable. The amount ultimately received or offset depends on the company’s tax position, liabilities and statutory payment steps.
 
-**Example:** A small software company spends £100,000 on qualifying R&D (staff costs and software). Under the merged scheme, it receives a credit of £20,000. If it is profitable, the net benefit after tax is £15,000. For a loss-making company, the benefit is slightly higher.
+**Worked example.** On £100,000 of qualifying costs the gross credit is £20,000. Assuming the whole credit bears Corporation Tax at 25%, that leaves a £15,000 net benefit before any other restrictions or offsets.
 
 These figures are simplified. Your accountant or a specialist adviser can calculate the exact benefit for your business. Our [Statutory Accounts & Tax](/services#statutory-accounts-tax) team works with R&D advisers to maximise claims.
 
@@ -330,31 +336,31 @@ These figures are simplified. Your accountant or a specialist adviser can calcul
 
 R&D tax credits are claimed through your corporation tax return (CT600). The process is:
 
-1. **Identify qualifying projects.** Review the work done in the accounting period and identify projects that meet the advance-in-science-or-technology test.
+1. **Check the notification deadline first.** A first claim and some claims after a gap require [advance notification](https://www.gov.uk/guidance/tell-hmrc-that-youre-planning-to-claim-research-and-development-rd-tax-relief). The window normally ends six months after the period of account ends. Exceptions apply.
 2. **Calculate qualifying costs.** Add up staff costs, subcontractors, consumables, and software attributable to each project.
 3. **Prepare a technical narrative.** HMRC requires a written explanation of what the project aimed to achieve, the technological uncertainty, and how the R&D addressed it. This is the most important part of the claim.
-4. **Complete the CT600 and supplementary pages.** Your accountant includes the R&D claim in your corporation tax return.
-5. **Submit the Additional Information Form (AIF).** From 1 August 2023, HMRC requires a separate digital form with project-level detail before submitting the CT600.
-6. **Wait for HMRC to process.** Most straightforward claims are processed within a few weeks. HMRC may open an enquiry if they want more detail.
+4. **Send the [additional information form](https://www.gov.uk/guidance/submit-detailed-information-before-you-claim-research-and-development-rd-tax-relief).** Submit a separate form for each accounting period before filing the claim. If you submit both on the same day, send this form first.
+5. **File the Company Tax Return.** Include the claim, any required supplementary pages and the relevant notifications in the CT600.
+6. **Keep the evidence.** Retain project notes, time records, calculations, invoices and the submission receipts.
 
-Claims must be made within two years of the end of the accounting period. Do not leave it too late. For more on deadlines, see [HMRC's R&D tax credits guidance](https://www.gov.uk/guidance/corporation-tax-research-and-development-rd-relief).
+For accounts ending 31 December 2026, a required notification would normally be due by 30 June 2027. Check the separate deadline for the return or amendment. Filing an additional information form does not replace a required notification.
 
 ## Common pitfalls
 
 - **Not claiming at all.** Many small businesses do not realise they qualify. If you develop software, products, or processes, it is worth checking.
 - **Poor technical narratives.** HMRC is increasingly scrutinising claims. A vague or generic description of your R&D will not pass muster.
 - **Including non-qualifying costs.** Only costs directly attributable to R&D qualify. General overheads, capital items, and costs after the uncertainty is resolved do not count.
-- **Missing the deadline.** You have two years from the end of the accounting period to claim. Miss it and the relief is lost.
+- **Missing an earlier deadline.** Test notification requirements before you start preparing the tax return.
 
 ## UK tax and legal accuracy
 
-The R&D tax credit rules described here reflect the position for accounting periods beginning on or after 1 April 2024, following the introduction of the merged scheme. The SME scheme rates apply to earlier periods. HMRC updates guidance and rates periodically; always check the latest position. This article is for informational purposes only and does not constitute professional tax or financial advice. Please speak to a qualified accountant before taking action.
+This guide reflects UK rules at 28 December 2026. Check the rules for your own accounting period and circumstances before acting.
 
 ## Frequently asked questions
 
 **Can a small company still use the SME scheme?**
 
-For accounting periods beginning on or after 1 April 2024, the SME scheme and RDEC have been merged into a single scheme. For earlier periods, SMEs use the SME scheme. Transitional rules may apply.
+For periods starting from 1 April 2024, consider the merged scheme or ERIS. The old SME scheme only applies to earlier periods and has separate time limits.
 
 **Do I need a specialist to make an R&D claim?**
 
@@ -370,11 +376,11 @@ Yes. The relief is based on the attempt to achieve an advance, not on whether th
 
 **How long does it take to get a refund?**
 
-Most claims are processed within four to eight weeks. Complex claims or those selected for enquiry can take longer.
+Processing times vary. HMRC may check the claim and use the credit against other liabilities. Avoid treating a forecast credit as available cash.
 
 ## Summary and next steps
 
-R&D tax credits for UK small businesses offer genuine savings if you are developing products, software, or processes. Identify your qualifying projects, calculate the costs, and prepare a strong technical narrative. Do not miss the two-year deadline.
+Record the scientific or technological baseline, identify eligible work, allocate the costs and check notification dates before relying on a tax benefit.
 
 If you think your company might qualify, we can help. At Figures we work with UK limited companies to prepare accounts and identify tax reliefs. [Book a discovery call](/) or see our [Statutory Accounts & Tax](/services#statutory-accounts-tax) service to find out more.`;
 
@@ -394,7 +400,7 @@ Revenue expenses (rent, salaries, stationery, insurance) are deducted from profi
 
 ## The annual investment allowance (AIA)
 
-The AIA is the most straightforward capital allowance. It lets you deduct the full cost of qualifying assets in the year you buy them, up to a limit. The current AIA limit is £1,000,000 per year, which has been made permanent.
+The [annual investment allowance](https://www.gov.uk/capital-allowances/annual-investment-allowance) lets eligible businesses deduct up to £1 million of qualifying expenditure in a twelve-month period. Adjust the limit for shorter periods. Some businesses under common control must share the allowance.
 
 **What qualifies for AIA:**
 
@@ -407,10 +413,10 @@ The AIA is the most straightforward capital allowance. It lets you deduct the fu
 **What does not qualify for AIA:**
 
 - Cars (they have their own rules)
-- Assets bought in the last few days of an accounting period to be used later (anti-avoidance rules)
+- Items purchased in the final accounting period before your business permanently stops trading
 - Items given to you or bought for non-business purposes
 
-For the vast majority of small businesses, the £1,000,000 AIA is more than enough to cover all asset purchases in a year. You get 100% tax relief in the year of purchase. See [HMRC's guidance on capital allowances](https://www.gov.uk/capital-allowances) for full details.
+A purchase shortly before an ordinary year end can qualify. Check when the expenditure was incurred and keep the purchase agreement and invoice.
 
 ### Example
 
@@ -418,35 +424,39 @@ A consulting firm buys laptops for £4,000, office furniture for £3,000, and a 
 
 ## Full expensing
 
-From 1 April 2023, companies (not sole traders or partnerships) can claim 100% first-year allowances on qualifying plant and machinery through full expensing. This applies to new (not second-hand) assets that are not cars.
+Companies within Corporation Tax can claim first-year allowances on eligible new and unused equipment. Cars are excluded and restrictions apply to assets bought to lease to others.
 
 - **Main rate assets** (most plant and machinery): 100% deduction in the year of purchase.
 - **Special rate assets** (e.g. long-life assets, integral features of buildings): 50% first-year allowance, with the balance written down at 6% per year.
 
-Full expensing has no monetary cap, unlike the AIA. For larger companies making significant capital investments, full expensing can be more beneficial. For most small businesses, the AIA will cover everything, so full expensing is mainly relevant if you spend over £1,000,000 on qualifying assets.
+Full expensing has no overall monetary cap. A company may choose to use it on qualifying main rate assets and reserve AIA for qualifying second-hand or special rate expenditure. You cannot deduct the same cost twice.
+
+## The new 40% first-year allowance
+
+For eligible new and unused main rate plant and machinery purchased from 1 January 2026, a 40% allowance may be available. This can help businesses that cannot use full expensing, including eligible unincorporated businesses. Some equipment bought for leasing qualifies. Check the [first-year allowance conditions](https://www.gov.uk/capital-allowances/first-year-allowances).
 
 ## Writing down allowances (WDA)
 
 If you do not use the AIA or full expensing for an asset (or the cost exceeds the AIA limit), the remainder goes into a capital allowances pool and is written down over time:
 
-- **Main pool** (most plant and machinery): 18% per year on a reducing balance basis.
+- **Main pool.** The annual rate fell from 18% to 14% on 1 April 2026 for Corporation Tax and 6 April 2026 for Income Tax. A period spanning the change needs a blended rate.
 - **Special rate pool** (long-life assets, integral features, thermal insulation): 6% per year on a reducing balance basis.
 
-**Example:** You buy a car for business use costing £20,000. Cars do not qualify for AIA. If the car has CO2 emissions above 50 g/km, it goes in the main pool at 18% WDA. In year one, you claim £3,600 (18% of £20,000). In year two, you claim 18% of the remaining £16,400, and so on.
+**Example.** A £20,000 main pool balance at the start of a full twelve-month period entirely after the change gives a maximum £2,800 writing down allowance at 14%, assuming no additions, disposals or other adjustments. The remaining balance is £17,200. [See the current rates and pools](https://www.gov.uk/work-out-capital-allowances/rates-and-pools).
 
 ### Cars
 
-Cars have specific rules:
+For recent purchases, check whether the car is new or used and keep the emissions evidence. [HMRC lists car allowances by acquisition date](https://www.gov.uk/capital-allowances/business-cars).
 
-- **Electric or zero-emission cars (0 g/km CO2):** 100% first-year allowance (full deduction in year one).
-- **Cars with CO2 emissions of 50 g/km or less:** Main pool, 18% WDA.
-- **Cars with CO2 emissions above 50 g/km:** Special rate pool, 6% WDA.
+- A qualifying new and unused zero-emission car may attract a 100% first-year allowance, subject to the purchase date.
+- A second-hand electric car or a recent car with emissions up to 50g/km generally attracts main rate allowances if no first-year allowance applies.
+- Recent cars above 50g/km generally attract special rate allowances.
 
-If the car is also used privately, the allowance is restricted to the business-use proportion. Your accountant can calculate this.
+Sole traders and partners restrict claims for private use. A company providing a car for private use by an employee or director should check the separate benefit rules.
 
 ## Structures and buildings allowance (SBA)
 
-If you build, buy, or renovate a commercial building, you may be able to claim the structures and buildings allowance. This gives relief at 3% per year on a straight-line basis over approximately 33 years. It applies to the structural costs but not to land or integral features (which are covered by capital allowances in the special rate pool).
+Qualifying construction or renovation costs for non-residential buildings can attract a standard annual allowance of 3%. Land and costs already relieved as plant and machinery are excluded. Check when the structure came into qualifying use and obtain an allowance statement.
 
 SBA is relevant if your business owns commercial property. The rules are detailed and your accountant will need to review the costs. For property businesses or those planning a fit-out, our [Fractional CFO](/services#fractional-cfo) service can model the tax impact.
 
@@ -455,13 +465,13 @@ SBA is relevant if your business owns commercial property. The rules are detaile
 Capital allowances are claimed on your tax return:
 
 - **Limited companies:** Through the corporation tax return (CT600). Your accountant completes the capital allowances computation as part of the tax return.
-- **Sole traders and partnerships:** Through the self-assessment tax return.
+- **Sole traders and partnerships.** Use the appropriate tax return. Under cash basis accounting, most equipment is instead relieved as a business expense. Cars have separate rules.
 
 You must keep records of asset purchases, including invoices, dates, and details of business use. If an asset is used partly for private purposes, only the business portion qualifies.
 
 ### Timing
 
-The date you incur the expenditure matters. For most assets, the expenditure is incurred when the obligation to pay becomes unconditional (usually when the asset is delivered or the contract is signed). If you are close to your year end, timing a purchase before or after the year end can affect which period gets the relief. Your accountant can advise.
+Check when your obligation to pay became unconditional. Deferred payments, hire purchase and use before ownership can change the timing. A deposit alone may not secure tax relief in the period you expect.
 
 ## Common mistakes
 
@@ -473,13 +483,13 @@ The date you incur the expenditure matters. For most assets, the expenditure is 
 
 ## UK tax and legal accuracy
 
-The capital allowance rates and AIA limit described here apply to the 2024/25 and 2025/26 tax years. The permanent AIA of £1,000,000 was confirmed in the Autumn Statement 2022. Full expensing for companies applies from 1 April 2023 and has been made permanent. This article is for informational purposes only and does not constitute professional tax or financial advice. Please speak to a qualified accountant before taking action.
+This guide reflects UK rules at 28 December 2026. Check the rules for your own accounting period and circumstances before acting.
 
 ## Frequently asked questions
 
 **Can sole traders claim capital allowances?**
 
-Yes. Sole traders and partnerships claim capital allowances through their self-assessment tax return. The AIA and WDA rules apply in the same way as for companies, although full expensing is only available to companies.
+Sole traders using traditional accounting can normally claim on qualifying expenditure. If you use the cash basis, check the business expense rules before claiming allowances.
 
 **Do I have to use the AIA?**
 
@@ -487,7 +497,7 @@ No. You can choose to claim less than the full AIA in a year, carrying the uncla
 
 **What is the difference between AIA and full expensing?**
 
-AIA gives 100% relief up to £1,000,000 and is available to all businesses. Full expensing gives 100% relief with no cap but is only available to companies and only for new (not second-hand) plant and machinery.
+The annual investment allowance can cover eligible used equipment and is available to a wider range of businesses. Full expensing has no overall spending cap but is restricted to companies and eligible new and unused main rate assets.
 
 **Can I claim capital allowances on a leased asset?**
 
@@ -495,11 +505,11 @@ It depends on the lease type. For hire purchase, the business typically claims c
 
 **What happens if I sell an asset I claimed allowances on?**
 
-If you sell the asset for more than the written-down value in the pool, you may face a balancing charge (extra tax). If you sell for less, you get a balancing allowance (extra relief). Disposals should be reported in the year of sale.
+Record the disposal value and check which allowance you originally claimed. Some sales reduce a pool balance while others trigger a balancing charge. A sale after full expensing can trigger an immediate charge.
 
 ## Summary and next steps
 
-Capital allowances let UK businesses claim tax relief on equipment, vehicles, and other assets. The £1,000,000 AIA covers most small business purchases in full. Make sure you claim every year, keep records, and consider timing around your year end.
+Start with the invoice, your accounting method and the date of purchase. Check which allowances cover the asset before deciding how to use your annual investment allowance.
 
 If you need help with capital allowances or year-end tax planning, we are here to help. At Figures we prepare [Statutory Accounts & Tax](/services#statutory-accounts-tax) and make sure you claim every relief you are entitled to. [Book a discovery call](/) to get started.`;
 
@@ -509,19 +519,19 @@ We cover registering as an employer with HMRC, choosing payroll software, runnin
 
 ## Do you need to set up payroll?
 
-You need to run payroll if you pay anyone who counts as an employee for tax purposes. That includes:
+Start by checking each worker’s employment status and whether you need a PAYE scheme. The people to consider include the following.
 
 - Employees (full-time, part-time, or casual)
 - Directors of a limited company who take a salary (even if it is just you)
 - Some contractors, depending on their employment status
 
-If you are a limited company director paying yourself a salary, even a small one below the tax threshold, you must run payroll and report to HMRC. Many directors take a salary at or near the National Insurance primary threshold (£12,570 for 2025/26) and top up with dividends. Payroll is needed for the salary portion.
+In 2026/27, paying an employee £96 or more per week is one trigger. Other triggers include another job, a pension and certain expenses or benefits. Even if no PAYE scheme is required you must retain pay records. Check the [registration tests](https://www.gov.uk/paye-for-employers/paye-and-payroll).
 
-If you only pay yourself dividends and no salary at all, you do not need payroll. But most accountants recommend taking at least a small salary for National Insurance qualifying purposes. Our [Payroll & PAYE](/services#payroll-paye) service handles all of this for clients.
+A director’s salary may trigger PAYE even if no Income Tax is due. Dividends are separate from payroll.
 
 ## Step 1: Register as an employer with HMRC
 
-Before you can run payroll, you must register as an employer with HMRC. You can do this online at [GOV.UK](https://www.gov.uk/register-employer). You will need:
+If you meet the registration tests, [register as an employer](https://www.gov.uk/register-employer) before your first payday. Gather the following details.
 
 - Your company details (or personal details if you are a sole trader)
 - The date your first employee starts (or the date you want to start paying a director's salary)
@@ -531,7 +541,7 @@ HMRC will send you an employer PAYE reference number and an Accounts Office refe
 
 ### When to register
 
-Register as soon as you know you will be paying an employee or director. You must register before the first payday. If you leave it too late, you may miss your first RTI submission deadline.
+You can register up to two months before you start paying people. If your PAYE reference has not arrived by payday, run payroll, store the submission and send it as soon as your reference arrives using the late reporting instructions from HMRC.
 
 ## Step 2: Choose payroll software
 
@@ -575,14 +585,14 @@ With the software set up and employee details entered, you can run your first pa
 
 If you are paying yourself as a director, you can choose between two NI calculation methods:
 
-- **Annual method:** NI is calculated at the end of the tax year based on annual earnings. This can reduce NI if your salary varies month to month.
-- **Standard method:** NI is calculated each pay period as for any employee.
+- **Standard annual method.** Assess National Insurance on cumulative pay as the tax year progresses, allowing for contributions already due.
+- **Alternative method.** Calculate during the year using normal pay periods, then reconcile against the annual calculation at the final payment.
 
-Most directors with a regular monthly salary use the annual method. Your payroll software or accountant will set this up.
+Tell your software the director’s appointment date. Part-year appointments can change the thresholds. [HMRC explains both methods](https://www.gov.uk/employee-directors).
 
 ## Step 5: Pay HMRC
 
-The tax and NI you deduct from employees, plus employer NI, must be paid to HMRC by the 22nd of the following month (or the 19th if paying by post). For example, deductions from April's payroll are due by 22 May.
+[Pay HMRC](https://www.gov.uk/pay-paye-tax) by the 22nd following the end of the tax month for normal monthly electronic payments. Postal cheques must arrive by the 19th. For example, the tax month from 6 April to 5 May has an electronic payment deadline of 22 May.
 
 If your total monthly payments to HMRC are less than £1,500, you may be able to pay quarterly instead of monthly. HMRC will tell you if you qualify.
 
@@ -590,17 +600,17 @@ You pay using your Accounts Office reference number. Payment methods include dir
 
 ### Employment Allowance
 
-Small businesses may qualify for the Employment Allowance, which reduces your employer NI bill by up to £10,500 per year (2025/26). You cannot claim if you are a single-director company with no other employees. If you have at least one other employee, you may qualify. Claim it through your payroll software at the start of the tax year.
+Eligible employers can offset up to £10,500 of employer National Insurance in 2026/27. A company normally cannot claim if a single director is the only employee liable for employer National Insurance. [Check eligibility](https://www.gov.uk/claim-employment-allowance/eligibility) before claiming.
 
 ## Step 6: Auto-enrolment pension
 
-If you have eligible employees (usually those aged 22 to state pension age, earning over £10,000 per year), you must enrol them in a workplace pension scheme. This is called auto-enrolment.
+Assess workers when your employer duties begin, usually on the first day your first staff member starts work. Eligible staff usually work in the UK, are aged at least 22 but below State Pension age and earn above the enrolment trigger for the pay period. Some other workers can opt in. [Check workplace pension duties](https://www.gov.uk/workplace-pensions-employers).
 
 You must:
 
 - Choose a qualifying pension scheme (e.g. NEST, The People's Pension, or a provider recommended by your accountant)
 - Enrol eligible employees within the deadline
-- Make minimum contributions (currently 3% employer, 5% employee, totalling 8% of qualifying earnings)
+- For a typical qualifying earnings scheme, pay at least 3% as the employer and ensure total contributions reach at least 8%. Scheme rules can differ.
 - Manage opt-outs and re-enrolment
 
 Even if you only have one employee, auto-enrolment applies. Our [Payroll & PAYE](/services#payroll-paye) service manages pension enrolment alongside payroll.
@@ -612,20 +622,20 @@ Once payroll is running, you must:
 - **Submit FPS on or before each payday.** Every time you pay an employee.
 - **Submit EPS if needed.** An Employer Payment Summary is used to report things like Employment Allowance claims, CIS deductions, or months with no employees paid.
 - **Issue payslips.** Employees must receive a payslip on or before payday, showing gross pay, deductions, and net pay.
-- **Year-end reporting.** After 5 April each year, submit your final FPS and issue P60s to employees. P60s summarise their pay and deductions for the tax year.
-- **P11D reporting.** If you provide benefits in kind (e.g. company car, private medical insurance), you must report them on a P11D by 6 July after the tax year.
+- **Year end.** Flag your final payroll submission for the tax year. Provide a P60 by 31 May to each employee on the payroll on 5 April.
+- **Benefits.** Check P11D and P11D(b) obligations by 6 July after the tax year, taking account of benefits processed through payroll.
 
-Missing RTI deadlines can trigger late filing penalties. HMRC uses a penalty points system for repeated late submissions. Staying on top of deadlines is essential.
+Keep the HMRC acceptance receipt for each [payroll report](https://www.gov.uk/running-payroll/reporting-to-hmrc). A failed upload needs action even if staff have already been paid.
 
 ## UK tax and legal accuracy
 
-The NI thresholds, Employment Allowance, and pension contribution rates described here apply to the 2025/26 tax year. Rates and thresholds can change at each Budget. RTI submission requirements apply to all UK employers. This article is for informational purposes only and does not constitute professional tax or financial advice. Please speak to a qualified accountant before taking action.
+This guide reflects UK rules at 28 December 2026. Check the rules for your own accounting period and circumstances before acting.
 
 ## Frequently asked questions
 
 **Do I need payroll if I am the only director and take no salary?**
 
-No. If you only take dividends and no salary, you do not need to run payroll. However, most accountants recommend a small salary for NI qualifying year purposes.
+Dividends alone do not trigger PAYE. Check any other staff, benefits or payments made by the company before deciding whether a scheme is needed.
 
 **Can I run payroll myself or do I need an accountant?**
 
@@ -637,7 +647,7 @@ That depends on your pay frequency. Monthly is most common for salaried employee
 
 **What happens if I miss an RTI submission?**
 
-HMRC may issue a late filing penalty. Under the penalty points system, you accumulate points for each late submission, and a financial penalty is triggered once you hit the threshold. Submitting on time every period keeps your points at zero.
+Submit the missing report promptly using the correct late reporting reason where applicable. HMRC can charge monthly penalties based on employee numbers. See [HMRC’s PAYE reporting guidance](https://www.gov.uk/guidance/what-happens-if-you-dont-report-payroll-information-on-time).
 
 **What is the difference between PAYE and payroll?**
 
@@ -658,20 +668,22 @@ We cover corporation tax penalties, VAT penalties, self-assessment penalties, PA
 If your limited company files or pays its corporation tax late, HMRC will penalise you. The main deadlines are:
 
 - **Filing deadline:** 12 months after the end of your accounting period. Your CT600 return must be filed with HMRC by this date.
-- **Payment deadline:** 9 months and 1 day after the end of your accounting period. The tax must be paid by this date (large companies may need to pay in quarterly instalments).
+- **Payment deadline.** Most smaller companies pay nine months and one day after the accounting period ends. Large companies can have earlier instalment dates.
 
 ### Late filing penalties
 
-- **1 day late:** £100
-- **3 months late:** Another £100
+For Company Tax Returns with a filing date on or after 1 April 2026, [HMRC’s late filing penalties](https://www.gov.uk/company-tax-returns/penalties-for-late-filing) usually follow this timetable.
+
+- **One day late.** £200.
+- **Three months late.** A further £200.
 - **6 months late:** HMRC estimates your tax and charges 10% of the unpaid amount
 - **12 months late:** A further 10% of the unpaid amount
 
-If your return is late three times in a row, the £100 penalties increase to £500 each. These penalties apply even if you owe no tax. Filing on time is essential.
+If your return is late three times in a row, the two fixed penalties rise to £1,000 each. Fixed penalties can apply even if the company owes no Corporation Tax. Earlier filing dates have different fixed penalties.
 
 ### Late payment penalties and interest
 
-If you pay your corporation tax late, HMRC charges interest from the due date until the date you pay. The interest rate is set by HMRC and currently sits well above bank rates. There is no penalty for the first 30 days of late payment, but interest accrues from day one.
+Interest normally runs from the payment deadline on outstanding Corporation Tax. The late filing timetable does not give you more time to pay. Check your account for outstanding amounts and the current rate.
 
 For more on corporation tax deadlines, see our post on [when corporation tax is due in the UK](/blog/when-is-corporation-tax-due-uk).
 
@@ -689,21 +701,21 @@ Each time you submit a VAT return late, you receive one penalty point. Once you 
 - Quarterly returns: 4 points
 - Monthly returns: 5 points
 
-To reset your points to zero, you must submit all returns on time for a set period (12 months for quarterly filers) and have no outstanding returns.
+At the threshold, a quarterly filer generally needs twelve months of on-time submissions and all returns due in the previous 24 months filed. [Check how to reset VAT penalty points](https://www.gov.uk/guidance/penalty-points-and-penalties-if-you-submit-your-vat-return-late).
 
 ### Late payment penalties
 
-VAT late payment penalties work in two stages:
+The [current VAT payment rules](https://www.gov.uk/guidance/how-late-payment-penalties-work-if-you-pay-vat-late) distinguish the balance at day 15 from the balance at day 30. Check the applicable rate for the period involved.
 
 - **Up to 15 days late:** No penalty, but interest accrues from day one.
-- **16 to 30 days late:** A penalty of 2% of the VAT owed at day 15.
-- **31 days or more late:** An additional 2% of the VAT owed at day 30, plus a daily penalty at an annualised rate of 4% of the outstanding amount.
+- **Days 16 to 30.** The first penalty is 3% of the amount outstanding at day 15.
+- **Day 31 onwards.** Add 3% of the amount outstanding at day 30. A second penalty accrues daily on the remaining balance. Check HMRC’s rate for the period and any agreed payment plan.
 
-HMRC also charges late payment interest on top of these penalties. The message is clear: pay on time. If you are struggling, contact HMRC before the deadline to arrange a Time to Pay agreement. Our [VAT service](/services#vat) makes sure returns and payments are never late.
+For example, leaving £2,000 unpaid at day 15 and £800 at day 30 gives a first penalty of £60 plus £24. Interest and the second penalty are separate. Contact HMRC promptly if you need Time to Pay.
 
 ## Self-assessment penalties
 
-Self-assessment penalties affect sole traders, landlords, and company directors who need to file a personal tax return. The deadline for online filing is 31 January after the end of the tax year (e.g. 31 January 2026 for the 2024/25 tax year). Payment is also due by 31 January.
+For a typical 2025/26 online Self Assessment return due on 31 January 2027, the following standard [late filing and payment penalties](https://www.gov.uk/self-assessment-tax-returns/penalties) can apply. Different rules can apply to later years under Making Tax Digital for Income Tax.
 
 ### Late filing
 
@@ -722,22 +734,22 @@ Interest also runs on late payments. The combined effect of penalties and intere
 
 ## PAYE and RTI penalties
 
-Employers must submit Full Payment Submissions (FPS) to HMRC on or before each payday under Real Time Information (RTI). Late or missing submissions trigger penalties:
+Employers usually report pay on or before payday. The usual monthly penalties for late or missing reports depend on employee numbers.
 
 - **1 to 9 employees:** £100 per month late
 - **10 to 49 employees:** £200 per month late
 - **50 to 249 employees:** £300 per month late
 - **250+ employees:** £400 per month late
 
-These penalties apply for each tax month that a submission is late. After 12 months of continued failure, HMRC may charge an additional penalty of 5% of the tax and NI that should have been reported.
+Exceptions can apply, including for a first failure in the tax year. Longer delays can attract further penalties. [Check the PAYE exceptions and charges](https://www.gov.uk/guidance/what-happens-if-you-dont-report-payroll-information-on-time).
 
-You must also pay the tax and NI you deduct from employees to HMRC by the 22nd of the following month (or 19th if paying by post). Late payment triggers interest and, for persistent late payers, a penalty.
+Most employers paying electronically each month must pay by the 22nd after the tax month ends. Postal cheques must arrive by the 19th. Late payments can attract interest and penalties.
 
-Keeping your [Payroll & PAYE](/services#payroll-paye) on track avoids these penalties entirely. If you are handling payroll yourself, set calendar reminders for every submission and payment date.
+Reconcile the amount on your HMRC account with the payroll report and payment receipt. Our [payroll team](/services/payroll-paye) can check discrepancies.
 
 ## Penalties for inaccurate returns
 
-If your tax return contains an inaccuracy that leads to too little tax being paid, HMRC can charge a penalty based on the behaviour:
+If an inaccurate return understates tax, the penalty depends on the behaviour behind the error and how you disclose it. These are typical UK ranges for onshore inaccuracies. Different rules apply in some circumstances.
 
 - **Careless (lack of reasonable care):** Penalty of 0% to 30% of the extra tax due
 - **Deliberate (you knew it was wrong):** 20% to 70%
@@ -774,13 +786,13 @@ HMRC publishes guidance on reasonable excuses at [GOV.UK](https://www.gov.uk/tax
 
 ## UK tax and legal accuracy
 
-The penalty rates and thresholds described here apply to the 2024/25 and 2025/26 tax years. The VAT points-based penalty system applies to return periods starting on or after 1 January 2023. HMRC updates penalty rates, interest rates, and thresholds periodically. This article is for informational purposes only and does not constitute professional tax or financial advice. Please speak to a qualified accountant before taking action.
+This guide reflects UK rules at 28 December 2026. Check the rules for your own accounting period and circumstances before acting.
 
 ## Frequently asked questions
 
 **Can HMRC waive a penalty?**
 
-Yes, if you have a reasonable excuse. This might include serious illness, a close bereavement, or an HMRC system outage that prevented you from filing. Being too busy or not knowing the deadline is generally not accepted.
+You may be able to appeal where you had a reasonable excuse. Check the deadline on the notice, explain how the problem prevented compliance and show what you did once it ended.
 
 **Does HMRC charge interest as well as penalties?**
 
@@ -802,4 +814,4 @@ You can view your penalty points through your VAT online account on the HMRC web
 
 HMRC penalties are avoidable. Know your deadlines, file and pay on time, keep accurate records, and use a professional to review your returns. If you do receive a penalty, check it carefully and appeal if you have a reasonable excuse.
 
-At Figures we track every deadline, prepare and file your returns, and deal with HMRC so you do not have to. If you want to take the stress out of compliance, [book a discovery call](/) or see our full range of [services](/services).`;
+If you have a notice, check the tax, period, deadline and amount before responding. [Book a discovery call](/#book) to discuss the next step.`;

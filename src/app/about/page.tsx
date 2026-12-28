@@ -9,7 +9,7 @@ export const metadata: Metadata = {
   title: { absolute: "Joshua Lee, ICAS Chartered Accountant | Figures" },
   alternates: { canonical: "/about" },
   description:
-    "Josh co-founded Figures in 2022. EY Turnaround & Restructuring, Barclays, Crown Agents Bank. Credit Suisse, Metro Bank, Lloyds, UBS. Fractional CFO and accounting for UK founders.",
+    "Meet Josh Lee, the ICAS Chartered Accountant who co-founded Figures in 2022. He helps UK founders with accounts, tax and fractional CFO support.",
 };
 
 export default function AboutPage() {

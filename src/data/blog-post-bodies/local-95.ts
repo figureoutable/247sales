@@ -57,7 +57,7 @@ Example
 
 If your company made a £50,000 trading loss in the year to 31 March 2026 and paid tax on profits in the year to 31 March 2025, you may be able to carry back the loss and reclaim corporation tax paid in 2025.
 
-For detailed HMRC guidance see the GOV.UK page on trading losses – it explains which claims to make and where to put them on the CT600: https://www.gov.uk/guidance/corporation-tax-trading-losses-relief
+For detailed HMRC guidance see the GOV.UK page on trading losses – it explains which claims to make and where to put them on the CT600: https://www.gov.uk/guidance/corporation-tax-calculating-and-claiming-a-loss
 
 ## Trade loss relief and terminal loss relief explained
 

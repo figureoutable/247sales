@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import {
+  CAL_LINK,
   CONTACT_EMAIL,
   CONTACT_PHONE_DISPLAY,
   CONTACT_PHONE_TEL,
@@ -12,17 +13,42 @@ import {
 import { LOCATIONS_PATH, SURREY_HUB_PATH, SW_LONDON_HUB_PATH, townPath } from "@/data/locations";
 import { SURREY_TOWN_PAGES } from "@/data/locations-surrey-towns";
 import { SW_LONDON_TOWN_PAGES } from "@/data/locations-sw-towns";
+import { ArrowUpRight } from "lucide-react";
+import s from "./Footer.module.css";
 
-const FOOTER_LINKS = [
-  { href: "/services", label: "Services" },
-  { href: "/about", label: "About" },
-  { href: "/tools", label: "Free tools" },
-  { href: "/checklists", label: "Checklists" },
-  { href: "/home-expense-calculator", label: "Home expense calculator" },
-  { href: "/fractionalcfo", label: "Fractional CFO" },
-  { href: "/blog", label: "Blog" },
-  { href: FINANCE_DASHBOARD_URL, label: "Finance Dashboard" },
-  { href: "/contact", label: "Contact" },
+const groups = [
+  {
+    title: "Company",
+    links: [
+      { href: "/about", label: "Meet Josh" },
+      { href: "/services", label: "Services" },
+      { href: "/accountstax", label: "Accounts & tax" },
+      { href: "/fractionalcfo", label: "Fractional CFO" },
+      { href: LOCATIONS_PATH, label: "Locations" },
+      { href: "/contact", label: "Contact" },
+      { href: CAL_LINK, label: "Book a free call" },
+    ],
+  },
+  {
+    title: "Resources",
+    links: [
+      { href: "/tools", label: "Free tools" },
+      { href: "/home-expense-calculator", label: "Home expense calculator" },
+      { href: FINANCE_DASHBOARD_URL, label: "Finance dashboard" },
+      { href: "/checklists", label: "Checklists" },
+      { href: "/blog", label: "Blog" },
+    ],
+  },
+  {
+    title: "Surrey",
+    hub: SURREY_HUB_PATH,
+    links: SURREY_TOWN_PAGES.map(town => ({ href: townPath(town.region, town.slug), label: town.listLabel })),
+  },
+  {
+    title: "South West London",
+    hub: SW_LONDON_HUB_PATH,
+    links: SW_LONDON_TOWN_PAGES.map(town => ({ href: townPath(town.region, town.slug), label: town.listLabel })),
+  },
 ];
 
 const SOCIAL_ICONS: Record<keyof typeof SOCIAL_LINKS, { label: string; path: string }> = {
@@ -34,148 +60,56 @@ const SOCIAL_ICONS: Record<keyof typeof SOCIAL_LINKS, { label: string; path: str
 
 export function Footer() {
   return (
-    <footer className="border-t border-slate-200 bg-slate-50">
-      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
-        <div className="flex flex-col gap-8 md:flex-row md:items-start md:justify-between">
-          <div>
-            <Link href="/" className="inline-block" aria-label="Figures home">
-              <span className="flex h-10 items-center overflow-hidden rounded-sm bg-white px-1">
-                <Image
-                  src="/figures-logo.jpg"
-                  alt="Figures"
-                  width={160}
-                  height={40}
-                  className="h-10 w-auto object-left object-contain"
-                  unoptimized
-                />
-              </span>
-            </Link>
-            <p className="mt-2 text-sm text-slate-600">{TAGLINE}</p>
-            <div className="mt-3 space-y-1 text-sm text-slate-600">
-              <p>
-                <span className="font-semibold">Email:</span>{" "}
-                <a
-                  href={`mailto:${CONTACT_EMAIL}`}
-                  className="text-slate-600 underline-offset-2 hover:text-black hover:underline"
-                >
-                  {CONTACT_EMAIL}
-                </a>
-              </p>
-              <p>
-                <span className="font-semibold">Phone:</span>{" "}
-                <a
-                  href={`tel:${CONTACT_PHONE_TEL}`}
-                  className="text-slate-600 underline-offset-2 hover:text-black hover:underline"
-                >
-                  {CONTACT_PHONE_DISPLAY}
-                </a>
-              </p>
+    <footer className={s.footer}>
+      <div className={s.wrap}>
+        <div className={s.directory}>
+          <div className={s.brand}>
+            <div>
+              <Link href="/" className={s.logo} aria-label="Figures home">
+                <Image src="/figures-logo.jpg" alt="Figures" width={160} height={90} unoptimized />
+              </Link>
+              <p>{TAGLINE}</p>
             </div>
-            <div className="mt-4 flex gap-4">
-              {(Object.keys(SOCIAL_LINKS) as (keyof typeof SOCIAL_LINKS)[]).map((key) => (
-                <a
-                  key={key}
-                  href={SOCIAL_LINKS[key]}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="text-slate-500 transition-colors hover:text-black"
-                  aria-label={SOCIAL_ICONS[key].label}
-                >
-                  <svg className="h-5 w-5" viewBox="0 0 24 24" fill="currentColor" aria-hidden>
+            <address className={s.contact}>
+              <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>
+              <a href={`tel:${CONTACT_PHONE_TEL}`}>{CONTACT_PHONE_DISPLAY}</a>
+            </address>
+            <div className={s.socials}>
+              {(Object.keys(SOCIAL_LINKS) as (keyof typeof SOCIAL_LINKS)[]).map(key => (
+                <a key={key} href={SOCIAL_LINKS[key]} target="_blank" rel="noopener noreferrer"
+                  aria-label={SOCIAL_ICONS[key].label}>
+                  <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden>
                     <path d={SOCIAL_ICONS[key].path} />
                   </svg>
                 </a>
               ))}
             </div>
           </div>
-          <div className="flex flex-wrap gap-10">
-            <nav className="flex flex-wrap gap-6" aria-label="Footer">
-              {FOOTER_LINKS.map(({ href, label }) =>
-                isExternalHref(href) ? (
-                  <a
-                    key={href}
-                    href={href}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="text-sm text-slate-600 transition-colors hover:text-black"
-                  >
-                    {label}
-                  </a>
-                ) : (
-                  <Link
-                    key={href}
-                    href={href}
-                    className="text-sm text-slate-600 transition-colors hover:text-black"
-                  >
-                    {label}
-                  </Link>
-                ),
-              )}
-              <a
-                href="https://cal.com/figures/discoverycall"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-sm text-slate-600 transition-colors hover:text-black"
-              >
-                Book a free call
-              </a>
-            </nav>
 
-            <div className="w-full min-w-0 sm:max-w-md lg:max-w-lg">
-              <Link
-                href={LOCATIONS_PATH}
-                className="block text-sm font-semibold text-slate-900 transition-colors hover:text-black"
-              >
-                Locations
-              </Link>
-              <div className="mt-4 grid grid-cols-2 gap-x-5 gap-y-0 sm:gap-x-6">
-                <div className="min-w-0">
-                  <Link
-                    href={SURREY_HUB_PATH}
-                    className="block text-sm font-semibold text-slate-800 transition-colors hover:text-black"
-                  >
-                    Surrey
-                  </Link>
-                  <ul className="mt-1.5 flex flex-col gap-0.5">
-                    {SURREY_TOWN_PAGES.map((t) => (
-                      <li key={t.slug}>
-                        <Link
-                          href={townPath("surrey", t.slug)}
-                          className="block text-sm leading-snug text-slate-600 transition-colors hover:text-black"
-                        >
-                          {t.listLabel}
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-                <div className="min-w-0">
-                  <Link
-                    href={SW_LONDON_HUB_PATH}
-                    className="block text-sm font-semibold text-slate-800 transition-colors hover:text-black"
-                  >
-                    South West London
-                  </Link>
-                  <ul className="mt-1.5 flex flex-col gap-0.5">
-                    {SW_LONDON_TOWN_PAGES.map((t) => (
-                      <li key={t.slug}>
-                        <Link
-                          href={townPath("south-west-london", t.slug)}
-                          className="block text-sm leading-snug text-slate-600 transition-colors hover:text-black"
-                        >
-                          {t.listLabel}
-                        </Link>
-                      </li>
-                    ))}
-                  </ul>
-                </div>
+          <nav className={s.links} aria-label="Footer">
+            {groups.map(({ title, hub, links }) => (
+              <div key={title}>
+                <h2>{hub ? <Link href={hub}>{title} <ArrowUpRight size={15} aria-hidden /></Link> : title}</h2>
+                <ul>
+                  {links.map(({ href, label }) => (
+                    <li key={href}>
+                      {isExternalHref(href) ? (
+                        <a href={href} target="_blank" rel="noopener noreferrer">
+                          {label} <ArrowUpRight size={14} aria-hidden />
+                        </a>
+                      ) : <Link href={href}>{label}</Link>}
+                    </li>
+                  ))}
+                </ul>
               </div>
-            </div>
-          </div>
+            ))}
+          </nav>
         </div>
-        <p className="mt-8 border-t border-slate-200 pt-8 text-center text-sm text-slate-500">
-          © {new Date().getFullYear()} figures. All rights reserved.
-        </p>
+
+        <div className={s.legal}>
+          <p>© {new Date().getFullYear()} Figures &amp; Finance Limited</p>
+          <Link href="/privacypolicy">Privacy policy</Link>
+        </div>
       </div>
     </footer>
   );

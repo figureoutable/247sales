@@ -35,7 +35,7 @@ export const metadata: Metadata = {
   title: "Accounting & Tax Services for Small Businesses",
   alternates: { canonical: "/services" },
   description:
-    "Fractional CFO, management reporting, FP&A, cash flow, board reporting, budgeting, statutory accounts, payroll, bookkeeping. Finance and accounting for UK businesses.",
+    "Explore bookkeeping, payroll, tax returns and annual accounts for UK small businesses, plus cash flow forecasts and fractional CFO support.",
 };
 
 export default function ServicesPage() {

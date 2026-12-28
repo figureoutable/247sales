@@ -1,11 +1,9 @@
 "use client";
 
 import Image from "next/image";
-import { CalendarDays, X } from "lucide-react";
+import { ArrowDown, CalendarDays, MapPin, X } from "lucide-react";
 import { useRef, useState } from "react";
 import { flushSync } from "react-dom";
-import { CAL_LINK } from "@/lib/constants";
-import { ChecklistsSection } from "@/components/ChecklistsSection";
 import styles from "./Hero.module.css";
 
 export function IntroFilm() {
@@ -89,42 +87,40 @@ export function IntroFilm() {
 
 export function Hero() {
   return (
-    <>
-      <section className={styles.hero} aria-labelledby="hero-title">
-        <div className={styles.copy}>
-          <p className={styles.location}>Chartered accountants in Surrey &amp; South West London</p>
-          <h1 id="hero-title">
-            <span>Oddly Satisfying</span>{" "}
-            <span>
-              Accounting
-              <Image
-                src="/intro/plus.webp"
-                alt=""
-                className={styles.mark}
-                width={1254}
-                height={1254}
-                loading="eager"
-                unoptimized
-              />
-            </span>
-          </h1>
-          <p className={styles.promise}>
-            We handle your bookkeeping, payroll and tax. As a client, you’ll get a reply within{" "}
-            <strong>48 hours</strong> or you get £50 off your next bill.
-          </p>
-          <div className={styles.actions}>
-            <a className={styles.book} href={CAL_LINK} target="_blank" rel="noopener noreferrer">
-              <CalendarDays aria-hidden size={20} strokeWidth={1.65} />
-              Book a free call
-            </a>
-            <a href="#services" className={styles.help}>See how we help</a>
-          </div>
+    <section className={styles.hero} aria-labelledby="hero-title">
+      <div className={styles.copy}>
+        <p className={styles.location}>
+          <MapPin aria-hidden size={19} strokeWidth={1.8} fill="var(--lime)" />
+          <span>Chartered accountants in Surrey &amp; South West London</span>
+        </p>
+        <h1 id="hero-title">
+          <span>Oddly Satisfying</span>{" "}
+          <span>
+            <em>Accounting</em>
+            <Image
+              src="/intro/plus.webp"
+              alt=""
+              className={styles.mark}
+              width={1254}
+              height={1254}
+              loading="eager"
+              unoptimized
+            />
+          </span>
+        </h1>
+        <p className={styles.promise}>
+          We handle your bookkeeping, payroll and tax. As a client, you’ll get a reply within{" "}
+          <strong>48 hours</strong> or you get £50 off your next bill.
+        </p>
+        <div className={styles.actions}>
+          <a className={styles.book} href="#book">
+            <CalendarDays aria-hidden size={20} strokeWidth={1.65} />
+            Book a free call
+          </a>
+          <a href="#services" className={styles.help}>See how we help <ArrowDown size={18} aria-hidden /></a>
         </div>
-        <IntroFilm />
-      </section>
-      <div className="px-4 pb-16 sm:px-6 sm:pb-20 lg:px-8 lg:pb-24">
-        <ChecklistsSection className="mx-auto max-w-6xl" />
       </div>
-    </>
+      <IntroFilm />
+    </section>
   );
 }

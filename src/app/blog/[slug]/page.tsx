@@ -11,7 +11,7 @@ import type { PortableTextBlock } from "@portabletext/types";
 import { getLocalPostBySlug } from "@/data/blog-posts";
 import { ArticleJsonLd } from "@/components/ArticleJsonLd";
 import { articleTool } from "@/lib/tool-links.mjs";
-import { approvedMetadata, seoDescription, seoTitle } from "@/lib/seo";
+import { approvedMetadata, seoDescription, seoTitle, siteOpenGraph } from "@/lib/seo";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -27,6 +27,7 @@ type SanityPost = {
 };
 
 async function getPostFromSanity(slug: string): Promise<SanityPost | null> {
+  if (!client) return null;
   try {
     return await client.fetch<SanityPost | null>(postBySlugQuery, { slug });
   } catch {
@@ -44,7 +45,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       description: seoDescription(sanityPost.excerpt),
       ...approvedMetadata(canonical),
       alternates: { canonical },
-      openGraph: { type: "article", publishedTime: sanityPost.publishedAt },
+      openGraph: { ...siteOpenGraph, type: "article", publishedTime: sanityPost.publishedAt },
     };
   const localPost = getLocalPostBySlug(slug);
   if (localPost)
@@ -54,6 +55,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
       ...approvedMetadata(canonical),
       alternates: { canonical },
       openGraph: {
+        ...siteOpenGraph,
         type: "article",
         publishedTime: localPost.publishedAt,
         modifiedTime: localPost.updatedAt ?? localPost.publishedAt,
@@ -197,8 +199,9 @@ export default async function BlogPostPage({ params }: Props) {
           <h1 className="mt-2 text-4xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-5xl">
             {localPost.title}
           </h1>
-          <time dateTime={localPost.publishedAt} className="mt-4 block text-slate-500">
-            {new Date(localPost.publishedAt).toLocaleDateString("en-GB", {
+          <time dateTime={localPost.updatedAt ?? localPost.publishedAt} className="mt-4 block text-slate-500">
+            {localPost.updatedAt ? "Updated " : ""}
+            {new Date(localPost.updatedAt ?? localPost.publishedAt).toLocaleDateString("en-GB", {
               day: "numeric",
               month: "long",
               year: "numeric",

@@ -11,7 +11,7 @@ export function OrganizationJsonLd() {
     name: "Figures",
     legalName: "Figures & Finance Limited",
     url: BASE_URL,
-    logo: `${BASE_URL}/figures-logo.png`,
+    logo: `${BASE_URL}/figures-logo.jpg`,
     image: `${BASE_URL}/opengraph-image`,
     description:
       "ICAS Chartered Accountants for small businesses, landlords and startups. Accounts, tax, VAT, payroll, bookkeeping and fractional CFO services.",

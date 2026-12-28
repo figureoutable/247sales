@@ -1,13 +1,17 @@
 import type { Metadata } from "next";
-import { Plus_Jakarta_Sans } from "next/font/google";
+import localFont from "next/font/local";
 import Script from "next/script";
 import "./globals.css";
 import { SeoAttribution } from "@/components/SeoAttribution";
 import { LayoutWrapper } from "@/components/LayoutWrapper";
+import { siteOpenGraph } from "@/lib/seo";
 
-const plusJakarta = Plus_Jakarta_Sans({
-  variable: "--font-plus-jakarta",
-  subsets: ["latin"],
+const dmSans = localFont({
+  src: [
+    { path: "./fonts/DMSans-Regular.woff", weight: "400", style: "normal" },
+    { path: "./fonts/DMSans-Bold.woff", weight: "700", style: "normal" },
+  ],
+  variable: "--font-figures",
   display: "swap",
 });
 
@@ -25,9 +29,8 @@ export const metadata: Metadata = {
     apple: "/figures-icon.png",
   },
   openGraph: {
+    ...siteOpenGraph,
     type: "website",
-    locale: "en_GB",
-    siteName: "Figures",
   },
   twitter: { card: "summary_large_image" },
 };
@@ -38,7 +41,7 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={plusJakarta.variable}>
+    <html lang="en" className={dmSans.variable}>
       <head>
         <Script
           strategy="beforeInteractive"

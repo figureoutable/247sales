@@ -114,7 +114,7 @@ export const SERVICES = [
 ] as const;
 
 export const WHY_FIGURES_ROWS = [
-  { aspect: "Response time", figures: "Same day", others: "Days or weeks" },
+  { aspect: "Response time", figures: "Within 48 hours", others: "Days or weeks" },
   { aspect: "Open hours", figures: "8am to 8pm", others: "9–5 only" },
   { aspect: "Communication", figures: "Plain English, no jargon", others: "Heavy on the acronyms" },
   { aspect: "Pricing", figures: "Transparent, fixed where possible", others: "Hourly, unpredictable" },
@@ -196,6 +196,6 @@ export const FAQ_ITEMS = [
   { q: "Where are you based?", a: "We're based in Surrey and work with clients across the UK remotely. We're happy to meet in person when it helps." },
   { q: "How do I get started?", a: "Book a discovery call via the link on our site. We'll chat about your situation and how we can help, with no obligation." },
   { q: "Do you use Xero or QuickBooks?", a: "We work with both and other leading tools. We'll use what you already have or recommend the best fit for your size and sector." },
-  { q: "What's your turnaround time?", a: "We aim for same-day responses on routine queries and clear timelines on larger pieces of work. No disappearing for weeks." },
+  { q: "What's your turnaround time?", a: "As a client, you’ll get a reply within 48 hours or you get £50 off your next bill. For larger jobs, we’ll agree a completion date with you." },
   { q: "Can you help with one-off projects?", a: "Yes. Whether it's a one-time cleanup, a capital allowances claim, or advice on a specific decision, we can take on project work." },
 ] as const;

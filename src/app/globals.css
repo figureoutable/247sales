@@ -1,39 +1,45 @@
 @import "tailwindcss";
 
-/* TT Norms – match logo (place .woff2 files in public/fonts/) */
-@font-face {
-  font-family: "TT Norms";
-  src: url("/fonts/TTNorms-Light.woff2") format("woff2");
-  font-weight: 300;
-  font-style: normal;
-  font-display: swap;
+/* Figures has one brand palette, independent of the device's dark mode. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --ink: #111612;
+  --lime: #c6fa36;
+  --muted: #414741;
+  --paper: #f5f6f2;
+  --line: #d9ded6;
+  --site-width: min(87.5%, 1320px);
+  --section-space: clamp(52px, 6vw, 92px);
+  --display-size: clamp(36px, 3.7vw, 56px);
+  color-scheme: light;
 }
-@font-face {
-  font-family: "TT Norms";
-  src: url("/fonts/TTNorms-Regular.woff2") format("woff2");
-  font-weight: 400;
-  font-style: normal;
-  font-display: swap;
-}
-@font-face {
-  font-family: "TT Norms";
-  src: url("/fonts/TTNorms-Bold.woff2") format("woff2");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
+
+@media (max-width: 1080px) {
+  :root { --site-width: 90%; }
 }
 
 @theme inline {
-  --color-primary: #0a0a0a;
+  --color-slate-50: var(--paper);
+  --color-slate-100: #eef0ec;
+  --color-slate-200: var(--line);
+  --color-slate-300: #bdc6bc;
+  --color-slate-400: #7e877e;
+  --color-slate-500: #596158;
+  --color-slate-600: var(--muted);
+  --color-slate-700: #303530;
+  --color-slate-800: #242924;
+  --color-slate-900: var(--ink);
+  --color-primary: var(--ink);
   --color-primary-dark: #171717;
-  --color-accent: #0a0a0a;
+  --color-accent: var(--ink);
   --color-accent-hover: #262626;
-  --color-muted: #64748b;
+  --color-muted: #596158;
   --color-background: #ffffff;
   --color-background-alt: #fafafa;
-  --color-foreground: #0a0a0a;
+  --color-foreground: var(--ink);
   --color-foreground-muted: #525252;
-  --font-sans: "TT Norms", var(--font-plus-jakarta);
+  --font-sans: var(--font-figures), Arial;
   @keyframes accordion-down {
     0% { height: 0; }
     100% { height: var(--radix-accordion-content-height); }
@@ -48,7 +54,7 @@
 
 :root {
   --background: #ffffff;
-  --foreground: #0a0a0a;
+  --foreground: var(--ink);
 }
 
 /* Finance dashboard demo (scoped tokens — reference in inline styles / charts as needed) */
@@ -56,30 +62,38 @@
   --fd-bg-primary: #ffffff;
   --fd-bg-secondary: #f9fafb;
   --fd-border: #e5e7eb;
-  --fd-text-primary: #0a0a0a;
+  --fd-text-primary: var(--ink);
   --fd-text-secondary: #6b7280;
   --fd-accent-green: #16a34a;
   --fd-negative: #dc2626;
   --fd-chart-1: #16a34a;
-  --fd-chart-2: #0a0a0a;
+  --fd-chart-2: var(--ink);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: "TT Norms", var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-figures), Arial, ui-sans-serif, system-ui, sans-serif;
+}
+
+::selection { color: var(--ink); background: var(--lime); }
+section:is(#about, #testimonials, #dashboards), #faq { scroll-margin-top: 88px; }
+button:not(:disabled), summary { cursor: pointer; }
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
 }
 
 /* Focus visible for accessibility */
 a:focus-visible,
 button:focus-visible {
-  outline: 2px solid var(--color-foreground);
+  outline: 2px solid currentColor;
   outline-offset: 2px;
 }
 
 /* Blog article markdown — Preflight resets headings/lists, so style them explicitly */
 .blog-prose {
-  color: #475569;
+  color: var(--muted);
   font-size: 1.0625rem;
   line-height: 1.75;
 }
@@ -91,7 +105,7 @@ button:focus-visible {
 .blog-prose h2 {
   margin-top: 2.75rem;
   margin-bottom: 0.85rem;
-  color: #0f172a;
+  color: var(--ink);
   font-size: 1.5rem;
   font-weight: 700;
   letter-spacing: -0.02em;
@@ -101,7 +115,7 @@ button:focus-visible {
 .blog-prose h3 {
   margin-top: 2rem;
   margin-bottom: 0.65rem;
-  color: #0f172a;
+  color: var(--ink);
   font-size: 1.2rem;
   font-weight: 700;
   letter-spacing: -0.01em;
@@ -135,16 +149,16 @@ button:focus-visible {
 }
 
 .blog-prose li::marker {
-  color: #64748b;
+  color: #596158;
 }
 
 .blog-prose strong {
-  color: #0f172a;
+  color: var(--ink);
   font-weight: 700;
 }
 
 .blog-prose a {
-  color: #0a0a0a;
+  color: var(--ink);
   text-decoration: none;
   font-weight: 600;
 }
@@ -156,8 +170,8 @@ button:focus-visible {
 .blog-prose blockquote {
   margin: 1.5rem 0;
   padding-left: 1rem;
-  border-left: 3px solid #cbd5e1;
-  color: #64748b;
+  border-left: 3px solid var(--line);
+  color: #596158;
 }
 
 .dark .blog-prose {

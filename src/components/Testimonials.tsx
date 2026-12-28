@@ -1,7 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { ChevronLeft, ChevronRight, CircleCheck } from "lucide-react";
+import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useRef } from "react";
 import { TESTIMONIALS } from "@/lib/constants";
 import s from "./landing/Reviews.module.css";
@@ -19,7 +19,7 @@ export function Testimonials({ compact = false }: { compact?: boolean }) {
       behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "instant" : "smooth",
     });
   }
-  return <section className={`${s.band} ${compact ? s.compact : ""}`} aria-label="Client testimonials">
+  return <section className={`${s.band} ${compact ? s.compact : ""}`} aria-label="Client testimonials" id="testimonials">
     <div className={s.wrap}>
       <div className={s.title}>
         <h2>What our clients say</h2>
@@ -34,7 +34,6 @@ export function Testimonials({ compact = false }: { compact?: boolean }) {
           <footer>
             {t.image && <Image src={t.image} alt="" width={60} height={60} />}
             <cite><b>{t.name}</b>{t.role}</cite>
-            <span className={s.verified}><CircleCheck size={17} aria-hidden />Verified</span>
           </footer>
         </blockquote>)}
       </div>

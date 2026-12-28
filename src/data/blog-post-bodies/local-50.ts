@@ -1,69 +1,21 @@
-export const body = `Charitable giving is not only a noble pursuit for businesses, but it also brings potential financial benefits. In the UK, Gift Aid allows eligible companies to enhance their charitable donations through tax relief. Understanding how Gift Aid for businesses works can maximise the impact of your contributions while ensuring compliance with tax regulations. This article explores the ins and outs of Gift Aid and how it applies to UK businesses, ensuring you make the most of donating to charity tax relief.
+export const body = `A £400 charity donation can produce two very different results. If a limited company makes a qualifying gift, the company can usually deduct £400 when working out taxable profits. If a director gives £400 personally under Gift Aid, the charity could receive £500 in total. The same payment cannot qualify for both treatments.
 
-## Understanding Gift Aid for Businesses
+## If the company pays
 
-Gift Aid is a UK government scheme that allows charities to claim an extra 25p for every £1 donated by UK taxpayers. While Gift Aid is commonly associated with individual donations, businesses can also benefit from this scheme when making charitable donations. This can be advantageous for limited companies and other business entities looking to maximise their corporate social responsibility efforts.
+A limited company normally pays a donation gross. The charity gets the amount paid and cannot reclaim another 25% on a company donation. Record the company as the donor and keep the receipt, bank entry and details of anything received in return.
 
-### Eligibility Criteria
+For a standalone company with enough profits taxed entirely at 19%, a qualifying £400 donation reduces Corporation Tax by £76. If the full deduction falls in the 25% band, the saving is £100. Marginal relief or other adjustments can change the calculation.
 
-For a business to utilise Gift Aid, specific criteria must be met:
+Claim the donation once in the [Company Tax Return for the period of payment](https://www.gov.uk/tax-limited-company-gives-to-charity/how-to-claim). The deduction cannot turn a profit into a trading loss. A standalone company can't carry unused charitable donations into its next return.
 
-- **Taxpayer Status**: The business making the donation must be subject to UK Corporation Tax.
-- **Donation Type**: Donations must be monetary, as Gift Aid does not apply to goods or services.
-- **Charity Registration**: The beneficiary must be a registered charity or a Community Amateur Sports Club (CASC) in the UK.
+## If you give personally
 
-### How Gift Aid Works for Businesses
+When an individual makes an eligible donation and completes a Gift Aid declaration, a charity can normally claim 25p for each £1 donated. A £400 gift requires £100 of tax to cover the charity's claim.
 
-When a business donates to a charity, it can claim tax relief by deducting the value of the donation from its profits before tax. Charities can then reclaim 25% of the donated amount from HMRC, increasing the overall value of the contribution without additional cost to the business.
+Check that your UK Income Tax and Capital Gains Tax for the year cover the amounts reclaimed by **all** charities on your gifts. You may owe the difference if you fall short. Higher and additional rate taxpayers may also be able to claim personal relief. See [HMRC's Gift Aid guidance](https://www.gov.uk/donating-to-charity/gift-aid).
 
-### Benefits of Corporate Gift Aid
+## What if you get publicity or hospitality?
 
-- **Tax Efficiency**: By reducing taxable profits, businesses can lower their corporation tax liability.
-- **Enhanced Donations**: Charities receive more funding, thanks to the reclaimable Gift Aid amount.
-- **Corporate Social Responsibility**: Demonstrating a commitment to social causes enhances a company's reputation.
+If a charity advertises your company in return for payment, check the [sponsorship rules](https://www.gov.uk/tax-limited-company-gives-to-charity/sponsoring-a-charity). If you receive event tickets or another personal benefit, check [the permitted benefit limits](https://www.gov.uk/tax-limited-company-gives-to-charity/donating-money). Keep the agreement with the invoice.
 
-## The Process of Claiming Gift Aid
-
-Navigating the process of claiming Gift Aid involves several steps, but doing so correctly ensures compliance and maximises tax benefits for your business.
-
-**1. Determine Eligibility**
-
-Ensure your donation qualifies for Gift Aid by confirming that both your business and the chosen charity meet the necessary criteria.
-
-**2. Maintain Accurate Records**
-
-Record keeping is crucial. Maintain detailed documentation of all charitable donations, including the amount, date, and recipient charity's details.
-
-**3. Include Donations in Tax Returns**
-
-Incorporate your donations into your company's tax returns. This requires adjusting your profits to reflect the donations, thereby reducing your corporation tax liability.
-
-**4. Communicate with Charities**
-
-Ensure the charities you support are eligible to claim Gift Aid. They will manage the process of reclaiming the additional 25% from HMRC.
-
-## UK Tax and Legal Accuracy
-
-This article is for informational purposes only and does not constitute professional tax or financial advice. Please speak to a qualified accountant before taking action. Relevant to the 2023/2024 tax year.
-
-## Frequently Asked Questions
-
-**What is Gift Aid for businesses?**
-
-Gift Aid for businesses is a scheme that allows companies to reduce their taxable profits by the amount of their charitable donations, while enabling charities to reclaim an extra 25% of the donated amount from HMRC.
-
-**How can a business donate to charity tax-efficiently?**
-
-Businesses can donate tax-efficiently by ensuring donations are monetary and made to eligible charities, thereby enabling them to claim charitable donations tax relief.
-
-**Can all types of businesses claim Gift Aid?**
-
-Only businesses subject to UK Corporation Tax can claim Gift Aid. The donations must be monetary and made to registered UK charities or CASCs.
-
-**What types of donations qualify for Gift Aid?**
-
-Only monetary donations qualify for Gift Aid. Non-monetary donations such as goods or services do not qualify.
-
-## Summary and Next Steps
-
-Gift Aid presents a valuable opportunity for UK businesses to enhance their charitable contributions while enjoying tax benefits. By understanding the eligibility criteria and process for claiming Gift Aid, your business can maximise its impact and tax efficiency. For tailored advice and support in managing your corporate Gift Aid claims, consider reaching out to [Figures' Statutory Accounts & Tax](/services#statutory-accounts-tax) experts or [book a discovery call](/) with us today.`;
+If you have already paid from one account and put a different name on the declaration, contact the charity to correct the record. [Book a discovery call](/#book) with our [accounts and tax team](/services/statutory-accounts-tax) to review the treatment before you file.`;

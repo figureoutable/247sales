@@ -45,5 +45,5 @@ Revenue is generally recognised when the risks and rewards of ownership have tra
 ## Summary and Next Steps
 Revenue recognition is a critical aspect of financial reporting that affects all areas of a business. By understanding the principles behind revenue recognition UK, small business owners can ensure compliance and make informed financial decisions. For further guidance, consider [Management Reporting](/services#management-reporting), [Statutory Accounts & Tax](/services#statutory-accounts-tax), or [Bookkeeping & Xero](/services#bookkeeping-xero). To discuss your specific needs, [book a discovery call](/) with Figures today.
 
-For further reading on revenue recognition standards, you can visit the [GOV.UK website](https://www.gov.uk/government/publications/uk-accounting-standards).
+For further reading on revenue recognition standards, you can visit the [Financial Reporting Council’s UK accounting standards](https://www.frc.org.uk/library/standards-codes-policy/accounting-and-reporting/uk-accounting-standards/).
 `;

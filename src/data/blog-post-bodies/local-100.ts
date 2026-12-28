@@ -53,8 +53,8 @@ The s455 charge is calculated as a percentage of the unpaid loan amount outstand
 Example calculation
 
 - Company year end 31 March. Nine months and one day after year end is 1 January.
-- Director’s loan outstanding at that date is Â£10,000.
-- The s455 tax charge is applied to that Â£10,000 figure.
+- Director’s loan outstanding at that date is £10,000.
+- The s455 tax charge is applied to that £10,000 figure.
 
 Always check current rates and confirm the precise percentage with HMRC guidance or your accountant, as rates and rules can change across tax years.
 
@@ -108,15 +108,15 @@ Good bookkeeping practices reduce the risk of inadvertent s455 charges. If you u
 
 ## Practical examples
 
-Example 1 â€“ Avoiding s455
+Example 1 – Avoiding s455
 
-- Company year end 31 December. Director loan of Â£8,000 cleared on 1 September following the year end.
+- Company year end 31 December. Director loan of £8,000 cleared on 1 September following the year end.
 - Because the repayment was made before nine months and one day after the accounting period end, no s455 charge arose.
 
-Example 2 â€“ s455 triggered and reclaimed
+Example 2 – s455 triggered and reclaimed
 
-- Company year end 31 March. Loan of Â£15,000 unpaid at 1 January (nine months and one day), so company pays the s455 charge on that balance.
-- Director repays the Â£15,000 six months later. The company claims repayment of the s455 tax from HMRC in line with the claim rules and documentation.
+- Company year end 31 March. Loan of £15,000 unpaid at 1 January (nine months and one day), so company pays the s455 charge on that balance.
+- Director repays the £15,000 six months later. The company claims repayment of the s455 tax from HMRC in line with the claim rules and documentation.
 
 These examples show why timing is crucial and why early planning is far better than remedial action after a charge has been incurred.
 
@@ -135,9 +135,9 @@ If you need tailored planning, our [Statutory Accounts & Tax](/services#statutor
 
 Section 455 sits within a web of other tax and reporting obligations. Consider these related areas:
 
-- Dividend rules â€“ paying a dividend instead of a loan repayment creates different personal tax consequences for directors.
-- Payroll â€“ salary or bonus repayments will go through PAYE and affect National Insurance contributions. See our [Payroll & PAYE](/services#payroll-paye) guidance if you handle this in-house.
-- Companies House and statutory accounts â€“ DLA balances must be properly disclosed to keep company filings accurate.
+- Dividend rules – paying a dividend instead of a loan repayment creates different personal tax consequences for directors.
+- Payroll – salary or bonus repayments will go through PAYE and affect National Insurance contributions. See our [Payroll & PAYE](/services#payroll-paye) guidance if you handle this in-house.
+- Companies House and statutory accounts – DLA balances must be properly disclosed to keep company filings accurate.
 
 Always consider the combined personal and company tax impact before choosing a repayment strategy.
 
@@ -147,7 +147,7 @@ Directors and companies frequently fall foul of the rules in a few repeat ways. 
 
 - Leaving a DLA unpaid across the year end and missing the nine months repayment deadline.
 - Treating a write-off as a simple bookkeeping adjustment without checking the personal tax consequences.
-- Failing to document formal loans â€“ an undocumented arrangement is more likely to be treated as a distribution and caught by s455.
+- Failing to document formal loans – an undocumented arrangement is more likely to be treated as a distribution and caught by s455.
 - Ignoring benefit in kind reporting where low-interest loans exist.
 
 Being proactive with simple controls and documented processes can prevent costly mistakes.
@@ -158,7 +158,7 @@ If you believe you have an overdrawn directors loan account and might face a s45
 
 - Check the company year end and calculate the nine months and one day deadline.
 - Review the balance and any transactions that could be set off against the loan.
-- Consider immediate repayment options â€“ personal funds, dividend or salary if appropriate.
+- Consider immediate repayment options – personal funds, dividend or salary if appropriate.
 - Contact a qualified accountant to confirm whether a formal s455 payment is due and to process any reclaim when the loan is repaid.
 
 Our team can help with these steps and with longer-term planning to avoid repeat problems. See our [Statutory Accounts & Tax](/services#statutory-accounts-tax) page to find out more.

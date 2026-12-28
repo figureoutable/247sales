@@ -1,0 +1,39 @@
+.footer {
+  background: var(--ink);
+  color: #c9cfc9;
+  font-size: clamp(14px, 1.06vw, 16px);
+  letter-spacing: -.015em;
+  line-height: 1.4;
+}
+
+.wrap { width: var(--site-width); margin-inline: auto; }
+.directory { display: grid; grid-template-columns: 24% 1fr; gap: 4%; padding-block: clamp(42px, 5vw, 82px); }
+.brand { display: flex; flex-direction: column; align-items: flex-start; gap: 22px; }
+.logo { display: block; width: 132px; height: 48px; mix-blend-mode: screen; margin: -6px 0 8px; }
+.logo img { filter: invert(1); width: 100%; height: 100%; object-fit: cover; }
+.contact { display: flex; flex-direction: column; font-style: normal; color: white; }
+.socials { display: flex; gap: 4px; margin-left: -8px; }
+.socials a { display: grid; place-items: center; width: 36px; height: 36px; }
+.links { display: grid; grid-template-columns: .9fr 1.24fr 1fr 1.1fr; gap: 24px; }
+.links h2 { color: var(--lime); font-weight: 700; font-size: 1.08em; margin-bottom: 12px; letter-spacing: -.025em; }
+.links svg { display: inline; vertical-align: -.12em; }
+.links li a, .contact a, .legal a { display: inline-block; padding-block: 5px; }
+.footer a:hover { color: var(--lime); }
+.links h2 a:hover { color: white; }
+.footer a:focus-visible { outline: 2px solid var(--lime); outline-offset: 4px; }
+.legal { display: flex; justify-content: space-between; gap: 4px 20px; flex-wrap: wrap; align-items: center; border-top: 1px solid #394039; padding-block: 18px; font-size: .9em; }
+
+@media (max-width: 1080px) {
+  .directory { grid-template-columns: 1fr; gap: 32px; }
+  .brand { flex-direction: row; justify-content: space-between; align-items: center; }
+  .links { grid-template-columns: .9fr 1.18fr 1fr 1.1fr; }
+}
+@media (max-width: 720px) {
+  .brand { display: grid; grid-template-columns: 1fr auto; gap: 12px 0; }
+  .brand p { display: none; }
+  .contact { grid-column: 1 / -1; flex-direction: row; flex-wrap: wrap; gap: 0 16px; }
+  .socials { grid-area: 1 / 2; margin: 0 -6px 0 0; gap: 0; }
+  .logo { width: 112px; height: 40px; margin: 0; }
+  .links { grid-template-columns: 1fr 1fr; gap: 24px 16px; }
+  .links h2 { margin-bottom: 6px; }
+}

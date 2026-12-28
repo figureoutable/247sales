@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 async function getPosts(): Promise<PostListItem[]> {
   let sanityPosts: PostListItem[] = [];
   try {
-    sanityPosts = await client.fetch<PostListItem[]>(postListQuery);
+    if (client) sanityPosts = await client.fetch<PostListItem[]>(postListQuery);
   } catch {
     // use local posts only
   }

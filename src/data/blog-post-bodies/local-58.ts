@@ -50,15 +50,17 @@ Year-end adjustments are necessary to ensure your accounts reflect all financial
 
 These adjustments are crucial to present a true and fair view of your financial position.
 
-## Review Compliance and Tax Obligations
+## Filing statutory accounts with Companies House and HMRC
 
-Ensure all statutory obligations are met, which include:
+A private limited company normally prepares statutory accounts for its members and files accounts with Companies House. It also sends accounts to HMRC as part of its Company Tax Return. Filing one does not automatically complete the other.
 
-- **Corporation Tax**: Calculate and file your corporation tax return.
-- **VAT Returns**: Submit any outstanding VAT returns and payments.
-- **PAYE and NI**: Ensure all PAYE and National Insurance payments are up to date.
+Record the [official filing and payment deadlines](https://www.gov.uk/prepare-file-annual-accounts-for-limited-company) separately.
 
-For assistance, consider our [Statutory Accounts & Tax](/services#statutory-accounts-tax) service.
+- **Companies House.** Your first accounts are usually due 21 months after incorporation. For later years the usual deadline is nine months after the financial year ends.
+- **Corporation Tax.** Most smaller companies must pay, or tell HMRC there is no tax to pay, nine months and one day after their Corporation Tax accounting period ends. Large companies may have to pay by instalments.
+- **Company Tax Return.** File within 12 months of the end of that tax period. Your first accounts may cover more than 12 months, in which case you may need two returns.
+
+Check your own dates if you changed your year end. VAT returns and payroll reports follow separate timetables. Our [accounts and tax team](/services/statutory-accounts-tax) can help you prepare both filings.
 
 ## Plan for the Next Financial Year
 
@@ -86,7 +88,7 @@ It is advisable to start pre year-end planning a few months before the end of yo
 
 **What are the consequences of not filing year-end accounts on time?**
 
-Failure to file accounts on time can result in penalties from Companies House and HMRC, affecting your company's compliance status.
+Companies House can charge a late filing penalty. HMRC applies separate rules for late Company Tax Returns and tax payments.
 
 **How can I avoid common year-end mistakes?**
 

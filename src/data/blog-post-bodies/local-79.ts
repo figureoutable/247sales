@@ -1,64 +1,31 @@
-export const body = `In today's evolving work landscape, understanding how to claim expenses as a remote worker in the UK has become increasingly important. With more professionals operating from home offices, knowing which expenses are eligible for tax relief can significantly impact your financial health and the efficiency of your limited company.
+export const body = `If you work at your kitchen table twice a week, your tax position depends on whether you are an employee, a company director on payroll or a sole trader. Decide which rules apply before splitting any bills.
 
-## Understanding Remote Work Expenses
+## Employees and directors from 6 April 2026
 
-Remote work has transformed the traditional office setup, bringing both convenience and new challenges. As a remote worker in the UK, you may incur various expenses that are essential for carrying out your duties. These costs can often be claimed back, reducing your taxable income and maximising your take-home pay.
+From the **2026/27 tax year**, employees can no longer claim Income Tax relief for unreimbursed household costs of working from home. This includes people who have to work at home. An employee-director follows the employment rules for that role.
 
-### Common Types of Remote Working Expenses
+You can still check your eligibility for [earlier tax years](https://www.gov.uk/tax-relief-for-employees/working-at-home) within the four-year claim window. For those years you generally needed to work at home because the job required it. Choosing a hybrid arrangement by itself was insufficient.
 
-When you work remotely, several expenses can be legitimately claimed through your limited company. Understanding these can help you manage your finances better:
+## Can an employer still pay towards household costs?
 
-- **Home Office Setup:** This includes costs for setting up a workspace at home, such as furniture and equipment like desks, chairs, and computers.
-- **Utilities:** A portion of your household bills, such as electricity, heating, and internet, can be claimed if they are used for business purposes.
-- **Office Supplies:** Any stationery, printer ink, or other office supplies required for your work.
-- **Communications:** Business-related phone bills or software subscriptions necessary for your work.
+Yes. A separate exemption lets an employer reimburse reasonable additional household costs where you regularly work at home under a homeworking arrangement. [HMRC's guideline](https://www.gov.uk/hmrc-internal-manuals/employment-income-manual/eim01476) allows £6 a week, or £26 a month for monthly paid staff, without detailed evidence of the additional costs. Larger amounts need justification.
 
-### Calculating Your Home Office Deduction
+A director who works regularly from home should document the arrangement and record the company's payments. The [employer exemption](https://www.gov.uk/hmrc-internal-manuals/employment-income-manual/eim01472) does not give the director a personal deduction for an unpaid amount.
 
-To claim a home office deduction, you need to determine the portion of your home used for business. This involves calculating the percentage of your home's total area that your office occupies. For example, if your office takes up 10% of your home, you can claim 10% of your household bills as expenses.
+## If you're a sole trader
 
-## Tax Relief for Remote Workers
+Compare two methods for allowable homeworking costs.
 
-Claiming expenses as a remote worker not only reduces your taxable income but also provides other financial benefits. Here are some key points to consider:
+**Actual costs.** Identify relevant bills and choose a reasonable business share. Consider how many rooms you use, when you use them and whether that allocation makes sense for each cost. Keep the bills and your workings. [HMRC gives an example](https://www.gov.uk/expenses-if-youre-self-employed) using electricity costs.
 
-### Simplified Expenses
+**Simplified expenses.** Eligible self-employed people can use [monthly flat rates](https://www.gov.uk/simpler-income-tax-simplified-expenses/working-from-home) based on hours of business use at home.
 
-The UK government offers a simplified expenses scheme for home workers, which provides a flat rate deduction for utilities and other household costs. This can be a straightforward and less time-consuming option.
+| Hours in the month | Allowable amount |
+| --- | ---: |
+| 25 to 50 | £10 |
+| 51 to 100 | £18 |
+| 101 or more | £26 |
 
-### Detailed Records
+At 60 hours each month for a full year, that is a **£216 deduction** from profit. Telephone and internet use sit outside this flat rate, so you can separately calculate the actual business share of those bills.
 
-Keeping detailed records of all your expenses is crucial. Not only does this help in claiming the correct amount, but it also ensures compliance with HMRC regulations. Ensure you have receipts and invoices for all claimed expenses.
-
-### Professional Advice
-
-Consulting with an accountant can be invaluable. They can provide specific advice tailored to your situation, ensuring you claim all eligible expenses and maintain accurate records.
-
-## UK tax and legal accuracy
-
-This article is for informational purposes only and does not constitute professional tax or financial advice. Please speak to a qualified accountant before taking action. This content reflects the tax year 2023/2024.
-
-## Frequently asked questions
-
-**What expenses can I claim as a remote worker in the UK?**
-
-You can claim expenses such as home office setup, a portion of utility bills, office supplies, and business-related communication costs.
-
-**How do I calculate the home office deduction?**
-
-Calculate the percentage of your home that your office occupies and apply this percentage to your total household bills to determine the deductible amount.
-
-**What is the simplified expenses scheme?**
-
-The simplified expenses scheme allows you to claim a flat rate deduction for utilities and other household costs, making the process easier and less time-consuming.
-
-**Do I need to keep receipts for all claimed expenses?**
-
-Yes, maintaining detailed records and keeping receipts for all expenses ensures compliance with HMRC regulations and accuracy in your claims.
-
-**Can I claim for broadband costs when working from home?**
-
-Yes, if the broadband is essential for your work, you may claim a portion of the costs as a business expense.
-
-## Summary and next steps
-
-Understanding how to claim expenses as a remote worker in the UK can enhance your financial efficiency and reduce your taxable income. Whether you choose the simplified expenses scheme or opt for detailed records, it is crucial to stay informed and compliant with HMRC regulations. For personalised advice, consider consulting with an accountant. At Figures, we offer [Statutory Accounts & Tax](/services#statutory-accounts-tax) and [Bookkeeping & Xero](/services#bookkeeping-xero) services to help you manage your finances effectively. [Book a discovery call](/) with us to learn more about how we can support your financial needs.`;
+Avoid claiming the same expense twice. If you have both employment and self-employment income, separate the two activities first. [Book a discovery call](/#book) if you need help working out the split.`;

@@ -65,6 +65,6 @@ Yes, subcontractors can offset deductions against their tax liabilities or claim
 
 ## Summary and next steps
 
-Understanding the Construction Industry Scheme UK is essential for contractors and subcontractors to ensure compliance and manage tax obligations effectively. By registering correctly and maintaining accurate records, you can mitigate the risk of penalties. If you need further assistance navigating the complexities of CIS, consider reaching out to [Figures for expert advice](https://figures.uk/services#statutory-accounts-tax) or [book a discovery call](https://figures.uk/).
+Understanding the Construction Industry Scheme UK is essential for contractors and subcontractors to ensure compliance and manage tax obligations effectively. By registering correctly and maintaining accurate records, you can mitigate the risk of penalties. If you need further assistance navigating the complexities of CIS, consider reaching out to [Figures for expert advice](/services#statutory-accounts-tax) or [book a discovery call](/#book).
 
-Additionally, for more information on managing tax and finance in the construction industry, explore our services in [Payroll & PAYE](https://figures.uk/services#payroll-paye) or [Cash Flow Management](https://figures.uk/services#cash-flow-management).`;
+Additionally, for more information on managing tax and finance in the construction industry, explore our services in [Payroll & PAYE](/services#payroll-paye) or [Cash Flow Management](/services#cash-flow-management).`;

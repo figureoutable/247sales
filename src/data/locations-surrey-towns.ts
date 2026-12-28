@@ -83,7 +83,7 @@ export const SURREY_TOWN_PAGES: TownEntry[] = [
     displayName: "Walton-on-Thames",
     listLabel: "Walton-on-Thames",
     h1: "Accountants in Walton-on-Thames",
-    metaTitle: "Accountants in Walton-on-Thames | Chartered Accountants Surrey | Figures",
+    metaTitle: "Chartered Accountants in Walton-on-Thames, Surrey | Figures",
     metaDescription:
       "Accountants in Walton-on-Thames for founders, directors and contractors in Elmbridge. Figures covers corporation tax, payroll, VAT and year-end accounts.",
     intro:
@@ -159,7 +159,7 @@ export const SURREY_TOWN_PAGES: TownEntry[] = [
     displayName: "Staines-upon-Thames",
     listLabel: "Staines-upon-Thames",
     h1: "Accountants in Staines-upon-Thames",
-    metaTitle: "Accountants in Staines-upon-Thames | Chartered Accountants Surrey | Figures",
+    metaTitle: "Chartered Accountants in Staines-upon-Thames, Surrey | Figures",
     metaDescription:
       "Accountants in Staines-upon-Thames for Spelthorne founders in logistics and professional services. Figures handles accounts, tax, VAT and payroll.",
     intro:

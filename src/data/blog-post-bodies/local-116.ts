@@ -81,7 +81,7 @@ Keep a short summary for customers with a link to the full policy. If you provid
 
 Many small organisations must pay a data protection fee to the ICO. Whether you need to pay depends on the type of data you process and your processing activities.
 
-- Check the ICO website for the latest guidance and to confirm whether your business must register: https://ico.org.uk/for-organisations/register/
+- Check the ICO website for the latest guidance and to confirm whether your business must register: https://ico.org.uk/for-organisations/data-protection-fee/
 - Make sure the person completing the registration understands the scope of your processing and the correct fee band.
 - Keep proof of registration and renewal dates in your compliance records.
 
@@ -224,7 +224,7 @@ This article is for informational purposes only and does not constitute professi
 
 **1. Do I need to register with the ICO as a small business?**
 
-Many small businesses must register with the ICO depending on the types of personal data processed and the processing activities. Check the ICO registration guidance and fee criteria on the ICO website: https://ico.org.uk/for-organisations/register/.
+Many small businesses must register with the ICO depending on the types of personal data processed and the processing activities. Check the ICO registration guidance and fee criteria on the ICO website: https://ico.org.uk/for-organisations/data-protection-fee/.
 
 **2. What is the difference between consent and legitimate interest?**
 

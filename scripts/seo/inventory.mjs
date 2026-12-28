@@ -1,4 +1,8 @@
 import { readFileSync, existsSync } from "node:fs";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+import Markdown from "react-markdown";
+import remarkGfm from "remark-gfm";
 import ts from "typescript";
 import { publicPath } from "./search.mjs";
 
@@ -24,6 +28,42 @@ function records(file, name) {
   throw Error("Unrecognised content manifest " + file);
 }
 
+// Use the blog's Markdown parser so that bare URLs count, but inline code,
+// images and link labels pointing at a different host do not.
+export function hasGovLink(body) {
+  if (!/gov\.uk/i.test(body)) return false;
+  let found = false;
+  renderToStaticMarkup(createElement(Markdown, {
+    remarkPlugins: [remarkGfm],
+    components: {
+      a({ href }) {
+        if (/^https:\/\/(?:www\.)?gov\.uk\//i.test(href || "")) found = true;
+        return null;
+      },
+    },
+  }, body));
+  return found;
+}
+
+// The earliest posts share three files. Read their literal exports as data
+// using the same restriction as for the individual article files.
+function legacyBodies() {
+  const bodies = new Map();
+  for (const suffix of ["", "-remaining", "-batch2"]) {
+    const file = "src/data/blog-post-bodies" + suffix + ".ts";
+    const tree = ts.createSourceFile(file, readFileSync(file, "utf8"), ts.ScriptTarget.Latest, true);
+    for (const stmt of tree.statements) {
+      if (!ts.isVariableStatement(stmt)) continue;
+      for (const decl of stmt.declarationList.declarations) {
+        const match = /^bodyLocal(\d+)$/.exec(decl.name.getText());
+        if (match && decl.initializer && ts.isStringLiteralLike(decl.initializer))
+          bodies.set("local-" + match[1], decl.initializer.text);
+      }
+    }
+  }
+  return bodies;
+}
+
 export function inventory(now) {
   const posts = [
     ...records("src/data/blog-posts.ts", "LOCAL_BLOG_POSTS"),
@@ -39,6 +79,7 @@ export function inventory(now) {
     seen = new Set();
   const year = now.getUTCFullYear() - (now.toISOString().slice(5, 10) < "04-06" ? 1 : 0);
   const flag = (path, code, message, severity = "low") => issues.push({ path, code, message, severity });
+  const legacy = legacyBodies();
   let cleaned = 0;
   for (const p of posts) {
     if (Date.parse(p.publishedAt) > now.getTime()) continue;
@@ -49,8 +90,8 @@ export function inventory(now) {
     const date = (p.updatedAt || p.publishedAt).slice(0, 10);
     pages.push({ path, title: p.title, description: p.excerpt || "", category: p.category, date });
     const file = "src/data/blog-post-bodies/" + p._id + ".ts";
-    const body = /^local-\d+$/.test(p._id) && existsSync(file) ? readFileSync(file, "utf8") : "";
-    if (/^export const body = .Opening paragraphs(?: introducing the topic)?\s*\n/i.test(body)) cleaned++;
+    const body = legacy.get(p._id) ?? (/^local-\d+$/.test(p._id) && existsSync(file) ? records(file, "body") : "");
+    if (/^Opening paragraphs(?: introducing the topic)?\s*\n/i.test(body)) cleaned++;
     if (["Tax", "Compliance", "Payroll", "VAT"].includes(p.category) && date < year + "-04-06")
       flag(
         path,
@@ -61,13 +102,13 @@ export function inventory(now) {
     if (!p.excerpt) flag(path, "missing-description", "Write an article description.", "medium");
     if (
       body &&
-      !/\]\(https:\/\/(?:www\.)?gov\.uk\//i.test(body) &&
-      ["Tax", "VAT", "Payroll"].includes(p.category)
+      ["Tax", "VAT", "Payroll"].includes(p.category) &&
+      !hasGovLink(body)
     )
       flag(
         path,
         "citation",
-        "Check official sources. No direct GOV.UK Markdown link in this article.",
+        "Check official sources. No direct GOV.UK link in this article.",
         "medium",
       );
   }

@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useMemo, useState } from "react";
 import {
   CartesianGrid,
   Legend,
@@ -118,12 +118,6 @@ export function RevenueForecasterPanel({
   const [inputs, setInputs] = useState<ForecasterInputs>(() => seed);
   const [intFocus, setIntFocus] = useState<"marketing" | "cac" | "ltv" | null>(null);
 
-  useEffect(() => {
-    setInputs(seed);
-    setSavedSlots({});
-    setScenario("base");
-  }, [seed]);
-
   const startMrr = bundle.mrr[asOfIndex] ?? 0;
   const startClients = Math.max(1, bundle.customers[asOfIndex] ?? 1);
   const startingMonthLabel = bundle.months[asOfIndex] ?? "—";
@@ -235,10 +229,7 @@ export function RevenueForecasterPanel({
               type="button"
               className="rounded-lg border-2 bg-white px-4 py-2 text-sm font-semibold transition-colors hover:bg-gray-50"
               style={btnOutline}
-              onClick={() => setSavedSlots((s) => {
-                const { base: _, ...rest } = s;
-                return rest;
-              })}
+              onClick={() => setSavedSlots((s) => ({ ...s, base: undefined }))}
             >
               Clear base
             </button>
