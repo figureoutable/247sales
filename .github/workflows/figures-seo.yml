@@ -1,0 +1,97 @@
+name: Figures SEO
+on:
+  schedule:
+    - cron: "17 6 * * 1"
+    - cron: "17 6 * * 3,5"
+    - cron: "17 6 * * 0,2,4,6"
+  workflow_dispatch:
+    inputs:
+      draft:
+        type: boolean
+        description: Request one paid article draft if the queue is empty
+        default: false
+      sample:
+        type: boolean
+        description: Run enabled weekly search samples
+        default: false
+
+# No repository write permission. Reports are always encrypted before upload.
+permissions:
+  actions: read
+  contents: read
+concurrency:
+  group: figures-seo
+  cancel-in-progress: false
+jobs:
+  report:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || vars.SEO_REPORTS == '1')
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          package-manager-cache: false
+      - name: Check private report configuration
+        env:
+          PASSWORD: ${{ secrets.SEO_REPORT_PASSWORD }}
+        run: |
+          if [ "${#PASSWORD}" -lt 24 ]; then
+            echo "::error::Set a strong SEO_REPORT_PASSWORD in Actions secrets (24+ characters)."
+            exit 1
+          fi
+      - name: Install locked dependencies and check the pipeline
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm run seo:test
+      - name: Check for an outstanding draft for this article catalogue
+        id: queue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          KEY: figures-draft-${{ hashFiles('src/data/generated-posts.ts', 'scripts/blog-topics.json') }}
+          REQUEST: ${{ github.event_name == 'workflow_dispatch' && inputs.draft }}
+        run: |
+          set -eu
+          test -n "${KEY#figures-draft-}"
+          count=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=$KEY" --jq '[.artifacts[] | select(.expired==false)] | length')
+          echo "key=$KEY" >> "$GITHUB_OUTPUT"
+          if [ "$count" -gt 0 ]; then
+            echo "pending=1" >> "$GITHUB_OUTPUT"
+          elif [ "$REQUEST" = "true" ]; then
+            echo "draft=1" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Audit, measure and prepare the encrypted dashboard
+        id: report
+        env:
+          SEO_REPORT_PASSWORD: ${{ secrets.SEO_REPORT_PASSWORD }}
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          GOOGLE_REFRESH_TOKEN: ${{ secrets.GOOGLE_REFRESH_TOKEN }}
+          GBP_LOCATION: ${{ secrets.GBP_LOCATION }}
+          GSC_SITE: ${{ vars.GSC_SITE }}
+          CAL_API_KEY: ${{ secrets.CAL_API_KEY }}
+          SEO_OUTCOMES_JSON: ${{ secrets.SEO_OUTCOMES_JSON }}
+          SEO_PENDING: ${{ steps.queue.outputs.pending }}
+          SEO_DRAFT: ${{ steps.queue.outputs.draft }}
+          SEO_MODEL: ${{ vars.SEO_MODEL }}
+          SEO_SEARCH_MODEL: ${{ vars.SEO_SEARCH_MODEL }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          BRAVE_SEARCH_KEY: ${{ secrets.BRAVE_SEARCH_KEY }}
+          SEO_SAMPLE_AI: ${{ (inputs.sample || github.event.schedule == '17 6 * * 1') && vars.SEO_SAMPLE_AI || '0' }}
+          SEO_SAMPLE_SEARCH: ${{ (inputs.sample || github.event.schedule == '17 6 * * 1') && vars.SEO_SAMPLE_SEARCH || '0' }}
+        run: npm run seo:run
+      - name: Save encrypted dashboard even if a check failed
+        if: always() && steps.report.outputs.ready == 'yes'
+        uses: actions/upload-artifact@v7
+        with:
+          name: ${{ steps.report.outputs.draft == 'yes' && steps.queue.outputs.key || 'figures-dashboard' }}
+          path: .seo/Figures-SEO.html
+          include-hidden-files: true
+          retention-days: 28
+          if-no-files-found: error
+      - name: Alert on failed or incomplete checks
+        if: failure()
+        run: echo "::error::Figures SEO needs attention. Check failed steps and open the protected report if present."

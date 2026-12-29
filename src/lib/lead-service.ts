@@ -54,6 +54,32 @@ export function parseReport(data: unknown) {
   } catch { throw invalid; }
 }
 
+// Reuse a prior acceptance even when the address has since reached the daily limit.
+// A rejected address or IP must not consume the shared allowance for other leads.
+const reserveReport = `
+  local state = redis.call('GET', KEYS[1])
+  if state then return state end
+  local limits = {12, 4, 500}
+  for i, limit in ipairs(limits) do
+    if tonumber(redis.call('GET', KEYS[i+1]) or '0') >= limit then return 'limited' end
+  end
+  for i, ttl in ipairs({3600, 86400, 86400}) do
+    redis.call('INCR', KEYS[i+1])
+    redis.call('EXPIRE', KEYS[i+1], ttl)
+  end
+  redis.call('SET', KEYS[1], 'processing', 'EX', 45)
+  return 'claimed'`;
+
+// A lost response may mean the write already succeeded. Never recreate a
+// consumed invitation or overwrite a newer one when retrying that write.
+const acceptReport = `
+  if redis.call('GET', KEYS[1]) == 'accepted' then return 0 end
+  redis.call('SET', KEYS[2], ARGV[1], 'EX', 259200)
+  redis.call('ZADD', KEYS[3], ARGV[2], ARGV[3])
+  if ARGV[4] == 'yes' then redis.call('SET', KEYS[4], ARGV[1], 'EX', 172800) end
+  redis.call('SET', KEYS[1], 'accepted', 'EX', 259200)
+  return 1`;
+
 // Compare and consume the exact opt-in in a single operation. Stale links and link
 // scanners cannot resubscribe a recipient or revive an older follow-up sequence.
 const activate = `
@@ -95,32 +121,29 @@ export function leadService(config: Config, runtime: Runtime = {}) {
     if (!response.ok || !(await response.json()).id) throw new Error("Email provider did not accept the request");
   }
 
-  async function limit(ip: string, id: string) {
-    const ipKey = prefix + "ip:" + digest(ip) + ":" + Math.floor(now() / 3600000);
-    const mailKey = prefix + "address:" + id + ":" + Math.floor(now() / day);
-    const totalKey = prefix + "total:" + Math.floor(now() / day);
-    const [count,, daily,, total] = await transaction(
-      ["INCR", ipKey], ["EXPIRE", ipKey, 3600], ["INCR", mailKey], ["EXPIRE", mailKey, 86400],
-      ["INCR", totalKey], ["EXPIRE", totalKey, 86400]);
-    if (Number(count) > 12 || Number(daily) > 4 || Number(total) > 500)
-      throw new RequestError("Too many report requests. Please try again later.", 429);
+  // Only replay idempotent bookkeeping after a provider has accepted a message.
+  async function commitDelivery(...commands: Command[]) {
+    try { await transaction(...commands); }
+    catch { await transaction(...commands); }
   }
 
   async function submit(payload: unknown, ip: string) {
     if (!config.enabled) throw new RequestError("Report emails are currently paused.", 503);
     const { tool, result, fields, optedIn, requestId, email } = parseReport(payload);
     const id = digest("recipient:" + email);
-    await limit(ip, id);
     const nonce = digest(JSON.stringify([id, tool.slug, fields, optedIn, requestId]));
     const row: RecordData = { email, slug: tool.slug, requested: now(), optedIn, nonce };
     const confirm = optedIn ? preference("confirm", id + "." + nonce) : undefined;
     const receipt = prefix + "request:" + nonce;
-    const [claimed] = await transaction(["SET", receipt, "processing", "NX", "EX", 45]);
-    if (!claimed) {
-      const [state] = await transaction(["GET", receipt]);
-      if (state === "accepted") return;
+    const ipKey = prefix + "ip:" + digest(ip) + ":" + Math.floor(row.requested / 3600000);
+    const mailKey = prefix + "address:" + id + ":" + Math.floor(row.requested / day);
+    const totalKey = prefix + "total:" + Math.floor(row.requested / day);
+    const [state] = await transaction(["EVAL", reserveReport, 4, receipt, ipKey, mailKey, totalKey]);
+    if (state === "accepted") return;
+    if (state === "limited")
+      throw new RequestError("Too many report requests. Please try again later.", 429);
+    if (state !== "claimed")
       throw new RequestError("Your report is still being prepared. Please wait a moment.", 409);
-    }
     try {
       await send(email, reportEmail(tool, result, confirm, fields), "report-" + nonce);
     } catch (error) {
@@ -128,21 +151,12 @@ export function leadService(config: Config, runtime: Runtime = {}) {
       throw error;
     }
     const job = "staff:" + id + ":" + nonce;
-    const commands: Command[] = [
-      ["SET", receipt, "accepted", "EX", 259200],
-      ["SET", staff(nonce), JSON.stringify(row), "EX", 259200],
-      ["ZADD", queue, now(), job],
-    ];
-    if (optedIn) commands.push(["SET", pending(id), JSON.stringify(row), "EX", 172800]);
     try {
-      await transaction(...commands);
+      await commitDelivery(["EVAL", acceptReport, 4, receipt, staff(nonce), queue, pending(id),
+        JSON.stringify(row), now(), job, optedIn ? "yes" : "no"]);
     } catch {
-      // Repeating these writes is safe. Never retry the email on a queue failure.
-      try { await transaction(...commands); }
-      catch {
-        console.error("Figures report accepted but follow-up queue unavailable.");
-        throw new RequestError("Your report was accepted, but we couldn’t save your email preferences. Please contact Josh for help.", 503);
-      }
+      console.error("Figures report accepted but follow-up queue unavailable.");
+      throw new RequestError("Your report was accepted, but we couldn’t save your email preferences. Please contact Josh for help.", 503);
     }
     try { await deliver(job); }
     catch {
@@ -184,13 +198,13 @@ export function leadService(config: Config, runtime: Runtime = {}) {
     }
     if (internal) {
       await send(CONTACT_EMAIL, staffEmail(tool, row.email, row.optedIn), "alert-" + nonce, row.email);
-      await transaction(["ZREM", queue, job], ["DEL", key]);
+      await commitDelivery(["ZREM", queue, job], ["DEL", key]);
     } else {
       const stop = preference("stop", id);
       await send(row.email, followupEmail(tool, stage === "first" ? 1 : 2, stop), stage + "-" + nonce, CONTACT_EMAIL, stop);
       const commands: Command[] = [["ZREM", queue, job]];
       if (stage === "first") commands.push(["ZADD", queue, now() + 5 * day, "second:" + id + ":" + nonce]);
-      await transaction(...commands);
+      await commitDelivery(...commands);
     }
     return true;
   }
@@ -199,10 +213,11 @@ export function leadService(config: Config, runtime: Runtime = {}) {
     if (!config.enabled) throw new Error("Email is paused");
     const [jobs] = await transaction(["ZRANGEBYSCORE", queue, "-inf", now(), "LIMIT", 0, 70]);
     if (!Array.isArray(jobs)) throw new Error("Invalid queue response");
+    // Leave time for the last in-flight email, queue writes and retries.
     const start = now();
     let sent = 0, failed = 0;
     for (const job of jobs) {
-      if (now() - start > 43000) break;
+      if (now() - start > 50000) break;
       try {
         if (await deliver(job)) {
           sent++;

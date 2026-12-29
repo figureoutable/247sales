@@ -9,4 +9,4 @@ export function inputRows(tool: Tool, answers: Answers) {
   });
 }
 
-export const optInText = "Yes, send me two follow-up emails from Figures with a practical tip and an invitation to book a call. I can unsubscribe at any time.";
+export const optInText = "Yes, send me two optional emails from Figures after I confirm. I’ll get a practical tip after about two days and an invitation to book a call after about a week. I can unsubscribe at any time.";

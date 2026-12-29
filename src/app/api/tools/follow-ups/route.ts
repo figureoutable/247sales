@@ -1,6 +1,6 @@
-import { authorised, leadConfig, leadService } from "@/lib/lead-service";
+import { authorised, leadConfig, leadService } from "../../../../lib/lead-service.ts";
 
-export const maxDuration = 60;
+export const maxDuration = 90;
 export const dynamic = "force-dynamic";
 
 export async function GET(request: Request) {

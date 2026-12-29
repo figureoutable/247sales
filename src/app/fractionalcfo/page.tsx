@@ -55,7 +55,11 @@ export default function FractionalCFOPage() {
         <LeadFilm cfo />
         <div><h2>What would you ask your CFO?</h2>
           <p className={s.subtitle}>Bring one decision to the call. We’ll work out which numbers you need, what could change the outcome and what to track each month.</p>
-          <div className={s.actions}><BookButton /><Link className={s.textLink} href="/finance-dashboard">Try a dashboard <ArrowUpRight size={18} aria-hidden /></Link></div>
+          <div className={s.actions}>
+            <BookButton />
+            <Link className={s.textLink} href="/tools/cash-flow">Build a cash flow report <ArrowUpRight size={18} aria-hidden /></Link>
+            <Link className={s.textLink} href="/finance-dashboard">Try a dashboard <ArrowUpRight size={18} aria-hidden /></Link>
+          </div>
         </div>
       </section>
       <Booking prompt="Pick a time to talk through your plans with Josh." />

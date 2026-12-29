@@ -1,4 +1,4 @@
-import { leadConfig, leadService, RequestError } from "@/lib/lead-service";
+import { leadConfig, leadService, RequestError } from "../../../../lib/lead-service.ts";
 
 export const maxDuration = 60;
 const headers = { "Cache-Control": "no-store" };
@@ -7,8 +7,10 @@ const failure = (error: string, status: number) => Response.json({ error }, { he
 export async function POST(request: Request) {
   const config = leadConfig();
   if (!config?.enabled) return failure("Report emails are currently paused. You can still save your report here.", 503);
-  const origin = request.headers.get("origin");
-  if (!origin || origin !== new URL(request.url).origin) return failure("Please request your report on the Figures website.", 403);
+  // Behind the production proxy, request.url can have an internal host. Do not
+  // infer the public origin from caller-supplied Host or forwarding headers.
+  const expectedOrigin = process.env.VERCEL_ENV === "production" ? "https://tryfigures.com" : new URL(request.url).origin;
+  if (request.headers.get("origin") !== expectedOrigin) return failure("Please request your report on the Figures website.", 403);
   if (request.headers.get("content-type")?.split(";")[0] !== "application/json") return failure("Use the report form.", 415);
   const size = Number(request.headers.get("content-length"));
   if (size > 4096) return failure("Request too large.", 413);

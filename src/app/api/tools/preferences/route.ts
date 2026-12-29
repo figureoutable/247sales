@@ -1,4 +1,4 @@
-import { leadConfig, leadService } from "@/lib/lead-service";
+import { leadConfig, leadService } from "../../../../lib/lead-service.ts";
 
 // Standalone, deliberately outside the analytics/marketing layout. A mail scanner's
 // GET must never sign up a recipient. The one-click unsubscribe header uses POST.

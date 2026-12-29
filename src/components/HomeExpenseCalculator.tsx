@@ -166,7 +166,7 @@ export function HomeExpenseCalculator() {
           <section>
             <h2>How we split the bills</h2>
             <p>We multiply each monthly bill by 12, add the annual bills and divide the total equally between your bedrooms, kitchen and living room. We round the final figure to the nearest penny.</p>
-            <Link href="/tools">Explore free tools <ArrowUpRight size={17} aria-hidden /></Link>
+            <Link href="/tools/tax-savings">Estimate your tax savings <ArrowUpRight size={17} aria-hidden /></Link>
           </section>
           <section>
             <h2>What can you claim?</h2>

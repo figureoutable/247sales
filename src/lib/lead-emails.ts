@@ -1,13 +1,13 @@
 // Server-side templates. Keep financial details out of subjects, staff alerts and follow-ups.
 import type { Result, Tool } from "./tools";
+import { CAL_LINK, CONTACT_EMAIL } from "./constants.ts";
 
 type Row = { label: string; value: string };
 type Block = { html: string; text: string };
 
 const company = "Figures & Finance Limited";
 const address = "65 Southwood Avenue, Woking, Surrey GU21 2EZ";
-const contact = "joshua@tryfigures.com";
-const booking = "https://cal.com/figures/discoverycall";
+const contact = CONTACT_EMAIL;
 
 function escape(value: string) {
   return value.replaceAll("&", "&amp;").replaceAll("<", "&lt;").replaceAll(">", "&gt;")
@@ -85,6 +85,13 @@ export function reportEmail(tool: Tool, result: Result, confirmUrl?: string, fie
     },
     paragraph(result.summary),
   ];
+  if (confirmUrl) {
+    blocks.push(
+      heading("Confirm your two follow-up emails"),
+      paragraph("Your full report is below. To get the extra emails, open this link and confirm on the next page within 48 hours. If you skip this step, we won’t send either email."),
+      anchor("Review and confirm", confirmUrl, true),
+    );
+  }
   // Cash flow metrics already contain the formatted monthly balances.
   const headingText = result.series?.length ? "Forecast closing balances" : "How it breaks down";
   if (result.metrics.length) blocks.push(breakdown(headingText, result.metrics));
@@ -92,13 +99,6 @@ export function reportEmail(tool: Tool, result: Result, confirmUrl?: string, fie
   blocks.push(heading("What to bear in mind"), paragraph(tool.note));
   if (result.actions.length) blocks.push(steps("What you can do next", result.actions));
   if (result.questions.length) blocks.push(steps("Questions to think about", result.questions));
-  if (confirmUrl) {
-    blocks.push(
-      heading("Confirm your two follow-up emails"),
-      paragraph("You asked for two emails from Figures with practical tips and an invitation to book a call. Confirm on the next page to receive them. If you skip this step, we won’t send either email."),
-      anchor("Review and confirm", confirmUrl, true),
-    );
-  }
   return compose(`Your Figures report · ${tool.title}`, "Your report", tool.title, blocks);
 }
 
@@ -149,10 +149,11 @@ const tips: Record<Tool["slug"], [Tip, Tip]> = {
 export function followupEmail(tool: Tool, stage: 1 | 2, unsubscribeUrl: string) {
   const [subject, action, why] = tips[tool.slug][stage - 1];
   const blocks = [paragraph(action), paragraph(why)];
-  if (stage === 2) blocks.push(anchor("Book a discovery call", booking, true));
+  if (stage === 2) blocks.push(anchor("Book a free discovery call", CAL_LINK, true));
   blocks.push(paragraph("Josh Lee · Figures"));
   const unsubscribe = anchor("Unsubscribe from follow-up emails", unsubscribeUrl);
-  const reason = `You requested two emails after using the Figures tool “${tool.title}”.`;
+  const reason = `You confirmed two emails after using the Figures tool “${tool.title}”. ${stage === 1
+    ? "The final email will arrive in about five days." : "This is the final email in the series."}`;
   return compose(subject, `Follow-up ${stage} of 2`, subject, blocks, {
     html: `${escape(reason)}<br>${unsubscribe.html}`,
     text: `${reason}\n${unsubscribe.text}`,
@@ -163,7 +164,8 @@ export function staffEmail(tool: Tool, email: string, optedIn: boolean) {
   return compose(`Report requested · ${tool.title}`, "Report request", tool.title, [
     paragraph(email),
     paragraph(optedIn
-      ? "The visitor requested follow-ups. The sequence requires email confirmation."
+      ? "The visitor requested two automated emails. The sequence requires email confirmation."
       : "Report only. The visitor did not request follow-ups."),
+    paragraph("No action needed. Only contact this person separately if they ask you to."),
   ]);
 }

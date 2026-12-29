@@ -47,7 +47,8 @@ test("all five tools include the actual result, breakdown, limitations and next 
 
 test("the optional request adds one confirmation link, never a booking pitch", () => {
   const email = reportEmail(cash, { ...result, series: undefined }, confirm);
-  assert.deepEqual(inspect(email, ["Confirm your two follow-up emails", result.value]), [confirm]);
+  assert.deepEqual(inspect(email, ["Confirm your two follow-up emails", "within 48 hours", result.value]), [confirm]);
+  assert.ok(email.text.indexOf(confirm) < email.text.indexOf("What to bear in mind"));
   assert.ok(email.text.includes(confirm));
   assert.doesNotMatch(email.text, /Your inputs|Forecast closing balances|cal\.com/);
 });
@@ -57,7 +58,8 @@ test("each sequence has its own tip, invitation and unsubscribe in both formats"
   for (const tool of tools) {
     for (const stage of [1, 2]) {
       const message = followupEmail(tool, stage, unsubscribe);
-      const hrefs = inspect(message, [tool.title, `Follow-up ${stage} of 2`, "Josh Lee", "Unsubscribe"]);
+      const hrefs = inspect(message, [tool.title, `Follow-up ${stage} of 2`, "Josh Lee", "Unsubscribe",
+        stage === 1 ? "about five days" : "This is the final email"]);
       assert.ok(message.text.includes(unsubscribe));
       assert.deepEqual(hrefs, stage === 1 ? [unsubscribe] : [booking, unsubscribe]);
       assert.equal(message.text.includes(booking), stage === 2);
@@ -71,7 +73,8 @@ test("staff notifications distinguish pending confirmation from report-only requ
   const email = "acme+receipt@example.org";
   for (const requested of [false, true]) {
     const message = staffEmail(cash, email, requested);
-    assert.deepEqual(inspect(message, [cash.title, email, requested ? "requires email confirmation" : "Report only"]), []);
+    assert.deepEqual(inspect(message, [cash.title, email, "Only contact this person separately if they ask you to",
+      requested ? "requires email confirmation" : "Report only"]), []);
     assert.ok(!message.subject.includes(email));
     assert.doesNotMatch(message.text + message.html, /£|cal\.com/);
   }

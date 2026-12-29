@@ -76,9 +76,11 @@ function Breakdown({ result }: { result: Result }) {
 export function Calculator({ tool, mode, samples, hub }: Props) {
   const [values, setValues] = useState<Record<string, string>>(() => initialValues(tool));
   const [opt, setOpt] = useState(false);
+  const [delivery, setDelivery] = useState<{ address: string; optedIn: boolean } | null>(null);
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "view">("idle");
   const [error, setError] = useState("");
   const dialog = useRef<HTMLDialogElement>(null);
+  const address = useRef<HTMLInputElement>(null);
   const report = useRef<HTMLElement>(null);
   const requestId = useRef("");
   const example = tool.fields.every(f => numberValue(values[f.key]) === f.initial);
@@ -91,9 +93,18 @@ export function Calculator({ tool, mode, samples, hub }: Props) {
   function change(next: Record<string, string>) {
     setValues(next);
     setOpt(false);
+    setDelivery(null);
     setError("");
     setStatus("idle");
     requestId.current = "";
+  }
+
+  function openForm() {
+    dialog.current?.showModal();
+    if (mode === "email") {
+      address.current?.focus();
+      address.current?.select();
+    }
   }
 
   function showReport(sent: boolean) {
@@ -110,14 +121,15 @@ export function Calculator({ tool, mode, samples, hub }: Props) {
     if (!result || status === "sending") return;
     if (mode !== "email") return showReport(false);
     const data = new FormData(e.currentTarget);
+    const email = String(data.get("email") ?? "").trim();
     setStatus("sending");
     setError("");
     try {
       requestId.current ||= crypto.randomUUID();
       const response = await fetch("/api/tools/report", {
-        method: "POST", headers: { "Content-Type": "application/json" },
+        method: "POST", headers: { "Content-Type": "application/json" }, signal: AbortSignal.timeout(55_000),
         body: JSON.stringify({ requestId: requestId.current, slug: tool.slug, answers, optedIn: opt,
-          email: data.get("email"), website: data.get("website") }),
+          email, website: data.get("website") }),
       });
       const body = await response.json();
       if (!response.ok || !body.ok) {
@@ -125,6 +137,7 @@ export function Calculator({ tool, mode, samples, hub }: Props) {
         setStatus("idle");
         return;
       }
+      setDelivery({ address: email, optedIn: opt });
       showReport(true);
     } catch {
       setStatus("idle");
@@ -137,7 +150,10 @@ export function Calculator({ tool, mode, samples, hub }: Props) {
       <section className={s.panel} aria-labelledby="tool-title">
         <div className={s.panelTitle}>
           <h2 id="tool-title">{hub ? tool.title : tool.slug === "financial-health" ? "Four quick checks" : "Your figures"}</h2>
-          <button type="button" onClick={() => change(initialValues(tool))}><RotateCcw size={15} aria-hidden /> Reset</button>
+          <button type="button" onClick={() => {
+            address.current?.form?.reset();
+            change(initialValues(tool));
+          }}><RotateCcw size={15} aria-hidden /> Reset</button>
         </div>
         <p>{tool.slug === "financial-health" ? "Choose the answers that best fit your business." : "Replace the example figures with your own."}</p>
         <div className={s.fields}>
@@ -162,7 +178,7 @@ export function Calculator({ tool, mode, samples, hub }: Props) {
           <button type="button" className={s.primary} disabled={!result || status === "sending"} onClick={() => {
             if (status === "sent" || status === "view") showReport(status === "sent");
             else if (mode === "local") showReport(false);
-            else dialog.current?.showModal();
+            else openForm();
           }}>{status === "sent" || status === "view" ? "View my report" : "Get my free report"} <ArrowRight size={21} aria-hidden /></button>
           <a href={CAL_LINK} className={s.secondary}>Talk through my result <ArrowUpRight aria-hidden size={16} /></a>
         </div>
@@ -175,11 +191,13 @@ export function Calculator({ tool, mode, samples, hub }: Props) {
         <button type="button" aria-label="Close" className={s.close} onClick={() => dialog.current?.close()} disabled={status === "sending"}><X /></button>
         <Mail size={33} aria-hidden />
         <h2 id="report-title">Get your free report</h2>
-        <p>See your breakdown, three actions to take and three questions to ask your accountant.</p>
+        <p>Get your breakdown, three next steps and three questions to ask your accountant.</p>
         {mode === "preview" && <p className={s.demo}>Preview only. No emails will be sent. Tick the box to preview the follow-ups too.</p>}
         <label htmlFor="address" className={s.emailTitle}>Email address</label>
-        <input type="email" name="email" required autoComplete="email" readOnly={mode !== "email" || status === "sending"} maxLength={254}
+        <input ref={address} type="email" name="email" required autoComplete="email" readOnly={mode !== "email" || status === "sending"} maxLength={254}
+          aria-describedby="delivery-note" onChange={() => { setOpt(false); setError(""); }}
           id="address" defaultValue={mode === "preview" ? "example@example.com" : ""} placeholder="you@company.co.uk" />
+        <small id="delivery-note">Check the address carefully. Your report includes the figures you entered.</small>
         <input type="text" hidden aria-hidden name="website" tabIndex={-1} autoComplete="off" />
         <label className={s.consent}>
           <input type="checkbox" checked={opt} disabled={status === "sending"} onChange={e => setOpt(e.target.checked)} />{optInText}
@@ -189,14 +207,21 @@ export function Calculator({ tool, mode, samples, hub }: Props) {
           {mode === "preview" ? "Preview my report" : status === "sending" ? "Sending…" : "Email my report"} <ArrowRight size={20} aria-hidden />
         </button>
         {error && <button className={s.secondary} type="button" onClick={() => showReport(false)}>View and save instead</button>}
-        <small>When you request an email, Figures uses your entries to prepare your report. Josh receives your email and tool choice. <Link target="_blank" href="/privacypolicy#free-tools">Privacy policy</Link></small>
+        <small>Figures uses your entries to prepare your report. Josh gets your email address, the tool you used and your follow-up choice. Your figures stay out of his alert. <Link target="_blank" href="/privacypolicy#free-tools">Privacy policy</Link></small>
       </form>
     </dialog>
 
     {(status === "sent" || status === "view") && result && <section ref={report} tabIndex={-1} className={s.report} aria-label="Personalised report">
-      {status === "sent" && <p role="status"><Check aria-hidden size={20} /> Report sent. {opt ? "Confirm in the email within 48 hours to get both follow-ups." : "Check your inbox."}</p>}
+      {status === "sent" && delivery && <p role="status"><Check aria-hidden size={20} />
+        <span>Report sent to <strong className="break-all">{delivery.address}</strong>. {delivery.optedIn
+          ? "Open the report email and confirm within 48 hours to get both follow-ups."
+          : "Check your inbox or junk folder."}</span>
+      </p>}
       <div className={s.actions}>
         <button onClick={() => window.print()}><Printer size={18} aria-hidden /> Print or save PDF</button>
+        {mode === "email" && <button type="button" onClick={openForm}><Mail size={18} aria-hidden />
+          {status === "sent" ? "Use another email" : "Email my report"}
+        </button>}
         <a href={CAL_LINK}>Book a call <ArrowUpRight size={18} aria-hidden /></a>
       </div>
       <ReportReader tool={tool} result={result} fields={inputRows(tool, answers)} />

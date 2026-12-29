@@ -75,6 +75,28 @@ function harness(options = {}) {
         return [...jobs].filter(([, due]) => due <= args[1]).sort((a, b) => a[1] - b[1])
           .slice(args[3], args[3] + args[4]).map(([job]) => job);
       case "EVAL": {
+        if (key.includes("return 'claimed'")) {
+          const [count, receipt, ...buckets] = args;
+          assert.equal(count, 4);
+          if (store.has(receipt)) return store.get(receipt);
+          if (buckets.some((bucket, i) => store.get(bucket) >= [12, 4, 500][i])) return "limited";
+          buckets.forEach((bucket, i) => {
+            command(["INCR", bucket]);
+            command(["EXPIRE", bucket, [3600, 86400, 86400][i]]);
+          });
+          command(["SET", receipt, "processing", "EX", 45]);
+          return "claimed";
+        }
+        if (key.includes("== 'accepted'")) {
+          const [count, receipt, staff, queue, pending, row, due, job, invite] = args;
+          assert.equal(count, 4);
+          if (store.get(receipt) === "accepted") return 0;
+          command(["SET", staff, row, "EX", 259200]);
+          command(["ZADD", queue, due, job]);
+          if (invite === "yes") command(["SET", pending, row, "EX", 172800]);
+          command(["SET", receipt, "accepted", "EX", 259200]);
+          return 1;
+        }
         // Model the atomic compare-and-consume used for a single-use confirmation.
         const [count, pending, active, queue, expected, record, due, job] = args;
         assert.equal(count, 3);
@@ -98,11 +120,19 @@ function harness(options = {}) {
       assert.equal(headers.get("authorization"), "Bearer mock-queue");
       transactions.push(body);
       if (options.queueError) return Response.json([{ error: "test failure" }]);
-      if (failures[0] === "store-accepted" && body.some(cmd => cmd.includes("accepted"))) {
+      const accepting = body.some(([op, key]) => op === "EVAL" && key.includes("== 'accepted'"));
+      if ((failures[0] === "store-accepted" && accepting) ||
+          (failures[0] === "store-delivered" && body.some(([op]) => op === "ZREM"))) {
         failures.shift();
         return Response.json({ error: "unavailable" }, { status: 503 });
       }
-      return Response.json(body.map(cmd => ({ result: command(cmd) })));
+      const results = body.map(cmd => ({ result: command(cmd) }));
+      if (failures[0] === "lost-acceptance" && accepting) {
+        failures.shift();
+        await options.afterAcceptance();
+        throw new Error("Connection lost after Redis committed");
+      }
+      return Response.json(results);
     }
     assert.equal(url, "https://api.resend.com/emails");
     assert.equal(headers.get("authorization"), "Bearer mock-resend");
@@ -245,6 +275,39 @@ test("a temporary queue outage after acceptance retries the write only", async (
   assert.equal(await h.preferences("confirm", invitation(h.outbox[0])), true);
 });
 
+test("a lost acceptance response cannot restore an invitation after confirmation and unsubscribe", async () => {
+  const preferences = [];
+  const h = harness({ afterAcceptance: async () => {
+    const token = invitation(h.outbox[0]);
+    preferences.push(await h.preferences("confirm", token));
+    preferences.push(await h.preferences("stop", token.split(".")[0]));
+  } });
+  h.failures.push("lost-acceptance");
+  await h.submit(example, ip);
+  assert.deepEqual(preferences, [true, true]);
+  assert.equal(h.failures.length, 0);
+  assert.equal(await h.preferences("confirm", invitation(h.outbox[0])), false);
+  h.advance(2 * day);
+  assert.deepEqual(await h.drain(), { sent: 0, failed: 0 });
+  assert.equal(h.attempts.length, 2);
+});
+
+test("a failed queue acknowledgement after staff or follow-up delivery retries only the write", async () => {
+  const h = harness();
+  h.failures.push("store-delivered");
+  await h.submit(example, ip);
+  assert.equal(h.jobs.size, 0);
+  assert.ok(await h.preferences("confirm", invitation(h.outbox[0])));
+  for (const delay of [2, 5]) {
+    h.advance(delay * day);
+    h.failures.push("store-delivered");
+    assert.deepEqual(await h.drain(), { sent: 1, failed: 0 });
+    assert.equal(h.failures.length, 0);
+  }
+  assert.equal(h.jobs.size, 0);
+  assert.equal(h.attempts.length, 4);
+});
+
 test("confirmation is single-use under competition, then two mails run 2 and 7 days after confirmation", async () => {
   const h = harness();
   await h.submit(example, ip);
@@ -353,6 +416,11 @@ test("normalised recipient and IP rate limits reject additional messages", async
   const h = harness();
   for (let i = 0; i < 4; i++) await h.submit({ ...example, requestId: i + example.requestId.slice(1) }, ip);
   await assert.rejects(h.submit({ ...example, email, requestId: "4" + example.requestId.slice(1) }, ip), { status: 429 });
+  // Retrying a completed request at the daily limit must still report success.
+  await h.submit(example, ip);
+  assert.equal(h.attempts.length, 8);
+  const totalKey = [...h.store.keys()].find(k => k.includes(":total:"));
+  assert.equal(h.store.get(totalKey), 4);
   const shared = harness();
   for (let i = 0; i < 12; i++) await shared.submit({ ...example, email: i + email }, ip);
   await assert.rejects(shared.submit({ ...example, email: "next" + email }, ip), { status: 429 });

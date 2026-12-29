@@ -14,18 +14,24 @@ Open `.seo/Figures-SEO-Preview.html` locally. This preview ignores credentials, 
 
 For a current public-site audit run `npm run seo:run`. With no keys this checks the public sitemap at tryfigures.com and same-origin HTML. If the site has moved, check its preferred host before running. The report is in `.seo/Figures-SEO.html`. A local report is readable unless you supply a password. Keep both the report and credentials outside public folders.
 
-## Enable the schedule
+## Automatic blog publishing
 
-The workflow takes effect on the default branch. It replaces the previous direct blog push with a read-only review workflow. No repository changes, outreach or profile updates are made by the workflow.
+The production **Generate Blog Post** workflow runs at 07:00 UTC on Monday, Wednesday and Friday on the default branch. It uses the existing Actions secret `OPENAI_API_KEY`. The optional `FAL_KEY` produces a hero photo, with a local stock image as fallback. No dashboard password is required to publish. The generator refuses to publish from a preview branch and skips a repeat run on the same day. The manual catch-up switch can fill multiple missing dates, with a separate billable generation for each.
 
-1. In GitHub Actions secrets, set **SEO_REPORT_PASSWORD** to a unique randomly generated password with at least 24 characters. Store a copy in your password manager. This is required even if no APIs are connected.
+An article must pass source, number, link and duplicate checks before publication. The required GOV.UK source text must contain the figures referenced in each paragraph. A match cannot establish that the rule applies to the example. Monitor Actions failures and review the published guidance. A failed check leaves the topic available for the next run. If the provider rejects the model, check project access and the default in `scripts/seo/editorial.mjs`. Changes to the blog catalogue on main should be brought into any long-running redesign branch before merging.
+
+## Optional private reporting
+
+The separate **Figures SEO** workflow is read-only. Set `SEO_REPORTS=1` as a repository variable to enable daily private reports after configuring the password below. Manual reports are also available on main. Article drafts in this workflow are only generated on an explicit manual request. Disable **Generate Blog Post** first if switching to a manual review process.
+
+1. In GitHub Actions secrets, set **SEO_REPORT_PASSWORD** to a unique randomly generated password with at least 24 characters. Store a copy in your password manager. This password is only required for private reports.
 2. Add only the connections you want from the table below. For local execution, supply them as process environment variables. The runner does not load the website’s environment files.
 3. After code review and merge, select **Actions → Figures SEO → Run workflow** from main. Leave both paid switches off for the first run. Open the run summary. Download and unzip the artifact, then open the HTML locally and enter the report password. Only open files from your trusted workflow. Never type this password into a public page.
 4. Check that your GitHub notification preferences include failed Actions runs. The workflow raises a failure for unavailable connections, incomplete provider data, severe website findings and unsuccessful drafts. It uploads a protected report when available, even on failure. Inspect the Connections tab for the cause. Check the run history if a schedule stops entirely.
 
 **Schedule in UTC**
 
-Daily at 06:17 the job checks the site, search data and bookings. Mondays include optional competitor and AI samples. Monday, Wednesday and Friday can produce one article per slot with the drafts option enabled. GitHub may start scheduled jobs later.
+When enabled, the daily 06:17 UTC report checks the site, search data and bookings. Mondays include optional competitor and AI samples.
 
 ## Connections
 
@@ -44,8 +50,7 @@ These **repository variables** opt into usage that can incur fees. An unset flag
 
 | Variable | Effect |
 | --- | --- |
-| `SEO_DRAFTS=1` | Scheduled editorial drafting. The manual dispatch draft switch requests a single draft independently. Set `SEO_DRAFT=1` only for a direct local run. |
-| `SEO_MODEL` | Override the editorial model. Default is gpt-6.1-terra. Requires Chat Completions with JSON object output. |
+| `SEO_MODEL` | Override the private draft model. Default is gpt-6.1-terra. Requires Chat Completions with JSON object output. |
 | `SEO_SAMPLE_SEARCH=1` | Three UK Brave searches per sampling run. Checks two commercial queries and one local resource query. |
 | `SEO_SAMPLE_AI=1` | One OpenAI web-search response per sampling run. `SEO_SEARCH_MODEL` overrides the default gpt-6.1-terra. Requires Responses web search support. |
 
@@ -63,7 +68,7 @@ For local execution the two sample flags run immediately. For a manual workflow 
 
 The generator uses search themes or the existing topic queue. It collects public GOV.UK guidance and blocks regulated drafts without usable sources. It validates citation URLs, slugs, service links and formatting. These checks cannot confirm the legal or tax accuracy of a claim. Check all figures, dates, source relevance, professional wording and image rights before publishing.
 
-A protected artifact named `figures-draft-…` holds a draft and a downloadable `article.patch`. New scheduled drafting pauses while that artifact is unexpired and the article catalogue and topic queue remain unchanged. Review within 28 days. If rejecting a draft, delete that draft artifact in GitHub to release the queue. Retain any reports you need before removing the artifact. A local run is independent of this lock.
+A protected artifact named `figures-draft-…` holds a draft and a downloadable `article.patch`. New manual drafting pauses while that artifact is unexpired and the article catalogue and topic queue remain unchanged. Review within 28 days. If rejecting a draft, delete that draft artifact in GitHub to release the queue. Retain any reports you need before removing the artifact. A local run is independent of this lock.
 
 After checking the patch in a separate clean checkout, run
 
@@ -76,13 +81,13 @@ npm run seo:test
 npm run build -- --webpack
 ```
 
-Check the publication date, generated body, citation links, image prompt, manifest and topic updates. Only add the reviewed files to your normal pull request. A conflict means the source has changed. Regenerate against the latest version. The scheduled flow uses existing stock images and gives you a separate image brief. It does not spend on image generation.
+Check the publication date, generated body, citation links, image prompt, manifest and topic updates. Only add the reviewed files to your normal pull request. A conflict means the source has changed. Regenerate against the latest version. The private draft flow uses existing stock images and gives you a separate image brief. It does not spend on image generation.
 
 ## Privacy and rollback
 
 The GitHub repository is public. Workflow summaries contain status labels and counts. Artifacts are encrypted with the report password before upload and expire after 28 days. Anyone with access to the ciphertext could attempt offline guesses, so use a long random password. No password reset can recover an old report. Each file is self-contained. Do not upload decrypted reports to the website.
 
-Disable the Figures SEO workflow to pause automation. Disable the paid flags to retain the daily audit only. Revert reviewed website changes in Git to undo them. Avoid accidentally restoring the older direct-publish workflow. The site functions without any of the reporting secrets.
+Disable **Generate Blog Post** to stop automatic publishing. Disable **Figures SEO** to stop reports or leave its sampling flags unset to keep reporting without optional paid samples. Revert a published article in Git to undo it. The site and the scheduled publisher can operate without any reporting secrets.
 
 ## Lead generation pages
 

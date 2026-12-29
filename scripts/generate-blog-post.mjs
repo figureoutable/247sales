@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 import fs from "node:fs";
 import { createHash } from "node:crypto";
-import { categories, services, openaiJson, filterTopics, fetchGovUkSources, requireEvidence, stripOpeningLabel, validatePost } from "./seo/editorial.mjs";
+import { EditorialError, categories, services, openaiJson, filterTopics, fetchGovUkSources, requireEvidence, stripOpeningLabel, validatePost } from "./seo/editorial.mjs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -36,7 +36,15 @@ function loadEnvLocal() {
   }
 }
 
-loadEnvLocal();
+// The production Actions job commits these files. prepareDraft runs this CLI
+// in an isolated checkout without GitHub credentials or Actions variables.
+const publishing = process.env.GITHUB_ACTIONS === "true";
+const catchUp = process.env.CATCH_UP === "1";
+if (publishing && process.env.GITHUB_REF !== "refs/heads/main") {
+  console.log("Blog publishing runs only on main.");
+  process.exit(0);
+}
+if (!publishing) loadEnvLocal();
 
 const OPENAI_API_KEY = process.env.OPENAI_API_KEY;
 const FAL_KEY = process.env.FAL_KEY;
@@ -151,8 +159,7 @@ async function generateHeroImageWithFal(id, prompt) {
   });
 
   if (!submitRes.ok) {
-    const err = await submitRes.text();
-    throw new Error(`fal submit ${submitRes.status}: ${err}`);
+    throw new Error("Hero image submission failed.");
   }
 
   const submitted = await submitRes.json();
@@ -166,7 +173,7 @@ async function generateHeroImageWithFal(id, prompt) {
   for (let attempt = 0; attempt < 60; attempt++) {
     if (status === "COMPLETED") break;
     if (status === "FAILED") {
-      throw new Error(`fal generation failed: ${JSON.stringify(submitted)}`);
+      throw new Error("Hero image generation failed.");
     }
     await sleep(2000);
     const statusRes = await fetch(statusUrl, {
@@ -174,8 +181,7 @@ async function generateHeroImageWithFal(id, prompt) {
       headers: { Authorization: `Key ${FAL_KEY}` },
     });
     if (!statusRes.ok) {
-      const err = await statusRes.text();
-      throw new Error(`fal status ${statusRes.status}: ${err}`);
+      throw new Error("Hero image status unavailable.");
     }
     const statusBody = await statusRes.json();
     status = statusBody.status;
@@ -184,7 +190,7 @@ async function generateHeroImageWithFal(id, prompt) {
     }
     if (status === "COMPLETED") break;
     if (status === "FAILED") {
-      throw new Error(`fal generation failed: ${JSON.stringify(statusBody)}`);
+      throw new Error("Hero image generation failed.");
     }
   }
 
@@ -197,8 +203,7 @@ async function generateHeroImageWithFal(id, prompt) {
     headers: { Authorization: `Key ${FAL_KEY}` },
   });
   if (!resultRes.ok) {
-    const err = await resultRes.text();
-    throw new Error(`fal result ${resultRes.status}: ${err}`);
+    throw new Error("Hero image result unavailable.");
   }
 
   const result = await resultRes.json();
@@ -235,6 +240,25 @@ function getNextId() {
   const matches = [...combined.matchAll(/_id:\s*"local-(\d+)"/g)];
   if (matches.length === 0) return 1;
   return Math.max(...matches.map((m) => parseInt(m[1], 10))) + 1;
+}
+
+// Only published dates count. Editing a guide must never consume a slot.
+// Ordinary reruns are idempotent. Explicit catch-up walks the historical
+// Monday/Wednesday/Friday slots one at a time, without future-dating.
+function publicationDate() {
+  const now = new Date();
+  now.setUTCSeconds(0, 0);
+  const timestamps = [...readAllSources().matchAll(/publishedAt:\s*"([^"]+)"/g)]
+    .map((entry) => Date.parse(entry[1]));
+  if (!timestamps.length || (!publishing && !catchUp)) return now;
+  const last = new Date(Math.max(...timestamps));
+  if (!Number.isFinite(last.getTime())) throw new EditorialError("Invalid publication date in article catalogue.");
+  if (!catchUp) return last.toISOString().slice(0, 10) >= now.toISOString().slice(0, 10) ? null : now;
+  do {
+    last.setUTCDate(last.getUTCDate() + 1);
+  } while (![1, 3, 5].includes(last.getUTCDay()));
+  last.setUTCHours(9, 0, 0, 0);
+  return last <= now ? last : null;
 }
 
 function getExistingTitles() {
@@ -307,7 +331,7 @@ async function selectTopic() {
   const queue = JSON.parse(fs.readFileSync(TOPICS_FILE, "utf8"));
   const titles = getExistingTitles();
   const file = process.env.SEO_TOPICS_FILE;
-  if (file) {
+  if (file && !publishing && !catchUp) {
     let candidates;
     try {
       candidates = JSON.parse(fs.readFileSync(file, "utf8"));
@@ -321,11 +345,11 @@ async function selectTopic() {
   }
 
   let topic = queue.find(t => !t.used);
-  if (!topic) {
-    // Replenish only on exhaustion, then persist alongside an accepted article.
+  if (!topic || (publishing && queue.filter((t) => !t.used).length < 5)) {
+    // Persist new topics only alongside the accepted article.
     const fresh = await researchNewTopics(20, getExistingTopicsList(), titles);
-    topic = fresh[0];
-    if (!topic) throw new Error("Topic research returned no usable topics.");
+    topic ??= fresh[0];
+    if (!topic) throw new EditorialError("Topic research returned no usable topics.");
     queue.push(...fresh);
   }
   topic.used = true;
@@ -365,14 +389,17 @@ Strict rules:
 Required sections in order:
 1. Explain the business decision in plain English before the first heading.
 2. Several H2 sections covering the topic in depth (use H3 for subsections where helpful)
-3. If addressing tax or statutory claims, add a short disclaimer, the tax year ${taxYear} and exact citations to supplied guidance. Never add tax claims without checked sources.
+3. If addressing tax or statutory claims, add a short disclaimer, the applicable tax year where supported and exact citations to supplied guidance. Never add tax claims without checked sources.
 4. "## Frequently asked questions" - 4-5 Q&A pairs using **bold** for questions
 5. "## Summary and next steps" - brief recap with a CTA to Figures
 
 Use only inline Markdown links with meaningful labels. No bare URLs, code, tables, images, HTML or reference-style links.
 Include 1-2 relevant service links using only the following destinations:
 ${services.map(id => "/services/" + id).join("\n")}
-Link to [contact Figures](/contact) for the final call to action.
+${publishing || catchUp ? `Use [book a discovery call](/#book) as the final call to action.
+Include at least one relevant inline link to the supplied GOV.UK guidance.
+Use plain prose instead of illustrative or estimated numbers. Keep the title, excerpt and headings free of figures.
+For any necessary figure, rate, amount or date use the exact value and units from the supplied guidance and cite that page in the very same paragraph or bullet. Omit figures if no source supports them. Do not spell out rates or amounts.` : "Link to [contact Figures](/contact) for the final call to action."}
 For external citations, use only exact URLs from supplied GOV.UK results. Do not guess other links.
 Use the primary keyword 3-5 times naturally throughout. Use secondary keywords where they fit.
 
@@ -482,20 +509,29 @@ function updateManifest(id, post, publishDate, category, imagePath, searchId) {
 async function main() {
   console.log("=== Blog post generator ===\n");
 
+  const date = publicationDate();
+  if (!date) {
+    console.log("No outstanding publication slot. No requests made.");
+    return;
+  }
   const nextId = getNextId();
   const manifest = fs.readFileSync(GENERATED_FILE, "utf8");
-  if (!manifest.includes("// GENERATED_IMPORTS") || !manifest.includes("  // GENERATED_ENTRIES")) {
-    throw new Error("Missing generated post markers. Check src/data/generated-posts.ts.");
+  if (manifest.split("// GENERATED_IMPORTS").length !== 2 ||
+      manifest.split("  // GENERATED_ENTRIES").length !== 2 ||
+      fs.existsSync(path.join(BODIES_DIR, `local-${nextId}.ts`))) {
+    throw new EditorialError("Check the article manifest markers and next post ID.");
   }
   const { topic, queue, searchId } = await selectTopic();
   console.log(searchId ? "Preparing search-led draft." : "Preparing queued draft.");
   const govSources = await fetchGovUkSources(topic.primaryKeyword);
+  if ((publishing || catchUp) && !govSources.length)
+    throw new EditorialError("No usable GOV.UK guidance for automatic publication. Topic remains pending.");
   requireEvidence(topic, govSources);
   console.log(`Retrieved ${govSources.length} GOV.UK guidance pages.`);
 
   const post = await generatePost(topic, getExistingTitles(), govSources);
   post.body = stripOpeningLabel(post.body);
-  validatePost(post, topic, govSources, readAllSources());
+  validatePost(post, topic, govSources, readAllSources(), { publish: publishing || catchUp });
 
   writeBodyFile(nextId, post.body);
   console.log(`Body file: src/data/blog-post-bodies/local-${nextId}.ts`);
@@ -519,14 +555,14 @@ async function main() {
     console.log(`Using stock hero image: ${imagePath}`);
   }
 
-  const generatedAt = new Date();
-  generatedAt.setUTCSeconds(0, 0);
-  updateManifest(nextId, post, generatedAt.toISOString(), topic.category, imagePath, searchId);
+  updateManifest(nextId, post, date.toISOString(), topic.category, imagePath, searchId);
   if (queue) fs.writeFileSync(TOPICS_FILE, JSON.stringify(queue, null, 2) + "\n");
-  console.log("One draft prepared. Review its claims and citations before merging.");
+  console.log(publishing || catchUp ? "One article prepared for publication." :
+    "One draft prepared. Review its claims and citations before merging.");
 }
 
 main().catch((err) => {
-  console.error(err instanceof SyntaxError ? "Invalid editorial JSON. Check the topic queue." : err.message);
+  console.error(err instanceof EditorialError ? err.message :
+    "Blog generation failed. Check source files, network and provider configuration.");
   process.exit(1);
 });

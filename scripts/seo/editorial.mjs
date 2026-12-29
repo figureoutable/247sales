@@ -1,4 +1,5 @@
 // All network calls can be replaced in offline tests. Never forward API payloads to public CI logs.
+export class EditorialError extends Error {}
 export const DEFAULT_MODEL = "gpt-6.1-terra";
 
 export async function openaiJson(
@@ -10,7 +11,7 @@ export async function openaiJson(
     fetchImpl = fetch,
   } = {},
 ) {
-  if (!apiKey) throw new Error("Missing OPENAI_API_KEY. Configure it as an Actions secret.");
+  if (!apiKey) throw new EditorialError("Missing OPENAI_API_KEY. Configure it as an Actions secret.");
   const res = await fetchImpl("https://api.openai.com/v1/chat/completions", {
     method: "POST",
     signal: AbortSignal.timeout(120_000),
@@ -33,18 +34,18 @@ export async function openaiJson(
           : res.status === 429
             ? "Check quota and rate limits before retrying."
             : "Check model compatibility and API status.";
-    throw new Error(`OpenAI returned HTTP ${res.status}. ${action}`);
+    throw new EditorialError(`OpenAI returned HTTP ${res.status}. ${action}`);
   }
   try {
     const { choices } = await res.json();
     const result = choices?.[0];
-    if (result?.finish_reason !== "stop" || result.message?.refusal) throw new Error();
+    if (result?.finish_reason !== "stop" || result.message?.refusal) throw new EditorialError();
     const data = JSON.parse(result.message.content);
     if (data && typeof data === "object" && !Array.isArray(data)) return data;
   } catch {
     /* Do not expose the model's response. */
   }
-  throw new Error("Expected a complete JSON object from the editorial model. No article accepted.");
+  throw new EditorialError("Expected a complete JSON object from the editorial model. No article accepted.");
 }
 
 export const categories = [
@@ -70,7 +71,7 @@ export const services = [
   "budgeting-forecasting",
   "board-investor-reporting",
 ];
-const internal = new Set(["/contact", ...services.map((id) => "/services/" + id)]);
+const internal = new Set(["/contact", "/#book", ...services.map((id) => "/services/" + id)]);
 const key = (s) =>
   s
     .normalize("NFKC")
@@ -164,7 +165,7 @@ export function requireEvidence(topic, sources, article = "") {
     (["Tax", "Compliance", "VAT", "Payroll"].includes(topic.category) ||
       regulated.test([topic.topic, topic.primaryKeyword, ...topic.secondaryKeywords, article].join(" ")))
   ) {
-    throw new Error("No usable GOV.UK citation for regulated content. Review sources before retrying.");
+    throw new EditorialError("No usable GOV.UK citation for regulated content. Review sources before retrying.");
   }
 }
 
@@ -179,7 +180,7 @@ export function stripOpeningLabel(body) {
     .trim();
 }
 
-export function validatePost(post, topic, sources, previous) {
+export function validatePost(post, topic, sources, previous, { publish = false } = {}) {
   const { title, slug, excerpt, body, heroImagePrompt } = post;
   const plain = (s, max) =>
     typeof s === "string" &&
@@ -195,12 +196,12 @@ export function validatePost(post, topic, sources, previous) {
     slug.length > 100 ||
     !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)
   ) {
-    throw new Error("Draft contains missing or unsafe article metadata.");
+    throw new EditorialError("Draft contains missing or unsafe article metadata.");
   }
   const slugs = [...previous.matchAll(/current:\s*"([^"]+)"/g)].map((m) => m[1]);
   const titles = [...previous.matchAll(/title:\s*"([^"]+)"/g)].map((m) => key(m[1]));
   if (slugs.includes(slug) || titles.includes(key(title)))
-    throw new Error("Duplicate article slug or title.");
+    throw new EditorialError("Duplicate article slug or title.");
   if (
     typeof body !== "string" ||
     body.length > 60_000 ||
@@ -209,21 +210,58 @@ export function validatePost(post, topic, sources, previous) {
     /^\s*#\s/m.test(body) ||
     /[<>`\\]|\$\{|!\[|\p{Cf}/u.test(body)
   ) {
-    throw new Error("Draft is incomplete or contains unsupported HTML, code or images.");
+    throw new EditorialError("Draft is incomplete or contains unsupported HTML, code or images.");
   }
   // Only inline Markdown links to actual service pages or guidance fetched for this draft.
   const used = new Set();
   const trusted = new Set(sources.map((s) => s.link));
   const text = body.replace(/\[([^\[\]\n]+)\]\(([^\s()]+)\)/g, (_, label, url) => {
-    if (!trusted.has(url) && !internal.has(url)) throw new Error("Draft includes an unverified link.");
+    if (!trusted.has(url) && !internal.has(url)) throw new EditorialError("Draft includes an unverified link.");
     used.add(url);
     return label;
   });
   if (/\[|\]|(?:https?|ftp|javascript|data|mailto):|www\.|@|&#/i.test(text)) {
-    throw new Error("Draft has a raw URL, reference link or unsupported markup.");
+    throw new EditorialError("Draft has a raw URL, reference link or unsupported markup.");
   }
   if (![...used].some((s) => s.startsWith("/services/")))
-    throw new Error("Draft needs a relevant service link.");
+    throw new EditorialError("Draft needs a relevant service link.");
   const cited = sources.filter((s) => used.has(s.link));
   requireEvidence(topic, cited, [title, excerpt, text].join(" "));
+  if (publish) {
+    if (!cited.length) throw new EditorialError("No verified GOV.UK link in the article.");
+    if (!used.has("/#book")) throw new EditorialError("Missing booking link.");
+    if (/opening paragraphs?|heroImagePrompt|existing blog post titles|return only a valid json|primary keyword:|secondary keywords:|hero image prompt|several h2 sections/i.test([title, excerpt, text].join(" ")))
+      throw new EditorialError("Article contains a drafting instruction.");
+    checkFigures(title, excerpt, body, cited);
+  }
+}
+
+// This is a mechanical source check, not an assessment of whether a rule applies
+// to a reader. Keep numbers with their units, dates or fiscal years. A matching
+// digit elsewhere on a page does not substantiate a rate, amount or deadline.
+const figures = (text) =>
+  text.toLowerCase()
+    .replace(/\*\*|__/g, "")
+    .replace(/&(?:nbsp|#160);/g, " ")
+    .replace(/&(?:pound|#163);/g, "£")
+    .replace(/(\d),(?=\d{3}\b)/g, "$1")
+    .replace(/(\d)\s*(?:per cent\b|percent\b|%)/g, "$1%")
+    .replace(/£\s+/g, "£")
+    .replace(/\s+/g, " ")
+    .match(/\b\d{1,2} (?:january|february|march|april|may|june|july|august|september|october|november|december)(?: \d{4})?\b|\b\d{4}(?:\/\d{2}| to \d{4})\b|£?\d+(?:\.\d+)?(?:%| (?:million|billion|pounds?|days?|weeks?|months?|years?|hours?)\b|[km]\b)?/g) || [];
+
+function checkFigures(title, excerpt, body, cited) {
+  const sources = new Map(cited.map(s => [s.link, figures(s.description || "")]));
+  const blocks = [title, excerpt, ...body.split(/\n\s*\n|\n(?=\s*(?:[-*]|\d+\.) )/)];
+  for (const block of blocks) {
+    const allowed = new Set();
+    const prose = block.replace(/^\s*\d+\. /, "").replace(/\[([^\[\]\n]+)\]\(([^\s()]+)\)/g, (_, label, url) => {
+      for (const value of sources.get(url) || []) allowed.add(value);
+      return label;
+    });
+    if (/\b[a-z]+[- ](?:per cent|percent|pounds?)\b/i.test(prose) ||
+        figures(prose).some(value => !allowed.has(value))) {
+      throw new EditorialError("A figure is missing from the GOV.UK guidance cited with it. Topic remains pending.");
+    }
+  }
 }
